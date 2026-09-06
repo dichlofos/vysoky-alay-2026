@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" creator="http://nakarte.me" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" version="1.1">
+	<metadata>
+		<time>2023-11-12T15:04:14.477Z</time>
+	</metadata>
+	<wpt lat="39.493735" lon="71.774218">
+		<name>Место ночевки</name>
+	</wpt>
+	<wpt lat="39.492962" lon="71.739794">
+		<name>пос. Каратейит</name>
+	</wpt>
+	<wpt lat="39.489836" lon="71.775383">
+		<name>пос. Карамык</name>
+	</wpt>
+	<trk>
+		<name>GPS_2023-08-08</name>
+		<trkseg>
+			<trkpt lat="39.513421" lon="71.698034"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.513359" lon="71.698205"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.513272" lon="71.698661"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.513206" lon="71.698940"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.512916" lon="71.699246"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.512506" lon="71.699799"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.512087" lon="71.700230"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.511586" lon="71.700659"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.511089" lon="71.700879"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.510733" lon="71.701262"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.510580" lon="71.701616"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.510282" lon="71.701793"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.509968" lon="71.702061"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.509657" lon="71.702120"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.509359" lon="71.702120"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.509045" lon="71.702292"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.508730" lon="71.702426"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.508544" lon="71.702737"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.508408" lon="71.703331"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.508243" lon="71.703491"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.507783" lon="71.703754"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.507514" lon="71.704023"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.507253" lon="71.704237"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.506945" lon="71.704146"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.506540" lon="71.704575"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.506114" lon="71.705083"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.505833" lon="71.705572"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.505845" lon="71.705894"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.505829" lon="71.706097"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.505729" lon="71.706403"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.505436" lon="71.706961"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.505241" lon="71.707235"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.505022" lon="71.707578"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.504790" lon="71.707919"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.504624" lon="71.708316"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.504409" lon="71.708692"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.504215" lon="71.708955"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.504012" lon="71.709083"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.503743" lon="71.709244"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.503573" lon="71.709475"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.503383" lon="71.709979"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.503248" lon="71.710690"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.503207" lon="71.711061"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.503197" lon="71.711693"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.503116" lon="71.712166"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.503000" lon="71.712681"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.502781" lon="71.713013"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.502408" lon="71.713153"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.502214" lon="71.713392"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.501998" lon="71.713800"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.501742" lon="71.714229"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.501618" lon="71.714744"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.501527" lon="71.715302"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.501506" lon="71.715527"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.501353" lon="71.715763"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.501166" lon="71.715945"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.501013" lon="71.715945"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.500889" lon="71.716117"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.500873" lon="71.716359"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.500690" lon="71.716729"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.500427" lon="71.717189"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.500229" lon="71.717704"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.500067" lon="71.718208"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.499858" lon="71.718730"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.499699" lon="71.719163"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.499470" lon="71.719494"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.499352" lon="71.720004"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.499137" lon="71.720476"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.498834" lon="71.720854"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.498483" lon="71.721206"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.498305" lon="71.721549"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.498205" lon="71.722472"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.497985" lon="71.723190"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.497778" lon="71.723742"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.497642" lon="71.724163"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.497443" lon="71.724525"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.497364" lon="71.724595"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.497306" lon="71.725099"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.497227" lon="71.725715"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.496619" lon="71.727115"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.496176" lon="71.728433"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.495460" lon="71.729661"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.495013" lon="71.730675"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.494822" lon="71.732542"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.494628" lon="71.734500"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.494220" lon="71.735618"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.494144" lon="71.736360"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.494131" lon="71.736994"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493895" lon="71.737531"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493709" lon="71.737874"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493437" lon="71.738235"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493320" lon="71.738518"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493051" lon="71.738931"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493017" lon="71.739644"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492906" lon="71.740031"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492663" lon="71.740645"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492502" lon="71.741048"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492502" lon="71.741745"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492601" lon="71.742550"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492800" lon="71.742856"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492614" lon="71.743781"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492623" lon="71.744559"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492465" lon="71.745477"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492366" lon="71.746437"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492373" lon="71.748024"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492402" lon="71.749268"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492518" lon="71.750375"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492462" lon="71.751307"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492738" lon="71.752693"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492988" lon="71.753369"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493513" lon="71.754446"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493608" lon="71.755020"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493579" lon="71.756200"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493686" lon="71.757493"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493779" lon="71.758383"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493787" lon="71.759387"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493725" lon="71.760689"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493685" lon="71.761796"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493605" lon="71.762701"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493324" lon="71.763988"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492893" lon="71.765962"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492424" lon="71.767741"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.491891" lon="71.769460"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.491495" lon="71.770950"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.490621" lon="71.773322"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.490072" lon="71.774347"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.489988" lon="71.774792"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.490456" lon="71.774792"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.491103" lon="71.774780"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.491927" lon="71.774802"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492420" lon="71.774780"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492610" lon="71.774566"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.492929" lon="71.774566"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493590" lon="71.774493"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+			<trkpt lat="39.493735" lon="71.774257"><time>1970-01-01T00:00:01.000Z</time></trkpt>
+		</trkseg>
+	</trk>
+</gpx>

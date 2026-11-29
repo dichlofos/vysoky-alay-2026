@@ -2,7 +2,7 @@
 
 Заготовка отчёта о горном походе {CATEGORY_WORD} категории сложности. Руководитель — {LEADER}; группа — {PEOPLE_COUNT} человек по маршрутной книжке.
 
-Плановые сроки: {DATE_START_PLAN} — {DATE_END_PLAN}; заявленная протяжённость — {DISTANCE_PLAN} км. Фактические показатели предстоит уточнить.
+Плановые сроки: {DATE_START_PLAN} — {DATE_END_PLAN}; заявленная протяжённость — {DISTANCE_PLAN} км. Фактические сроки: {DATE_START} — {DATE_END}; активная часть: {DATE_ACTIVE_START} — {DATE_ACTIVE_END} ({DURATION_ACTIVE} дней). Остальные фактические показатели предстоит уточнить.
 
 - [Исходник](source_report_{TRIP_NAME}.md)
 - [Текст для чтения](report_{TRIP_NAME}.md)

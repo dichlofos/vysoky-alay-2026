@@ -6,6 +6,8 @@
 - Организация: {CLUB}
 - Руководитель: {LEADER}
 - Участников по маршрутке: {PEOPLE_COUNT}
+- Фактические сроки: {DATE_START} — {DATE_END}
+- Активная часть: {DATE_ACTIVE_START} — {DATE_ACTIVE_END} ({DURATION_ACTIVE} дней)
 - Плановые сроки: {DATE_START_PLAN} — {DATE_END_PLAN}
 - Заявленная протяжённость: {DISTANCE_PLAN} км
 - Маршрутная книжка: {MARSH_CIPHER}
@@ -15,19 +17,69 @@ TODO: детализировать раздел «Сводная информа�
 <!--@@END(MD)-->
 <!--@@BEGIN(TEX)-->
 \begin{center}
-Горный Турклуб МГУ, Москва
+Федерация спортивного туризма России
 
-\Huge ОТЧЁТ
+Федерация спортивного туризма – объединение туристов Москвы
 
-\large
-о горном маршруте {CATEGORY_WORD} категории сложности
-
-{REGION}, {YEAR} год
-
-Руководитель: {LEADER}
+Горный Турклуб МГУ им. М. В. Ломоносова
 \end{center}
 
-TODO: детализировать титульный лист; уточнить фактические сроки и заключение МКК.
+\vfill
+
+\begin{center}
+\Huge ОТЧЁТ
+\end{center}
+
+\vskip6pt
+
+\begin{center}
+\large
+о прохождении горного спортивного туристского маршрута \\
+{CATEGORY_WORD} категории сложности \\
+по Высокому Алаю (Памиро-Алай) \\
+в период с {DATE_START} по {DATE_END} года
+\end{center}
+
+\vskip24pt
+
+\begin{center}
+Маршрутная книжка № \textbf{{MARSH_CIPHER}} \\
+Руководитель группы \textbf{Вельтищев\,М.\,Н.} \\
+E-mail: \texttt{dichlofos-mv@yandex.ru}
+\end{center}
+
+\vskip24pt
+
+\hbox to \textwidth{\hfil\begin{minipage}{0.47\linewidth}
+Маршрутно-квалификационная комиссия Горного турклуба МГУ им.\,М.\,В.\,Ломоносова
+рассмотрела отчёт и считает, что маршрут может быть зачтён
+руководителю и всем участникам {CATEGORY_WORD} категорией сложности,
+кроме Хачатурова Владимира.\par
+
+\vskip12pt
+
+Отчет использовать в библиотеке Горного турклуба МГУ им.\,М.\,В.\,Ломоносова.\par
+
+\vskip12pt
+
+\hbox to \textwidth{\hfil Председатель МКК \verb"_________________"}
+\hbox to \textwidth{\hfil \phantom{Председатель МКК} (Зеленцов\,Д.\,Ю.)}
+
+\end{minipage}}
+
+\vskip24pt
+
+
+\vskip24pt
+
+
+\vfill
+\vfill
+
+\begin{center}
+Москва, {YEAR} г.
+\end{center}
+\thispagestyle{empty}
 \newpage
 <!--@@END(TEX)-->
 

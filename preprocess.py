@@ -107,16 +107,25 @@ def _write_file(file_name, contents):
     print(f"Written {file_name}")
 
 
-def _replace_metadata(file_name: str) -> str:
+def _load_waypoints():
+    path = Path("tracks/waypoints.json")
+    waypoints = json.loads(path.read_text(encoding="utf-8"))
+    return {
+        name.replace("-", "_"): f"N {lat:.5f} E {lon:.5f}"
+        for name, (lat, lon) in waypoints.items()
+    }
+
+
+def _replace_metadata(file_name: str, metadata) -> str:
     text = _read_file(file_name)
-    for key, value in _DATA.items():
+    for key, value in metadata.items():
         sub = "{" + key + "}"
         # print(sub)
         text = text.replace(sub, value)
 
     fail = False
     for line in text.split("\n"):
-        if re.search(r"\{[A-Z_]+\}", line):
+        if re.search(r"\{[A-Z_][A-Z_0-9]*\}", line):
             print(f"NOT REPLACED: {line}")
             fail = True
     if fail:
@@ -193,10 +202,11 @@ def _insert_photos(text, days, *, pdf):
 
 
 def main():
-    source_report_text = _replace_metadata(_REPORT_NAME)
+    metadata = {**_DATA, **_load_waypoints()}
+    source_report_text = _replace_metadata(_REPORT_NAME, metadata)
     assert source_report_text
 
-    source_readme_text = _replace_metadata("source_readme.md")
+    source_readme_text = _replace_metadata("source_readme.md", metadata)
     _write_file("README.md", source_readme_text)
 
     photos_by_day = _load_photos()
@@ -263,6 +273,13 @@ def main():
         (_OUTPUT_REPORT_NAME_PDF, pdf_report_text, True),
         (_OUTPUT_REPORT_NAME_CH, ch_report_text, True),
     ):
+        if pdf:
+            # Keep each stop label and its coordinates on one line.
+            text = re.sub(
+                r"(?:MN-\d+&nbsp;)?\(`N \d+\.\d{5} E \d+\.\d{5}`\)",
+                lambda m: r"`\mbox{`{=latex}" + m[0] + "`}`{=latex}",
+                text,
+            )
         _write_file(name, _insert_photos(text, photos_by_day, pdf=pdf))
 
 

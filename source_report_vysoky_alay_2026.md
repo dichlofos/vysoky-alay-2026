@@ -6,9 +6,9 @@
 - Организация: {CLUB}
 - Руководитель: {LEADER}
 - Участников по маршрутке: {PEOPLE_COUNT}
-- Фактические сроки: {DATE_START} — {DATE_END}
-- Активная часть: {DATE_ACTIVE_START} — {DATE_ACTIVE_END} ({DURATION_ACTIVE} дней)
-- Плановые сроки: {DATE_START_PLAN} — {DATE_END_PLAN}
+- Фактические сроки: {DATE_START}\т {DATE_END}
+- Активная часть: {DATE_ACTIVE_START}\т {DATE_ACTIVE_END} ({DURATION_ACTIVE} дней)
+- Плановые сроки: {DATE_START_PLAN}\т {DATE_END_PLAN}
 - Заявленная протяжённость: {DISTANCE_PLAN} км
 - Маршрутная книжка: {MARSH_CIPHER}
 - Версия: {VERSION}, обновление {LAST_UPDATE}
@@ -19,7 +19,7 @@ TODO: детализировать раздел «Сводная информа�
 \begin{center}
 Федерация спортивного туризма России
 
-Федерация спортивного туризма – объединение туристов Москвы
+Федерация спортивного туризма\nobreakspace{}-- объединение туристов Москвы
 
 Горный Турклуб МГУ им. М. В. Ломоносова
 \end{center}

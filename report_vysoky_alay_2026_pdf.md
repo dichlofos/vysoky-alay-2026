@@ -1,5 +1,7 @@
 
 
+\newcommand{\reporttitle}{Высокий Алай, 2026, IV\nobreakspace{}к.с., Вельтищев М.Н.}
+
 \begin{center}
 Федерация спортивного туризма России
 
@@ -19,15 +21,15 @@
 \begin{center}
 \large
 о прохождении горного спортивного туристского маршрута \\
-IV категории сложности \\
+IV\nobreakspace{}категории сложности \\
 по Высокому Алаю (Памиро-Алай) \\
-в период с 11.07.2026 по 31.07.2026 года
+в период с 11.07.2026 по 31.07.2026\nobreakspace{}года
 \end{center}
 
 \vskip24pt
 
 \begin{center}
-Маршрутная книжка № \textbf{11/3-403} \\
+Маршрутная книжка №\nobreakspace{}\textbf{11/3-403} \\
 Руководитель группы \textbf{Вельтищев\,М.\,Н.} \\
 E-mail: \texttt{dichlofos-mv@yandex.ru}
 \end{center}
@@ -37,7 +39,7 @@ E-mail: \texttt{dichlofos-mv@yandex.ru}
 \hbox to \textwidth{\hfil\begin{minipage}{0.47\linewidth}
 Маршрутно-квалификационная комиссия Горного турклуба МГУ им.\,М.\,В.\,Ломоносова
 рассмотрела отчёт и считает, что маршрут может быть зачтён
-руководителю и всем участникам IV категорией сложности,
+руководителю и всем участникам IV\nobreakspace{}категорией сложности,
 кроме Хачатурова Владимира.\par
 
 \vskip12pt
@@ -61,11 +63,10 @@ E-mail: \texttt{dichlofos-mv@yandex.ru}
 \vfill
 
 \begin{center}
-Москва, 2026 г.
+Москва, 2026\nobreakspace{}г.
 \end{center}
 \thispagestyle{empty}
 \newpage
-
 
 # 1. Справочные сведения
 
@@ -87,8 +88,6 @@ E-mail: \texttt{dichlofos-mv@yandex.ru}
 
 ## 1.3. Общие справочные сведения о маршруте
 
-TODO: детализировать раздел «1.3. Общие справочные сведения о&nbsp;маршруте».
-
 | Характеристика | Значение |
 |---|---|
 | Вид туризма | Горный |
@@ -105,60 +104,77 @@ TODO: детализировать раздел «1.3. Общие справоч
 | Сроки активной части | 11.07.2026 — 30.07.2026 |
 | Продолжительность активной части, дней | 20 |
 | Ходовых дней | 20 |
-
-
-Фактические показатели: ходовых дней&nbsp;&ndash; 20; расстояние&nbsp;&ndash; TODO: рассчитать по треку; в&nbsp;зачёт&nbsp;&ndash; TODO: определить зачётный километраж; максимальная высота&nbsp;&ndash; TODO: уточнить по треку; максимальная высота ночёвки&nbsp;&ndash; TODO: уточнить по треку.
-
+| Пройдено по треку (2D), км | 177,5 |
+| В зачёт, км | 172 |
+| Максимальная высота по треку, м | 4620 |
+| Максимальная высота ночёвки, м | 4270 |
 
 ## 1.4. Нитка маршрута
 
 **Заявленная:**
 
-г. Ош&nbsp;&ndash; пос. Кызылташ&nbsp;&ndash; р. Сох&nbsp;&ndash; пос. Зардалы&nbsp;&ndash; р. Ходжиачкан&nbsp;&ndash; р. Янгидаван&nbsp;&ndash; р. Ходжаачкан&nbsp;&ndash; р. Тильбе&nbsp;&ndash; пер. Тильбе Центр. (2Б, 4560)&nbsp;&ndash; пер. Иолису Зап. (2А, 4360)&nbsp;&ndash; пер. ЛИАП Юж. (2А, 4600)&nbsp;&ndash; пер. Янгидаван Зап. (2Б, 4400)&nbsp;&ndash; р. Янгидаван Сев.&nbsp;&ndash; горячие источники Джилису&nbsp;&ndash; р. Джилису&nbsp;&ndash; пер. Снежный горб (2Б, 4520)&nbsp;&ndash; ледн. Абрамова&nbsp;&ndash; пер. Бокбаш Сев. (1Б, 4330)&nbsp;&ndash; р. Кутурган&nbsp;&ndash; р. Оксуу&nbsp;&ndash; пос. Карамык&nbsp;&ndash; г. Ош
+
+\begingroup
+\emergencystretch=4em
+
+
+г.&nbsp;Ош&nbsp;&ndash; пос.&nbsp;Кызылташ&nbsp;&ndash; р.&nbsp;Сох&nbsp;&ndash; пос.&nbsp;Зардалы&nbsp;&ndash; р.&nbsp;Ходжа-Ачкан&nbsp;&ndash; р.&nbsp;Янгидаван&nbsp;&ndash; р.&nbsp;Ходжа-Ачкан&nbsp;&ndash; р.&nbsp;Тильбе&nbsp;&ndash; пер.&nbsp;Тильбе&nbsp;Центр.&nbsp;(2Б,&nbsp;4560)&nbsp;&ndash; пер.&nbsp;Иолису&nbsp;Зап.&nbsp;(2А,&nbsp;4360)&nbsp;&ndash; пер.&nbsp;ЛИАП&nbsp;Юж.&nbsp;(2А,&nbsp;4600)&nbsp;&ndash; пер.&nbsp;Янгидаван&nbsp;Зап.&nbsp;(2Б,&nbsp;4400)&nbsp;&ndash; р.&nbsp;Янгидаван&nbsp;Сев.&nbsp;&ndash; горячие&nbsp;источники&nbsp;Джилису&nbsp;&ndash; р.&nbsp;Джилису&nbsp;&ndash; пер.&nbsp;Снежный&nbsp;горб&nbsp;(2Б,&nbsp;4520)&nbsp;&ndash; лед.&nbsp;Абрамова&nbsp;&ndash; пер.&nbsp;Бокбаш&nbsp;Сев.&nbsp;(1Б,&nbsp;4330)&nbsp;&ndash; р.&nbsp;Кутурган&nbsp;&ndash; р.&nbsp;Оксуу&nbsp;&ndash; пос.&nbsp;Карамык&nbsp;&ndash; г.&nbsp;Ош
+
+
+\par\endgroup
+
 
 **Пройденная:**
 
-Совпадает с&nbsp;заявленной.
+О&nbsp;доставке заброски к&nbsp;горячим источникам Джилису мы договорились заранее,
+так что самим заносить её по долине Янгидавана не пришлось.
+От слияния рек Ходжа-Ачкан и&nbsp;Тильбе сразу пошли вверх по Тильбе.
+В&nbsp;остальном нитка совпадает с&nbsp;заявленной.
+
+**Примечание:**
+
+В&nbsp;других отчётах Ходжа-Ачкан встречается также под названиями
+Ходжиачкан и&nbsp;Ходжаачкан. Это одна и&nbsp;та же река.
+
+\newpage
 
 ## 1.5. Обзорная карта района
 
-TODO: детализировать раздел «1.5. Обзорная карта района».
+### Сегмент&nbsp;1. Дни&nbsp;1–12
 
-### Сегмент 1
+![](images/cards/overview_1.jpg "От старта до MN-12")
 
-TODO: детализировать раздел «Сегмент 1».
+### Сегмент&nbsp;2. Дни&nbsp;12–20
 
-### Сегмент 2
+![](images/cards/overview_2.jpg "От поляны МГУ до финиша")
 
-TODO: детализировать раздел «Сегмент 2».
+Участок от &laquo;поляны МГУ&raquo; (MN-11) до MN-12 показан на обеих картах.
 
-### Сегмент 3
-
-TODO: детализировать раздел «Сегмент 3».
+\newpage
 
 ## 1.6. Высотный профиль маршрута
 
-TODO: детализировать раздел «1.6. Высотный профиль маршрута».
+![](images/cards/elevation.png "Высотный профиль маршрута")
 
 ## 1.7. Определяющие и&nbsp;предопределяющие препятствия
 
 Определяющие препятствия&nbsp;&ndash; перевалы 2Б, предопределяющие&nbsp;&ndash; перевалы 2А.
 
 |Препятствие|Кат. тр.|Высота|Хар-ка|Путь и&nbsp;способ прохождения|Ссылка|
-|-----|-|-|-|--------|-|
-|пер. Тильбе Центр.|2Б|4560|TODO|TODO|TODO|
-|пер. Иолису Зап.|2А|4360|TODO|TODO|TODO|
-|пер. ЛИАП Юж.|2А|4600|TODO|TODO|TODO|
-|пер. Янгидаван Зап.|2Б|4400|TODO|TODO|TODO|
-|пер. Снежный горб|2Б|4520|TODO|TODO|TODO|
+|----------------|------|-------|-----------|------------------------------------------|---------|
+|пер. Тильбе Центр.|2Б|4560|сн-лд-ос|На подъём снежный кулуар 30–40&deg;, на выходе перила по льду. Спуск в связках по леднику в обход ледопада|[Вестра](https://westra.ru/passes/Passes/1371)|
+|пер. Иолису Зап.|2А|4360|сн-лд-ск-ос|На подъём камни, снег и лёд (25&deg;). На спуск 4&nbsp;верёвки, из них первая через карниз по мокрым скалам, последние две по траве и конгломерату|[Вестра](https://westra.ru/passes/Passes/1350)|
+|пер. ЛИАП Юж.|2А|4600|сн-ск-ос|Подъём по мёрзлой осыпи и снегу (около 30&deg;). На спуск одна&nbsp;верёвка через снежный карниз, далее траверс скально-осыпного склона|[Вестра](https://westra.ru/passes/Passes/9627)|
+|пер. Янгидаван Зап.|2Б|4400|сн-лд-ос|На подъём траверс снежно-ледового склона 20–25&deg;, затем осыпь. На спуск 9&nbsp;верёвок по снегу и льду, включая траверс полки|[Вестра](https://westra.ru/passes/Passes/13246)|
+|пер. Снежный горб|2Б|4520|сн-лд|На подъём две&nbsp;верёвки по 50&nbsp;м по снежному склону 35–40&deg;. Спуск в связках по закрытому леднику Абрамова|[Вестра](https://westra.ru/passes/Passes/1414)|
 
-TODO: дополнить характеристики склонов, путь и&nbsp;способ прохождения и&nbsp;ссылки на каталог перевалов: в&nbsp;маршрутной книжке эти сведения не заполнены.
+\newpage
 
 ## 1.8. Состав группы
 
 |№|Ф.И.О|Г.р.|Туристский опыт|Макс. высота|Выс. ноч.|Должность|
 |-|-------|-|-----|-|-|-----|
-|1|Вельтищев Михаил Николаевич|1984|2х5 ГУ (Юго-Западный Памир), 2х3ГР (Кавказ, Кичик-Алай)|6500|6050|Руководитель|
+|1|Вельтищев Михаил Николаевич|1984|2х5&nbsp;ГУ (Юго-Западный Памир), 2х3ГР (Кавказ, Кичик-Алай)|6500|6050|Руководитель|
 |2|Гальперин Константин Юрьевич|1998|3ГУ (Кичик-Алай)|4690|4440|Снаряженец, финансист|
 |3|Гирагосова Ольга Геннадьевна|1987|3ГУ (Кавказ Центральный)|5645|3150|Фотограф, завхоз|
 |4|Ермишин Федор Дмитриевич|1989|3ГУ (Кичик-Алай)|4690|4440|Реммастер, фотограф, штурман-2|
@@ -172,7 +188,7 @@ TODO: дополнить характеристики склонов, путь �
 
 ### Сходы с маршрута
 
-На 2й день маршрута, 12.07.2026, по результатам консультации с&nbsp;врачами, принял решение
+На 2й&nbsp;день маршрута, 12.07.2026, по результатам консультации с&nbsp;врачами, принял решение
 сходить с&nbsp;маршрута Вова Хачатуров из-за воспаления зуба. Вова был отправлен вместе
 с&nbsp;сопровождающим (Федя Ермишин) в&nbsp;Баткен, где была оказана неотложная стоматологическая
 помощь. С&nbsp;учётом состояния дальнейшее сопровождение не требовалось, поэтому на следующий
@@ -195,6 +211,8 @@ TODO: дополнить характеристики склонов, путь �
 - Варгафтик Григорий Михайлович
 
 Полномочия МКК по выпуску&nbsp;&ndash; до четвёртой к.с. включительно.
+
+\newpage
 
 # 2. Описание туристско-спортивного маршрута
 
@@ -221,7 +239,7 @@ TODO: дополнить характеристики склонов, путь �
 под определение "повыше и&nbsp;посуше": на Высокий Алай.
 
 Идея похода также была навеяна мыслью &laquo;А&nbsp;не погулять ли по местам, где предки
-ходили 40 лет назад&raquo;&nbsp;&ndash; мои родственники давным-давно не раз посещали каньон Соха,
+ходили 40&nbsp;лет назад&raquo;&nbsp;&ndash; мои родственники давным-давно не раз посещали каньон Соха,
 а&nbsp;некоторые даже катались на горных лыжах по леднику Абрамова.
 
 Ещё одна традиционная идея: район не должен быть &laquo;проходным двором&raquo;,
@@ -232,9 +250,9 @@ TODO: дополнить характеристики склонов, путь �
 
 ### Маршрут
 
-За основу был взят маршрут Кирилла Львова образца 2023 года, также 4-й категории сложности.
+За основу был взят маршрут Кирилла Львова образца 2023&nbsp;года, также 4-й&nbsp;категории сложности.
 
-Район хорошо (если не идеально) подходит для 3-4 категорий: и&nbsp;2А, и&nbsp;2Б присутствуют
+Район хорошо (если не идеально) подходит для 3-4&nbsp;категорий: и&nbsp;2А, и&nbsp;2Б присутствуют
 в&nbsp;нужном количестве. Высоты до 5000, внизу жарко, наверху прохладно.
 
 К&nbsp;сожалению, самая вкусная часть района &laquo;испорчена&raquo; границей между Киргизией и&nbsp;Таджикистаном,
@@ -252,7 +270,7 @@ TODO: дополнить характеристики склонов, путь �
 эти идеи для будущих путешествий.
 
 С&nbsp;учётом того, что нам удалось договориться про заброску к&nbsp;источникам Джили-Су
-(и&nbsp;таким образом мы экономили два дня), удалось утолкать маршрут в&nbsp;20 дней.
+(и&nbsp;таким образом мы экономили два&nbsp;дня), удалось утолкать маршрут в&nbsp;20&nbsp;дней.
 
 ### Техническая и&nbsp;физическая подготовка
 
@@ -274,7 +292,7 @@ TODO: дополнить характеристики склонов, путь �
 всё остальное&nbsp;&ndash; не более, чем ориентир.
 
 Особенностью нашего маршрута в&nbsp;сочетании с&nbsp;составом группы стало длинное второе
-кольцо (13 дней). Это создавало неиллюзорный вес рюкзаков, о&nbsp;чём участникам
+кольцо (13&nbsp;дней). Это создавало неиллюзорный вес рюкзаков, о&nbsp;чём участникам
 было сказано ещё при подготовке: крепитесь. В&nbsp;этом плане группа отработала
 идеально: отстающих разгружали, бегущим впереди досыпали веса с&nbsp;отстающих,
 в&nbsp;итоге на протяжении всего маршрута группа практически не растягивалась.
@@ -293,9 +311,9 @@ TODO: дополнить характеристики склонов, путь �
 долина с&nbsp;р. Кызылсу. По сравнению с&nbsp;общим названием района наша нитка занимала
 довольно небольшой участок: узел Тандыкуль&nbsp;&ndash; Янгидаван и&nbsp;район ледника Абрамова.
 
-Высшая точка района&nbsp;&ndash; п. Тандыкуль (5544 м), рядом с&nbsp;ним расположен
-Снежный Шатер (5529 м). Среди других заметных вершин&nbsp;&ndash; Айлама (5428 м)
-и&nbsp;Янгидаван (5046 м). Вершины острые, скалистые, гребни сильно расчленены,
+Высшая точка района&nbsp;&ndash; п. Тандыкуль (5544&nbsp;м), рядом с&nbsp;ним расположен
+Снежный Шатер (5529&nbsp;м). Среди других заметных вершин&nbsp;&ndash; Айлама (5428&nbsp;м)
+и&nbsp;Янгидаван (5046&nbsp;м). Вершины острые, скалистые, гребни сильно расчленены,
 скалы часто разрушены. Большая высота здесь не обязательно означает
 большую техническую сложность, но и&nbsp;невысокий перевал может оказаться
 неприятным за счёт характера склонов и&nbsp;подходов.
@@ -307,8 +325,8 @@ TODO: дополнить характеристики склонов, путь �
 и&nbsp;Джаманкырчин появляются широкие ледниковые котловины. Дальше расположены
 Дугоба, связанная с&nbsp;Алайским и&nbsp;Коллекторским хребтами, и&nbsp;Кичик-Алай.
 
-Для нашего захода основными долинами были Сох и&nbsp;Ходжиачкан. От долины
-Ходжиачкана маршрут уходил вверх по Тильбе, а&nbsp;техническая часть связывала
+Для нашего захода основными долинами были Сох и&nbsp;Ходжа-Ачкан. От долины
+Ходжа-Ачкана маршрут уходил вверх по Тильбе, а&nbsp;техническая часть связывала
 верховья Тильбе, Иолису и&nbsp;Янгидавана. Спуск по Янгидавану Северному приводил
 к&nbsp;источникам Джилису; отсюда мы поднимались по долине Джилису к&nbsp;Снежному Горбу
 и&nbsp;леднику Абрамова. Выход через Бокбаш Северный шёл по долинам Кутургана
@@ -319,9 +337,9 @@ TODO: дополнить характеристики склонов, путь �
 Тандыкуль, Тильбе Западный и&nbsp;Восточный, Иолису, Янгидаван Южный.
 На нашем пути ледники были и&nbsp;самостоятельными участками маршрута, и&nbsp;частью
 перевалов: трещины, ледопады, морены, снежные карнизы&nbsp;&ndash; всё это здесь есть.
-Основные перевалы нашей нитки лежали на высотах 4300-4600 м.
+Основные перевалы нашей нитки лежали на высотах 4300-4600&nbsp;м.
 При этом подходы начинались с&nbsp;гораздо меньших высот: первая ночёвка близ
-Зардалы была примерно на 1740 м, так что времени на акклиматизацию
+Зардалы была примерно на 1740&nbsp;м, так что времени на акклиматизацию
 и&nbsp;подъём по долинам нужно закладывать достаточно.
 
 Горы здесь умеют впечатлить масштабом. Ледник Янгидаван Южный с&nbsp;вершинами
@@ -338,15 +356,15 @@ TODO: дополнить характеристики склонов, путь �
 иной раз из описания неясно, действительно ли там нельзя пройти или авторы просто
 не ходили этим путём.
 
-Внизу жарко. В&nbsp;солнечные дни мы устраивали сиесты по 2-3 часа, после чего продолжали
+Внизу жарко. В&nbsp;солнечные дни мы устраивали сиесты по 2-3&nbsp;часа, после чего продолжали
 движение. В&nbsp;долинах есть деревья и&nbsp;кустарники, а&nbsp;местами растут абрикосы, которые
 стали для группы отдельным источником радости. Наверху прохладнее, но в&nbsp;нашем походе
 ночёвки в&nbsp;целом были тёплыми, в&nbsp;том числе на льду. Дожди были, но они не особо мешали,
-поскольку чаще всего были вечером или ночью. Откровенно плохая погода была всего 1 день
+поскольку чаще всего были вечером или ночью. Откровенно плохая погода была всего 1&nbsp;день
 за весь поход.
 
 Характер перевалов сильно зависит от состояния снега. На нескольких перевалах
-у&nbsp;нас его было больше, чем у&nbsp;группы Львова в&nbsp;2023 году, и&nbsp;часть склонов удалось
+у&nbsp;нас его было больше, чем у&nbsp;группы Львова в&nbsp;2023&nbsp;году, и&nbsp;часть склонов удалось
 пройти без перил. В&nbsp;другой сезон тот же путь может оказаться ледовым или осыпным.
 Камнеопасность при этом никуда не делась: особенно запомнился Снежный Горб,
 где камни летели уже во время нашего подхода к&nbsp;перевальному взлёту.
@@ -361,7 +379,7 @@ TODO: дополнить характеристики склонов, путь �
 
 ## 2.3. Туристские возможности района
 
-Район хорошо подходит для походов 3-4 к.с. Перевалов 2А и&nbsp;2Б достаточно,
+Район хорошо подходит для походов 3-4&nbsp;к.с. Перевалов 2А и&nbsp;2Б достаточно,
 причём можно сочетать разные виды рельефа и&nbsp;способы работы. Но рассчитывать,
 что &laquo;тройка&raquo; здесь обязательно будет простой, не стоит: трудоёмкость подходов,
 переправы и&nbsp;неудобные долины от категории перевалов не зависят.
@@ -373,7 +391,7 @@ TODO: дополнить характеристики склонов, путь �
 расстояния между препятствиями, возможность заброски и&nbsp;выхода из долин.
 
 Варгафтик отмечает ограниченный выбор перевалов 1Б и&nbsp;большую трудоёмкость района
-для походов 2 к.с. Для старших категорий он рассматривает более сложные препятствия
+для походов 2&nbsp;к.с. Для старших категорий он рассматривает более сложные препятствия
 и&nbsp;восхождения, в&nbsp;том числе в&nbsp;массиве Снежного Шатра; Львов также упоминает
 возможность объединения района с&nbsp;Матчой.
 
@@ -383,17 +401,17 @@ TODO: дополнить характеристики склонов, путь �
 
 ## 2.4. Транспортная доступность
 
-Мы заезжали из Оша через Баткен до Кызылташа; дорога заняла около 6 часов.
+Мы заезжали из Оша через Баткен до Кызылташа; дорога заняла около 6&nbsp;часов.
 При этом Кызылташ уже не является последней точкой, до которой можно доехать:
-по состоянию на июль 2026 года неплохая автомобильная дорога идёт до Зардалы
+по состоянию на июль&nbsp;2026&nbsp;года неплохая автомобильная дорога идёт до Зардалы
 и&nbsp;далее до погранпоста, по ней проезжает внедорожник.
 
 Во время нашего посещения между Кызылташем и&nbsp;Зардалы шли строительные работы
-на участке длиной около 300 м. Дорогу на несколько часов в&nbsp;день перекрывали,
+на участке длиной около 300&nbsp;м. Дорогу на несколько часов в&nbsp;день перекрывали,
 но какого-то понятного графика перекрытий мы не выявили. Это нужно учитывать
 при планировании заезда, особенно если хочется в&nbsp;тот же день уйти дальше.
 
-Старая тропа по каньону Соха, по которой группа Львова проходила в&nbsp;2023 году,
+Старая тропа по каньону Соха, по которой группа Львова проходила в&nbsp;2023&nbsp;году,
 на нашем пути оказалась разрушена при строительстве дороги. Мы попробовали
 пойти по ней, вовремя развернулись и&nbsp;дальше шли по дороге. Она чуть длиннее,
 зато идти по ней заметно быстрее.
@@ -411,7 +429,7 @@ TODO: дополнить характеристики склонов, путь �
 Потенциально, наличие автодороги до погранпоста упрощает задачу, если нужно
 решать проблемы с бумагами: пешком до Баткена не набегаешься.
 
-Выходили мы в&nbsp;Карамык, откуда ехали в&nbsp;Ош около 5 часов. Дорога хорошая,
+Выходили мы в&nbsp;Карамык, откуда ехали в&nbsp;Ош около 5&nbsp;часов. Дорога хорошая,
 до Сары-Таша во время нашего проезда был отличный асфальт без участков ремонта.
 
 ## 2.5. Возможности организации закупки и&nbsp;заброски
@@ -431,7 +449,7 @@ TODO: дополнить характеристики склонов, путь �
 Для нашей нитки это позволяло не тратить отдельные дни на самостоятельный
 занос заброски, как делала группа Львова. Обратная сторона&nbsp;&ndash; длинная автономная
 часть до её получения и&nbsp;соответствующий вес рюкзаков. После источников еды
-оставалось на 6-7 дней, и&nbsp;жить стало заметно приятнее.
+оставалось на 6-7&nbsp;дней, и&nbsp;жить стало заметно приятнее.
 
 Сами источники&nbsp;&ndash; хорошее место, чтобы помыться, постираться и&nbsp;немного отдохнуть
 между частями маршрута. Рядом живут люди, приезжают отдыхающие, угощают пловом.
@@ -439,12 +457,12 @@ TODO: дополнить характеристики склонов, путь �
 
 Газ традиционно был заказан у Юры Траченко (https://kyrgyzadvent.com/)
 с доставкой в Ош, с получением в офисе Лады Хасановой. Газ Kovea,
-цена в районе 1000 рублей за баллон 450&nbsp;гр, доставка входит в эту цену.
+цена в районе 1000&nbsp;рублей за баллон 450&nbsp;гр, доставка входит в эту цену.
 
 Как мы неоднократно писали в предыдущих отчётах, продукты в Оше закупать теоретически
 можно, но ассортимент хуже, чем в Москве, а цены точно не ниже московских.
 Поэтому считаем более практичным вариант доплаты за одно дополнительное место
-багажа на группу (как правило, лишних 20 кг уже хватает, по крайней мере
+багажа на группу (как правило, лишних 20&nbsp;кг уже хватает, по крайней мере
 для нашей раскладки). В прошлом году мы потерпели неудачу при поиске
 сгущёного молока (в местных магазинах оно было, но с растительным жиром,
 а это не так вкусно).
@@ -468,8 +486,6 @@ TODO: дополнить характеристики склонов, путь �
 SMS работает нормально (с вероятностью потери SMS около 10%). Необходимости
 звонить со спутника не было, поскольку там, где связь была нужна, пользовались
 наличием сотовой связи в роуминге.
-
-\newpage
 
 ## 2.10. График движения (плановый)
 
@@ -507,7 +523,44 @@ SMS работает нормально (с вероятностью потер�
 
 ## 2.11. График движения (фактический)
 
-TODO: детализировать раздел «2.11. График движения (фактический)».
+Способ передвижения&nbsp;&ndash; пешком, если не указано иное. Расстояния приведены
+в&nbsp;километрах, высоты&nbsp;&ndash; в&nbsp;метрах. Набор (H+), сброс (H−) и&nbsp;максимальная
+высота за день (H-макс) посчитаны по GPS-треку. Высоты ночёвок (Н-сон)
+приведены по описанию маршрута, поэтому могут немного отличаться от показаний GPS.
+
+|Дата|День|Участок маршрута|2D|3D|H+|H−|H-макс|Н-сон|ЧХВ|ГХВ|
+|------|----:|--------------------------------------------|----:|----:|-----:|-----:|--------:|------:|--------:|--------:|
+|11.07|1|Ош&nbsp;&ndash; Баткен&nbsp;&ndash; Кызылташ (авто)|||||||||
+|11.07|1|у&nbsp;пос.&nbsp;Кызылташ&nbsp;&ndash; д.р.&nbsp;Сох&nbsp;&ndash; Зардалы|8,2|8,7|791|742|1870|1740|2:34|2:50|
+|12.07|2|м.н.&nbsp;&ndash; погранпост (занос заброски)&nbsp;&ndash; м.н.|8,1|8,2|246|222|1780|1740|2:07|2:07|
+|13.07|3|м.н.&nbsp;&ndash; погранпост&nbsp;&ndash; д.р.&nbsp;Ходжа-Ачкан|12,1|12,6|660|489|1930|1930|4:17|4:57|
+|14.07|4|м.н.&nbsp;&ndash; мост через р.&nbsp;Кулуб&nbsp;&ndash; пастбища у&nbsp;киш.&nbsp;Шивер|12,9|13,6|894|480|2350|2340|5:50|6:49|
+|15.07|5|м.н.&nbsp;&ndash; устье р.&nbsp;Тильбе&nbsp;&ndash; подъём по д.р.&nbsp;Тильбе|10,1|10,9|870|525|2760|2700|5:56|7:12|
+|16.07|6|м.н.&nbsp;&ndash; навеска на пр.берег р.&nbsp;Тильбе&nbsp;&ndash; верх.&nbsp;р.&nbsp;Тильбе|4,5|4,9|476|145|3080|3090|9:09|10:15|
+|17.07|7|м.н.&nbsp;&ndash; верховья р.&nbsp;Тильбе. Занос заброски на ледник и&nbsp;возвращение в&nbsp;лагерь|7,5|8,2|973|367|3970|3650|6:39|8:04|
+|18.07|8|м.н.&nbsp;&ndash; лед.&nbsp;Тильбе&nbsp;&ndash; под пер.&nbsp;Тильбе&nbsp;Центр.|3,4|3,6|556|27|4200|4190|3:05|3:35|
+|19.07|9|м.н.&nbsp;&ndash; пер.&nbsp;Тильбе&nbsp;Центр.&nbsp;(2Б)&nbsp;&ndash; морена лед.&nbsp;Тильбе&nbsp;Вост.|6,9|7,6|456|932|4570|3730|6:52|8:17|
+|20.07|10|м.н.&nbsp;&ndash; лед.&nbsp;Тильбе&nbsp;Вост.&nbsp;&ndash; под пер.&nbsp;Иолису&nbsp;Зап.|6,4|7,1|897|485|4080|4090|5:57|7:17|
+|21.07|11|м.н.&nbsp;&ndash; пер.&nbsp;Иолису&nbsp;Зап.&nbsp;(2А)&nbsp;&ndash; лед.&nbsp;Иолису&nbsp;Зап.&nbsp;&ndash; &laquo;поляна&nbsp;МГУ&raquo;|7,0|7,7|350|1130|4360|3380|9:36|10:01|
+|22.07|12|м.н.&nbsp;&ndash; лед.&nbsp;Иолису&nbsp;Вост.&nbsp;&ndash; под пер.&nbsp;ЛИАП&nbsp;Юж.|4,4|4,8|984|127|4240|4220|4:07|4:59|
+|23.07|13|м.н.&nbsp;&ndash; пер.&nbsp;ЛИАП&nbsp;Юж.&nbsp;(2А)&nbsp;&ndash; лед.&nbsp;Янгидаван&nbsp;Юж.&nbsp;&ndash; под пер.&nbsp;Янгидаван&nbsp;Зап.|7,0|7,8|763|756|4620|4270|7:42|8:31|
+|24.07|14|м.н.&nbsp;&ndash; пер.&nbsp;Янгидаван&nbsp;Зап.&nbsp;(2Б)&nbsp;&ndash; д.р.&nbsp;Янгидаван&nbsp;Сев.|6,2|6,8|313|1016|4420|3540|9:59|10:20|
+|25.07|15|м.н.&nbsp;&ndash; д.р.&nbsp;Янгидаван&nbsp;Сев.&nbsp;&ndash; кош (заброска)&nbsp;&ndash; гор.ист.&nbsp;Джилису|12,4|12,7|150|798|3550|2890|3:41|4:38|
+|26.07|16|м.н.&nbsp;&ndash; подъём по д.р.&nbsp;Жылуу-Суу (Джилису)|9,1|9,4|816|226|3530|3490|4:01|5:16|
+|27.07|17|м.н.&nbsp;&ndash; д.р.&nbsp;Жылуу-Суу&nbsp;&ndash; под пер.&nbsp;Снежный&nbsp;Горб|11,0|11,5|939|267|4160|4160|7:49|9:22|
+|28.07|18|м.н.&nbsp;&ndash; пер.&nbsp;Снежный&nbsp;Горб&nbsp;(2Б)&nbsp;&ndash; лед.&nbsp;Абрамова|7,0|7,3|413|549|4520|4040|8:29|9:45|
+|29.07|19|м.н.&nbsp;&ndash; пер.&nbsp;Бокбаш&nbsp;Сев.&nbsp;(1Б)&nbsp;&ndash; д.р.&nbsp;Кутурган|11,8|12,3|371|1168|4340|3220|5:42|7:42|
+|30.07|20|м.н.&nbsp;&ndash; д.р.&nbsp;Кутурган&nbsp;&ndash; д.р.&nbsp;Ок-Суу&nbsp;&ndash; пос.&nbsp;Кара-Тейит&nbsp;&ndash; окрестности Карамыка|21,4|21,5|120|1013|3220|2340|5:23|7:04|
+|31.07|21|пос.&nbsp;Карамык&nbsp;&ndash; г.&nbsp;Ош (авто)|||||||||
+|||**Итого пешком**|177,5|187,3|12039|11464|||118:55|139:01|
+
+Всего прошли 177,5&nbsp;км (в&nbsp;зачёт 172&nbsp;км).
+Для зачёта расстояния считали по трекам на плоскости (2D), без учёта перепадов высот.
+В&nbsp;колонке 3D приведены расстояния с&nbsp;учётом перепадов высот.
+Итоги посчитаны до округления дневных значений.
+В&nbsp;зачёт не включали обратный путь после заноса забросок&nbsp;&ndash;
+от погранпоста до лагеря на второй день (около 4&nbsp;км)
+и&nbsp;по леднику Тильбе на седьмой день (около 1,5&nbsp;км).
 
 \newpage
 
@@ -527,11 +580,11 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 | Ориентация склонов | З&nbsp;&ndash; В |
 | Характер склонов | сн-лд-ос |
 | Дата и&nbsp;направление | 19.07.2026 в&nbsp;напр. р.&nbsp;Тильбе Вост. (В) со стороны р.&nbsp;Тильбе Зап. (З) |
-| Снята записка | TODO |
+| Снята записка | Львов К.В., Горный Турклуб МГУ, 27.07.2023 |
 
 \newpage
 
-### День 1. 11 июля 2026 года
+### День&nbsp;1. 11&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/01_0711_ele.png "День 1: Высотный профиль")
 
@@ -556,47 +609,47 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 В&nbsp;20:52 встаём на ночёвку на каменисто-земляной поляне на высоте
 1740&nbsp;м. Место ночёвки `\mbox{`{=latex}MN-1&nbsp;(`N 39.65322 E 70.95329`)`}`{=latex}. До Зардалы по тропе остаётся около 500&nbsp;м.
 
-![](images/sampled/01_001_07.11_15.10_6361cb15_krasota-na-puti-k-tochke-starta.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_001_07.11_15.10_6361cb15_krasota-na-puti-k-tochke-starta.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/01_002_07.11_16.23_1ba7e930_zdes-mashina-perezhidala-dozhd.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_002_07.11_16.23_1ba7e930_zdes-mashina-perezhidala-dozhd.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/01_003_07.11_16.24_d84c73e1_povorot-zalivaetsya-ruchyom-zhdyom-s.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_003_07.11_16.24_d84c73e1_povorot-zalivaetsya-ruchyom-zhdyom-s.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/01_004_07.11_17.16_898cb7a2_eshchyo-nemnogo-krasivykh-kanonov-bliz-kyzyl-tasha.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_004_07.11_17.16_898cb7a2_eshchyo-nemnogo-krasivykh-kanonov-bliz-kyzyl-tasha.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/01_005_07.11_17.38_bebebb4e_dalshe-mashina-ne-proydyot-vygruzhaemsya.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_005_07.11_17.38_bebebb4e_dalshe-mashina-ne-proydyot-vygruzhaemsya.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/01_006_07.11_17.57_095b4258_dostraivaemyy-fragment-dorogi-do-zardaly.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_006_07.11_17.57_095b4258_dostraivaemyy-fragment-dorogi-do-zardaly.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/01_007_07.11_17.59_10397f70_konets-stroyashchegosya-uchastka-kanon-r-sokh.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_007_07.11_17.59_10397f70_konets-stroyashchegosya-uchastka-kanon-r-sokh.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/01_008_07.11_18.09_bdc1cf1b_kanon-r-sokh.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_008_07.11_18.09_bdc1cf1b_kanon-r-sokh.jpg ""){width=16cm}\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_009_07.11_18.19_ea34ebe2_popytka-proyti-po-staroy-trope-v-kanone.jpg ""){width=16cm}\par\small N 39.68224 E 70.93351\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_009_07.11_18.19_ea34ebe2_popytka-proyti-po-staroy-trope-v-kanone.jpg ""){width=16cm}\par\small N 39.68224 E 70.93351\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_010_07.11_18.25_683f1303_dalshe-tropy-net.jpg ""){width=16cm}\par\small N 39.68053 E 70.93469\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_010_07.11_18.25_683f1303_dalshe-tropy-net.jpg ""){width=16cm}\par\small N 39.68053 E 70.93469\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_011_07.11_18.27_77bc76bb_gde-to-nad-strelkoy-eshchyo-4-goda-nazad-byla-tropa.jpg ""){width=16cm}\par\small N 39.68047 E 70.93458\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_011_07.11_18.27_77bc76bb_gde-to-nad-strelkoy-eshchyo-4-goda-nazad-byla-tropa.jpg ""){width=16cm}\par\small N 39.68047 E 70.93458\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_012_07.11_19.10_5bfa9078_vernulis-na-put-istinnyy.jpg ""){width=16cm}\par\small N 39.68179 E 70.93447\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_012_07.11_19.10_5bfa9078_vernulis-na-put-istinnyy.jpg ""){width=16cm}\par\small N 39.68179 E 70.93447\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_013_07.11_19.23_701252ea_vid-na-protivopolozhnyy-bereg-r-sokh.jpg ""){width=16cm}\par\small N 39.68300 E 70.94124\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_013_07.11_19.23_701252ea_vid-na-protivopolozhnyy-bereg-r-sokh.jpg ""){width=16cm}\par\small N 39.68300 E 70.94124\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_014_07.11_19.23_39bc0028_prosto-krasivoe-predzakatnoe.jpg ""){width=16cm}\par\small N 39.68299 E 70.94123\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_014_07.11_19.23_39bc0028_prosto-krasivoe-predzakatnoe.jpg ""){width=16cm}\par\small N 39.68299 E 70.94123\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_015_07.11_19.33_2dc8e8bf_obshchiy-vid-kanona-r-sokh.jpg ""){width=16cm}\par\small N 39.67922 E 70.93577\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_015_07.11_19.33_2dc8e8bf_obshchiy-vid-kanona-r-sokh.jpg ""){width=16cm}\par\small N 39.67922 E 70.93577\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_016_07.11_20.08_5483fb07_doroga-vmesto-tropy.jpg ""){width=16cm}\par\small N 39.66871 E 70.94191\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_016_07.11_20.08_5483fb07_doroga-vmesto-tropy.jpg ""){width=16cm}\par\small N 39.66871 E 70.94191\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_017_07.11_20.13_e96c4e7d_novyy-most-cherez-r-sokh.jpg ""){width=16cm}\par\small N 39.66569 E 70.94289\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_017_07.11_20.13_e96c4e7d_novyy-most-cherez-r-sokh.jpg ""){width=16cm}\par\small N 39.66569 E 70.94289\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_018_07.11_20.28_a5aa6f4d_vykhod-iz-kanona-k-kish-zardaly.jpg ""){width=16cm}\par\small N 39.65847 E 70.94974\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_018_07.11_20.28_a5aa6f4d_vykhod-iz-kanona-k-kish-zardaly.jpg ""){width=16cm}\par\small N 39.65847 E 70.94974\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/01_019_07.11_20.37_f6be0951_vykhod-iz-kanona-k-kish-zardaly.jpg ""){width=16cm}\par\small N 39.65352 E 70.95337\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/01_019_07.11_20.37_f6be0951_vykhod-iz-kanona-k-kish-zardaly.jpg ""){width=16cm}\par\small N 39.65352 E 70.95337\par\End{minipage}
 
 \newpage
 
-### День 2. 12 июля 2026 года
+### День&nbsp;2. 12&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/02_0712_ele.png "День 2: Высотный профиль")
 
@@ -659,15 +712,15 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 каменисто-земляной поляне (1740&nbsp;м). Ночуем здесь же, `\mbox{`{=latex}MN-2&nbsp;(`N 39.65322 E 70.95329`)`}`{=latex}.
 Идёт небольшой дождь.
 
-![](images/sampled/02_001_07.12_06.17_196eab37_mn-1-bliz-zardaly.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/02_001_07.12_06.17_196eab37_mn-1-bliz-zardaly.jpg ""){width=16cm}\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/02_002_07.12_11.20_e42248ef_podkhody-k-pogranpostu.jpg ""){width=16cm}\par\small N 39.63400 E 70.97058\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/02_002_07.12_11.20_e42248ef_podkhody-k-pogranpostu.jpg ""){width=16cm}\par\small N 39.63400 E 70.97058\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/02_003_07.12_16.53_69812522_borba-s-urozhaem-abrikosov.jpg ""){width=16cm}\par\small N 39.65320 E 70.95330\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/02_003_07.12_16.53_69812522_borba-s-urozhaem-abrikosov.jpg ""){width=16cm}\par\small N 39.65320 E 70.95330\par\End{minipage}
 
 \newpage
 
-### День 3. 13 июля 2026 года
+### День&nbsp;3. 13&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/03_0713_ele.png "День 3: Высотный профиль")
 
@@ -703,7 +756,7 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 переходим р. Ак-Терек (приток р. Сох) по автомобильному мосту.
 В&nbsp;14:38 доходим до погранпоста (1770&nbsp;м), ждём проверки документов.
 
-Полтора часа ушло на то,
+Полтора&nbsp;часа ушло на то,
 чтобы в очередной раз позвонить Жунусбеку, сообщить ему, что пропуск
 опять не совсем правильный. Однако сработал такой механизм: каким-то
 образом Баткенское погрануправление согласилось нас пропустить и
@@ -726,7 +779,7 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 
 С&nbsp;17:33 до 17:43 отдыхаем на высоте 1790&nbsp;м. В 18:15 проходим обитаемый
 кош, при нём есть источник чистой воды. Привал с&nbsp;18:36 до 18:46&nbsp;&ndash;
-на высоте 1870&nbsp;м. Ещё один привал делаем с&nbsp;19:17 до 19:27.
+на высоте 1870&nbsp;м. Ещё один&nbsp;привал делаем с&nbsp;19:17 до 19:27.
 
 В&nbsp;19:57 встаём на ночёвку на травянистой поляне рядом с&nbsp;тропой
 на крутом берегу р.&nbsp;Ходжа-Ачкан (1930&nbsp;м). Место ночёвки `\mbox{`{=latex}MN-3&nbsp;(`N 39.62563 E 71.04760`)`}`{=latex}.
@@ -736,49 +789,49 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 
 После ужина идёт небольшой дождь.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_001_07.13_13.48_5c4977bf_ulitsy-kish-zardaly.jpg ""){width=16cm}\par\small N 39.64296 E 70.95651\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_001_07.13_13.48_5c4977bf_ulitsy-kish-zardaly.jpg ""){width=16cm}\par\small N 39.64296 E 70.95651\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_002_07.13_14.21_24f03230_most-cherez-r-ak-terek-pr-sokha-bliz-pogranposta.jpg ""){width=16cm}\par\small N 39.63175 E 70.97174\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_002_07.13_14.21_24f03230_most-cherez-r-ak-terek-pr-sokha-bliz-pogranposta.jpg ""){width=16cm}\par\small N 39.63175 E 70.97174\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_003_07.13_14.24_6f124677_tochka-kontrolya-pogranpropuskov.jpg ""){width=16cm}\par\small N 39.63095 E 70.97352\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_003_07.13_14.24_6f124677_tochka-kontrolya-pogranpropuskov.jpg ""){width=16cm}\par\small N 39.63095 E 70.97352\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_004_07.13_16.08_3307e7eb_spusk-ot-pogranposta-k-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.62958 E 70.97898\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_004_07.13_16.08_3307e7eb_spusk-ot-pogranposta-k-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.62958 E 70.97898\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_005_07.13_16.09_49aea712_spusk-k-mostu-cherez-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.62990 E 70.97911\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_005_07.13_16.09_49aea712_spusk-k-mostu-cherez-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.62990 E 70.97911\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_006_07.13_16.10_22403b52_most-cherez-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.63009 E 70.97894\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_006_07.13_16.10_22403b52_most-cherez-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.63009 E 70.97894\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_007_07.13_16.13_3f415701_vykhod-na-tropu-vdol-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.63038 E 70.98027\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_007_07.13_16.13_3f415701_vykhod-na-tropu-vdol-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.63038 E 70.98027\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_008_07.13_16.21_e66fbeb2_kharakter-tropy-vdol-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.62858 E 70.98472\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_008_07.13_16.21_e66fbeb2_kharakter-tropy-vdol-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.62858 E 70.98472\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_009_07.13_16.34_f782f9f5_pervyy-prival-vne-naselyonki-ura.jpg ""){width=16cm}\par\small N 39.62800 E 70.98972\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_009_07.13_16.34_f782f9f5_pervyy-prival-vne-naselyonki-ura.jpg ""){width=16cm}\par\small N 39.62800 E 70.98972\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_010_07.13_16.56_6202a5ea_obkhod-skalnykh-prizhimov-sverkhu.jpg ""){width=16cm}\par\small N 39.62682 E 70.99661\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_010_07.13_16.56_6202a5ea_obkhod-skalnykh-prizhimov-sverkhu.jpg ""){width=16cm}\par\small N 39.62682 E 70.99661\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_011_07.13_16.58_84f56a16_nebolshie-uchastki-stupeney-na-trope.jpg ""){width=16cm}\par\small N 39.62667 E 70.99740\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_011_07.13_16.58_84f56a16_nebolshie-uchastki-stupeney-na-trope.jpg ""){width=16cm}\par\small N 39.62667 E 70.99740\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_012_07.13_17.05_d20ee49f_peschanye-rasshireniya-udobny-dlya-privalov.jpg ""){width=16cm}\par\small N 39.62611 E 71.00146\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_012_07.13_17.05_d20ee49f_peschanye-rasshireniya-udobny-dlya-privalov.jpg ""){width=16cm}\par\small N 39.62611 E 71.00146\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_013_07.13_17.19_b35ba175_konglomeratnye-sklony-vdol-reki.jpg ""){width=16cm}\par\small N 39.62236 E 71.00509\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_013_07.13_17.19_b35ba175_konglomeratnye-sklony-vdol-reki.jpg ""){width=16cm}\par\small N 39.62236 E 71.00509\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_014_07.13_17.58_f25c84bb_vechernee-solnyshko.jpg ""){width=16cm}\par\small N 39.61910 E 71.01456\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_014_07.13_17.58_f25c84bb_vechernee-solnyshko.jpg ""){width=16cm}\par\small N 39.61910 E 71.01456\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_015_07.13_18.06_fe80ee8f_kosh-v-doline-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.62105 E 71.01791\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_015_07.13_18.06_fe80ee8f_kosh-v-doline-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.62105 E 71.01791\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_016_07.13_18.14_c4e6a0ae_obitaemyy-kosh-i-istochnik-chistoy-vody.jpg ""){width=16cm}\par\small N 39.62142 E 71.01972\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_016_07.13_18.14_c4e6a0ae_obitaemyy-kosh-i-istochnik-chistoy-vody.jpg ""){width=16cm}\par\small N 39.62142 E 71.01972\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/03_017_07.13_18.55_7ac603de_eshchyo-odin-obkhod-prizhima-reki.jpg ""){width=16cm}\par\small N 39.62478 E 71.02945\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_017_07.13_18.55_7ac603de_eshchyo-odin-obkhod-prizhima-reki.jpg ""){width=16cm}\par\small N 39.62478 E 71.02945\par\End{minipage}
 
-![](images/sampled/03_018_07.13_19.49_4a18b0e6_most-na-protivopolozhnyy-bereg-r-khodzha-achkan.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_018_07.13_19.49_4a18b0e6_most-na-protivopolozhnyy-bereg-r-khodzha-achkan.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/03_019_07.13_19.54_914dee07_sbor-abrikosov-na-meste-nochyovki.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_019_07.13_19.54_914dee07_sbor-abrikosov-na-meste-nochyovki.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/03_020_07.13_20.20_8b15bd85_mn-3-lager-pod-abrikosovymi-derevyami.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/03_020_07.13_20.20_8b15bd85_mn-3-lager-pod-abrikosovymi-derevyami.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
-### День 4. 14 июля 2026 года
+### День&nbsp;4. 14&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/04_0714_ele.png "День 4: Высотный профиль")
 
@@ -820,7 +873,7 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 В&nbsp;14:09 выходим с&nbsp;обеда. Продолжаем идти вверх по р.&nbsp;Ходжа-Ачкан,
 река слева ПХД. В&nbsp;14:50 делаем привал на высоте 2290&nbsp;м, сидим на траве
 среди камней. В&nbsp;14:59 выходим. Облачно, дождя нет. С&nbsp;15:38 до 15:47
-ещё один привал на высоте 2310&nbsp;м.
+ещё один&nbsp;привал на высоте 2310&nbsp;м.
 
 В кишлаке нас гостеприимно зовут перекусить лепёшками, айраном
 и иными вкусностями, мы соглашаемся. Сейчас время есть на такое,
@@ -834,43 +887,43 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 с&nbsp;чистой водой. В&nbsp;17:35 встаём на ночёвку на травянистой поляне
 (2340&nbsp;м). Место ночёвки `\mbox{`{=latex}MN-4&nbsp;(`N 39.63990 E 71.14099`)`}`{=latex}. Во время ужина идёт небольшой дождь.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_001_07.14_07.13_db38e999_kharakter-tropy-na-puti-k-kish-kulub.jpg ""){width=16cm}\par\small N 39.61809 E 71.05942\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_001_07.14_07.13_db38e999_kharakter-tropy-na-puti-k-kish-kulub.jpg ""){width=16cm}\par\small N 39.61809 E 71.05942\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_002_07.14_07.47_dcc7161e_skalnye-prizhimy-vdol-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.61436 E 71.06831\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_002_07.14_07.47_dcc7161e_skalnye-prizhimy-vdol-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.61436 E 71.06831\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_003_07.14_07.57_fba9642c_zabory-dlya-zhivotnykh-a-kalitku-zabyli.jpg ""){width=16cm}\par\small N 39.61229 E 71.07111\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_003_07.14_07.57_fba9642c_zabory-dlya-zhivotnykh-a-kalitku-zabyli.jpg ""){width=16cm}\par\small N 39.61229 E 71.07111\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_004_07.14_07.59_efaad0ab_mesta-dlya-privalov-tozhe-est.jpg ""){width=16cm}\par\small N 39.61182 E 71.07179\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_004_07.14_07.59_efaad0ab_mesta-dlya-privalov-tozhe-est.jpg ""){width=16cm}\par\small N 39.61182 E 71.07179\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_005_07.14_08.08_ffc5cd61_nemnogo-utrennikh-krasot.jpg ""){width=16cm}\par\small N 39.61076 E 71.07288\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_005_07.14_08.08_ffc5cd61_nemnogo-utrennikh-krasot.jpg ""){width=16cm}\par\small N 39.61076 E 71.07288\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_006_07.14_08.22_2175a09f_most-cherez-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.61017 E 71.07496\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_006_07.14_08.22_2175a09f_most-cherez-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.61017 E 71.07496\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_007_07.14_08.35_959429f3_podyom-ot-rusla-r-khodzha-achkan-po-trope.jpg ""){width=16cm}\par\small N 39.60892 E 71.07720\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_007_07.14_08.35_959429f3_podyom-ot-rusla-r-khodzha-achkan-po-trope.jpg ""){width=16cm}\par\small N 39.60892 E 71.07720\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_008_07.14_09.35_04f2afe1_vid-na-kish-kulub.jpg ""){width=16cm}\par\small N 39.60532 E 71.08232\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_008_07.14_09.35_04f2afe1_vid-na-kish-kulub.jpg ""){width=16cm}\par\small N 39.60532 E 71.08232\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_009_07.14_10.04_4781291b_r-kulub-i-eyo-zhivopisnye-okrestnosti.jpg ""){width=16cm}\par\small N 39.60184 E 71.09338\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_009_07.14_10.04_4781291b_r-kulub-i-eyo-zhivopisnye-okrestnosti.jpg ""){width=16cm}\par\small N 39.60184 E 71.09338\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_010_07.14_10.45_ac630f10_razlivy-r-khodzha-achkan-bliz-kish-kulub.jpg ""){width=16cm}\par\small N 39.60735 E 71.10300\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_010_07.14_10.45_ac630f10_razlivy-r-khodzha-achkan-bliz-kish-kulub.jpg ""){width=16cm}\par\small N 39.60735 E 71.10300\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_011_07.14_10.59_2498d317_tropa-vdol-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.61174 E 71.10899\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_011_07.14_10.59_2498d317_tropa-vdol-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.61174 E 71.10899\par\End{minipage}
 
-![](images/sampled/04_012_07.14_13.03_ede686c2_siesta-chasov-do-14-zharko.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_012_07.14_13.03_ede686c2_siesta-chasov-do-14-zharko.jpg ""){width=16cm}\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_013_07.14_14.36_63f2430f_kharakter-doliny-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.61699 E 71.11375\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_013_07.14_14.36_63f2430f_kharakter-doliny-r-khodzha-achkan.jpg ""){width=16cm}\par\small N 39.61699 E 71.11375\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_014_07.14_17.15_f28574df_pastbishcha-bliz-kish-shiver.jpg ""){width=16cm}\par\small N 39.63692 E 71.13387\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_014_07.14_17.15_f28574df_pastbishcha-bliz-kish-shiver.jpg ""){width=16cm}\par\small N 39.63692 E 71.13387\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/04_015_07.14_17.16_e80899a8_rodnik-s-khoroshey-chistoy-vodoy.jpg ""){width=16cm}\par\small N 39.63709 E 71.13434\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_015_07.14_17.16_e80899a8_rodnik-s-khoroshey-chistoy-vodoy.jpg ""){width=16cm}\par\small N 39.63709 E 71.13434\par\End{minipage}
 
-![](images/sampled/04_016_07.14_20.18_9a9aaddc_mn-4-idealno-rovnye-ploshchadki.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_016_07.14_20.18_9a9aaddc_mn-4-idealno-rovnye-ploshchadki.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/04_017_07.14_20.19_097f901f_vid-na-pogranpost-ot-mn-4.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/04_017_07.14_20.19_097f901f_vid-na-pogranpost-ot-mn-4.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
-### День 5. 15 июля 2026 года
+### День&nbsp;5. 15&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/05_0715_ele.png "День 5: Высотный профиль")
 
@@ -929,61 +982,61 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 Близ русла р.&nbsp;Тильбе обустраиваем родник. Во время ужина идёт
 небольшой дождь.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_001_07.15_07.24_1e988471_uste-r-tilbe.jpg ""){width=16cm}\par\small N 39.63239 E 71.16017\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_001_07.15_07.24_1e988471_uste-r-tilbe.jpg ""){width=16cm}\par\small N 39.63239 E 71.16017\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_002_07.15_07.39_7ebd69f7_inogda-prikhoditsya-vybiratsya-iz-rusla.jpg ""){width=16cm}\par\small N 39.62808 E 71.16464\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_002_07.15_07.39_7ebd69f7_inogda-prikhoditsya-vybiratsya-iz-rusla.jpg ""){width=16cm}\par\small N 39.62808 E 71.16464\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_003_07.15_07.56_a74f93be_selevuyu-promoinu-obkhodim-poverkhu.jpg ""){width=16cm}\par\small N 39.62418 E 71.16750\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_003_07.15_07.56_a74f93be_selevuyu-promoinu-obkhodim-poverkhu.jpg ""){width=16cm}\par\small N 39.62418 E 71.16750\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_004_07.15_08.11_98a2eff8_koe-gde-tropa-polnostyu-otsutstvuet.jpg ""){width=16cm}\par\small N 39.62380 E 71.16715\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_004_07.15_08.11_98a2eff8_koe-gde-tropa-polnostyu-otsutstvuet.jpg ""){width=16cm}\par\small N 39.62380 E 71.16715\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_005_07.15_08.21_4deaab94_razlivy-tipichno-prokhodimy-luchshe.jpg ""){width=16cm}\par\small N 39.62137 E 71.16675\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_005_07.15_08.21_4deaab94_razlivy-tipichno-prokhodimy-luchshe.jpg ""){width=16cm}\par\small N 39.62137 E 71.16675\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_006_07.15_08.40_583d98dd_konglomeratnyy-prizhim-u-rusla-r-tilbe.jpg ""){width=16cm}\par\small N 39.61519 E 71.17013\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_006_07.15_08.40_583d98dd_konglomeratnyy-prizhim-u-rusla-r-tilbe.jpg ""){width=16cm}\par\small N 39.61519 E 71.17013\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_007_07.15_09.11_53ade777_tropa-k-sozhaleniyu-zdes-utrachena.jpg ""){width=16cm}\par\small N 39.61368 E 71.17098\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_007_07.15_09.11_53ade777_tropa-k-sozhaleniyu-zdes-utrachena.jpg ""){width=16cm}\par\small N 39.61368 E 71.17098\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_008_07.15_09.17_e7fc36df_eshchyo-odna-bolee-staraya-promoina-obkhodim-nizom.jpg ""){width=16cm}\par\small N 39.61264 E 71.17099\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_008_07.15_09.17_e7fc36df_eshchyo-odna-bolee-staraya-promoina-obkhodim-nizom.jpg ""){width=16cm}\par\small N 39.61264 E 71.17099\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_009_07.15_09.22_252c92f8_spusk-po-osypi-v-nizhney-chasti.jpg ""){width=16cm}\par\small N 39.61225 E 71.17135\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_009_07.15_09.22_252c92f8_spusk-po-osypi-v-nizhney-chasti.jpg ""){width=16cm}\par\small N 39.61225 E 71.17135\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_010_07.15_09.34_7a220196_obkhod-prizhima-i-zarosley-nad-vodoy.jpg ""){width=16cm}\par\small N 39.61019 E 71.17118\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_010_07.15_09.34_7a220196_obkhod-prizhima-i-zarosley-nad-vodoy.jpg ""){width=16cm}\par\small N 39.61019 E 71.17118\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_011_07.15_09.48_35ef856c_pochti-v-stile-mmb-zavaly.jpg ""){width=16cm}\par\small N 39.60967 E 71.17111\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_011_07.15_09.48_35ef856c_pochti-v-stile-mmb-zavaly.jpg ""){width=16cm}\par\small N 39.60967 E 71.17111\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_012_07.15_10.02_e1b09e4c_mesto-broda-odnogo-iz-rusel-r-tilbe.jpg ""){width=16cm}\par\small N 39.60900 E 71.17124\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_012_07.15_10.02_e1b09e4c_mesto-broda-odnogo-iz-rusel-r-tilbe.jpg ""){width=16cm}\par\small N 39.60900 E 71.17124\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_013_07.15_10.08_4c4ea4c1_brod-rusla-r-tilbe-u-skalnogo-prizhima.jpg ""){width=16cm}\par\small N 39.60887 E 71.17147\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_013_07.15_10.08_4c4ea4c1_brod-rusla-r-tilbe-u-skalnogo-prizhima.jpg ""){width=16cm}\par\small N 39.60887 E 71.17147\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_014_07.15_10.16_0b0a6669_obratnyy-brod-rusla-r-tilbe.jpg ""){width=16cm}\par\small N 39.60859 E 71.17179\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_014_07.15_10.16_0b0a6669_obratnyy-brod-rusla-r-tilbe.jpg ""){width=16cm}\par\small N 39.60859 E 71.17179\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_015_07.15_11.42_afe1325e_bolshaya-kharakternaya-promoina-s-chistym-ruchyom-v-zelyonke.jpg ""){width=16cm}\par\small N 39.60014 E 71.17566\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_015_07.15_11.42_afe1325e_bolshaya-kharakternaya-promoina-s-chistym-ruchyom-v-zelyonke.jpg ""){width=16cm}\par\small N 39.60014 E 71.17566\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_016_07.15_15.16_a4ef4c07_razlivy-r-tilbe-naibolee-komfortny-dlya-dvizheniya.jpg ""){width=16cm}\par\small N 39.59759 E 71.17724\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_016_07.15_15.16_a4ef4c07_razlivy-r-tilbe-naibolee-komfortny-dlya-dvizheniya.jpg ""){width=16cm}\par\small N 39.59759 E 71.17724\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_017_07.15_16.08_346963fd_ochen-krasivoe-nachalo-podyoma-obkhoda-promoin.jpg ""){width=16cm}\par\small N 39.58647 E 71.17635\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_017_07.15_16.08_346963fd_ochen-krasivoe-nachalo-podyoma-obkhoda-promoin.jpg ""){width=16cm}\par\small N 39.58647 E 71.17635\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_018_07.15_16.12_63c07f79_obkhodim-verkhom-koe-gde-est-tropy-skota.jpg ""){width=16cm}\par\small N 39.58574 E 71.17665\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_018_07.15_16.12_63c07f79_obkhodim-verkhom-koe-gde-est-tropy-skota.jpg ""){width=16cm}\par\small N 39.58574 E 71.17665\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_019_07.15_16.18_6dc10e29_bolshaya-promoina-obkhod-v-verkhney-polovine.jpg ""){width=16cm}\par\small N 39.58519 E 71.17610\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_019_07.15_16.18_6dc10e29_bolshaya-promoina-obkhod-v-verkhney-polovine.jpg ""){width=16cm}\par\small N 39.58519 E 71.17610\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_020_07.15_16.25_05e27ee3_podyom-vdol-borta-promoiny.jpg ""){width=16cm}\par\small N 39.58499 E 71.17535\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_020_07.15_16.25_05e27ee3_podyom-vdol-borta-promoiny.jpg ""){width=16cm}\par\small N 39.58499 E 71.17535\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_021_07.15_16.29_9f8fb3ee_otsyuda-traversiruem-promoinu.jpg ""){width=16cm}\par\small N 39.58456 E 71.17542\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_021_07.15_16.29_9f8fb3ee_otsyuda-traversiruem-promoinu.jpg ""){width=16cm}\par\small N 39.58456 E 71.17542\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_022_07.15_16.38_47ae468a_travers-konglomeratno-osypnogo-sklona.jpg ""){width=16cm}\par\small N 39.58422 E 71.17551\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_022_07.15_16.38_47ae468a_travers-konglomeratno-osypnogo-sklona.jpg ""){width=16cm}\par\small N 39.58422 E 71.17551\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_023_07.15_16.53_8615768c_vpadenie-pritoka-v-r-tilbe.jpg ""){width=16cm}\par\small N 39.58354 E 71.17610\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_023_07.15_16.53_8615768c_vpadenie-pritoka-v-r-tilbe.jpg ""){width=16cm}\par\small N 39.58354 E 71.17610\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_024_07.15_17.08_84f2d4ec_spusk-k-mestu-lagerya.jpg ""){width=16cm}\par\small N 39.58292 E 71.17609\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_024_07.15_17.08_84f2d4ec_spusk-k-mestu-lagerya.jpg ""){width=16cm}\par\small N 39.58292 E 71.17609\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/05_025_07.15_17.27_33983f0a_blagoustroystvo-rodnika-bliz-rusla-r-tilbe.jpg ""){width=16cm}\par\small N 39.58143 E 71.17699\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_025_07.15_17.27_33983f0a_blagoustroystvo-rodnika-bliz-rusla-r-tilbe.jpg ""){width=16cm}\par\small N 39.58143 E 71.17699\par\End{minipage}
 
-![](images/sampled/05_026_07.15_17.58_83f46824_mn-5-na-rovnoy-travyanistoy-ploshchadke.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/05_026_07.15_17.58_83f46824_mn-5-na-rovnoy-travyanistoy-ploshchadke.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
-### День 6. 16 июля 2026 года
+### День&nbsp;6. 16&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/06_0716_ele.png "День 6: Высотный профиль")
 
@@ -1009,9 +1062,9 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 
 В&nbsp;8:06 выходим. В&nbsp;8:14 фотографируем то, что осталось от моста через
 р.&nbsp;Тильбе: на каменных основаниях лежат короткие брёвна,
-а между ними пропасть метра 3 и очень бодрое из-за сужения
+а между ними пропасть метра&nbsp;3 и очень бодрое из-за сужения
 течение реки. А&nbsp;мы на этот мост очень рассчитывали! Кирилл Львов
-в&nbsp;2023 году описал мост у&nbsp;коша пастуха. По нему мы и&nbsp;собирались перейти
+в&nbsp;2023&nbsp;году описал мост у&nbsp;коша пастуха. По нему мы и&nbsp;собирались перейти
 на правый берег.
 
 В&nbsp;8:28 останавливаемся на камнях на берегу р.&nbsp;Тильбе.
@@ -1021,9 +1074,9 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 мест брода в обозримом пространстве не обнаружено)
 спускаемся примерно на 200&nbsp;м
 вниз по течению, обратно к&nbsp;остаткам моста. Поскольку от моста остались
-две фермы, на вид достаточно прочные (особенно целевая),
+две&nbsp;фермы, на вид достаточно прочные (особенно целевая),
 то кажется, что дело за малым&nbsp;&ndash;
-положить с&nbsp;одной фермы на другую бревно и переправить по нему лидера.
+положить с&nbsp;одной&nbsp;фермы на другую бревно и переправить по нему лидера.
 
 Брёвен у&nbsp;нас даже два. Пока Миша с&nbsp;Федей несут одно, остальные
 челночат их рюкзаки. Второе ещё надо выковырять из камней.
@@ -1081,7 +1134,7 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 приемлемо, но далее осыпь на конгломератной подложке становится
 слишком подвижная. Приходится остановить группу, дать команду
 обойти верхом по травяному склону,
-после чего группа подстрахоывает двух участников для безопасного
+после чего группа подстрахоывает двух&nbsp;участников для безопасного
 выхода с осыпного склона на тропу.
 
 В&nbsp;16:19 видим снежный мост на р.&nbsp;Тильбе. В&nbsp;16:27 делаем привал
@@ -1113,91 +1166,91 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 имеющимся выше по течению снежным мостам (которые, кстати,
 просматриваются с летних спутниковых снимков).
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_001_07.16_06.47_eb13be0d_kharakter-traversa-po-ostatkam-trop.jpg ""){width=16cm}\par\small N 39.57838 E 71.17547\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_001_07.16_06.47_eb13be0d_kharakter-traversa-po-ostatkam-trop.jpg ""){width=16cm}\par\small N 39.57838 E 71.17547\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_002_07.16_07.33_6eb2f3dc_nepriyatnaya-dlya-prokhoda-promoina-ruchey.jpg ""){width=16cm}\par\small N 39.57470 E 71.17104\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_002_07.16_07.33_6eb2f3dc_nepriyatnaya-dlya-prokhoda-promoina-ruchey.jpg ""){width=16cm}\par\small N 39.57470 E 71.17104\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_003_07.16_07.33_40c562a0.jpg ""){width=16cm}\par\small N 39.57470 E 71.17105\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_003_07.16_07.33_40c562a0.jpg ""){width=16cm}\par\small N 39.57470 E 71.17105\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_004_07.16_07.42_7e76ce70_prokhod-cherez-promoinu.jpg ""){width=16cm}\par\small N 39.57459 E 71.17107\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_004_07.16_07.42_7e76ce70_prokhod-cherez-promoinu.jpg ""){width=16cm}\par\small N 39.57459 E 71.17107\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_005_07.16_07.48_5afee59c_optimalnyy-variant-spuska-v-ruslo-promoiny.jpg ""){width=16cm}\par\small N 39.57398 E 71.17103\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_005_07.16_07.48_5afee59c_optimalnyy-variant-spuska-v-ruslo-promoiny.jpg ""){width=16cm}\par\small N 39.57398 E 71.17103\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_006_07.16_07.53_dd9cbffe_obshchiy-vid-prokhoda-cherez-promoinu.jpg ""){width=16cm}\par\small N 39.57387 E 71.17109\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_006_07.16_07.53_dd9cbffe_obshchiy-vid-prokhoda-cherez-promoinu.jpg ""){width=16cm}\par\small N 39.57387 E 71.17109\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_007_07.16_07.54_985a19cc_sostoyanie-trop-na-protivopolozhnom-beregu-r-tilbe.jpg ""){width=16cm}\par\small N 39.57388 E 71.17110\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_007_07.16_07.54_985a19cc_sostoyanie-trop-na-protivopolozhnom-beregu-r-tilbe.jpg ""){width=16cm}\par\small N 39.57388 E 71.17110\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_008_07.16_08.12_85297683_krasivoe.jpg ""){width=16cm}\par\small N 39.57266 E 71.17032\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_008_07.16_08.12_85297683_krasivoe.jpg ""){width=16cm}\par\small N 39.57266 E 71.17032\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_009_07.16_08.14_a8ef9ada_razrushennyy-most-cherez-r-tilbe.jpg ""){width=16cm}\par\small N 39.57271 E 71.16971\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_009_07.16_08.14_a8ef9ada_razrushennyy-most-cherez-r-tilbe.jpg ""){width=16cm}\par\small N 39.57271 E 71.16971\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_010_07.16_09.36_01f81ac1_ledorubom-mozhno-i-derevya-pererubat.jpg ""){width=16cm}\par\small N 39.57278 E 71.16979\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_010_07.16_09.36_01f81ac1_ledorubom-mozhno-i-derevya-pererubat.jpg ""){width=16cm}\par\small N 39.57278 E 71.16979\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_011_07.16_09.55_330a71e3_popytka-ne-ochen-udachnaya-ukladki-krivogo-brevna.jpg ""){width=16cm}\par\small N 39.57274 E 71.16983\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_011_07.16_09.55_330a71e3_popytka-ne-ochen-udachnaya-ukladki-krivogo-brevna.jpg ""){width=16cm}\par\small N 39.57274 E 71.16983\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_012_07.16_10.34_ec31df5d_skhema-perepravy-pervogo-uchastnika.jpg ""){width=16cm}\par\small N 39.57269 E 71.16980\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_012_07.16_10.34_ec31df5d_skhema-perepravy-pervogo-uchastnika.jpg ""){width=16cm}\par\small N 39.57269 E 71.16980\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_013_07.16_11.21_e4c147e6_pereprava-lidera-so-strakhovkoy.jpg ""){width=16cm}\par\small N 39.57268 E 71.16992\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_013_07.16_11.21_e4c147e6_pereprava-lidera-so-strakhovkoy.jpg ""){width=16cm}\par\small N 39.57268 E 71.16992\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_014_07.16_11.47_b756f589_zakreplenie-peril-na-tselevom-beregu-na-dereve.jpg ""){width=16cm}\par\small N 39.57272 E 71.16970\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_014_07.16_11.47_b756f589_zakreplenie-peril-na-tselevom-beregu-na-dereve.jpg ""){width=16cm}\par\small N 39.57272 E 71.16970\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_015_07.16_12.30_1b429509_natyazhenie-perepravy-polispastom-s-iskh-berega.jpg ""){width=16cm}\par\small N 39.57267 E 71.16988\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_015_07.16_12.30_1b429509_natyazhenie-perepravy-polispastom-s-iskh-berega.jpg ""){width=16cm}\par\small N 39.57267 E 71.16988\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_016_07.16_12.34_b1d49aed_ustanovka-podporki-dlya-menshego-provisa-peril.jpg ""){width=16cm}\par\small N 39.57270 E 71.16988\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_016_07.16_12.34_b1d49aed_ustanovka-podporki-dlya-menshego-provisa-peril.jpg ""){width=16cm}\par\small N 39.57270 E 71.16988\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_017_07.16_12.48_dfadf224_pereprava-tretego-uchastnika.jpg ""){width=16cm}\par\small N 39.57262 E 71.16993\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_017_07.16_12.48_dfadf224_pereprava-tretego-uchastnika.jpg ""){width=16cm}\par\small N 39.57262 E 71.16993\par\End{minipage}
 
-![](images/sampled/06_018_07.16_13.30_34ba0387_pereprava-predposlednego-uchastnika.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_018_07.16_13.30_34ba0387_pereprava-predposlednego-uchastnika.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/06_019_07.16_13.32_bb06b5e0_proverka-veryovok-pered-ukhodom-s-iskhodnogo-berega.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_019_07.16_13.32_bb06b5e0_proverka-veryovok-pered-ukhodom-s-iskhodnogo-berega.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/06_020_07.16_13.36_ebfd25c0_pereprava-poslednego-uchastnika.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_020_07.16_13.36_ebfd25c0_pereprava-poslednego-uchastnika.jpg ""){width=16cm}\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_021_07.16_15.19_2df584e2_prodolzhenie-marshruta-po-pravomu-beregu-r-tilbe.jpg ""){width=16cm}\par\small N 39.57198 E 71.16962\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_021_07.16_15.19_2df584e2_prodolzhenie-marshruta-po-pravomu-beregu-r-tilbe.jpg ""){width=16cm}\par\small N 39.57198 E 71.16962\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_022_07.16_15.26_44ddee52_levyy-i-pravyy-berega-sopostavimy-po-krutizne.jpg ""){width=16cm}\par\small N 39.57039 E 71.16917\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_022_07.16_15.26_44ddee52_levyy-i-pravyy-berega-sopostavimy-po-krutizne.jpg ""){width=16cm}\par\small N 39.57039 E 71.16917\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_023_07.16_15.26_2392f3e9_kharakter-levogo-berega-r-tilbe-vyshe-tochki-perepravy.jpg ""){width=16cm}\par\small N 39.57037 E 71.16916\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_023_07.16_15.26_2392f3e9_kharakter-levogo-berega-r-tilbe-vyshe-tochki-perepravy.jpg ""){width=16cm}\par\small N 39.57037 E 71.16916\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_024_07.16_15.32_1ad8a56e_levyy-bort-doliny-vyglyadit-prokhodimo.jpg ""){width=16cm}\par\small N 39.56906 E 71.16867\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_024_07.16_15.32_1ad8a56e_levyy-bort-doliny-vyglyadit-prokhodimo.jpg ""){width=16cm}\par\small N 39.56906 E 71.16867\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_025_07.16_15.34_53a77043_nepriyatnyy-uchastok-osypi-na-konglomeratnoy-podlozhke-ochen.jpg ""){width=16cm}\par\small N 39.56877 E 71.16852\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_025_07.16_15.34_53a77043_nepriyatnyy-uchastok-osypi-na-konglomeratnoy-podlozhke-ochen.jpg ""){width=16cm}\par\small N 39.56877 E 71.16852\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_026_07.16_15.45_afe7fdba_eshchyo-vid-na-levyy-bereg-r-tilbe.jpg ""){width=16cm}\par\small N 39.56858 E 71.16836\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_026_07.16_15.45_afe7fdba_eshchyo-vid-na-levyy-bereg-r-tilbe.jpg ""){width=16cm}\par\small N 39.56858 E 71.16836\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_027_07.16_16.00_da89721d_podstrakhovka-pri-vykhode-s-konglomeratnogo-uchastka.jpg ""){width=16cm}\par\small N 39.56860 E 71.16830\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_027_07.16_16.00_da89721d_podstrakhovka-pri-vykhode-s-konglomeratnogo-uchastka.jpg ""){width=16cm}\par\small N 39.56860 E 71.16830\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_028_07.16_16.19_142e56c9_snezhnyy-most-na-r-tilbe.jpg ""){width=16cm}\par\small N 39.56625 E 71.16527\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_028_07.16_16.19_142e56c9_snezhnyy-most-na-r-tilbe.jpg ""){width=16cm}\par\small N 39.56625 E 71.16527\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_029_07.16_16.20_9493ae9d_eshchyo-nemnogo-levogo-berega-r-tilbe.jpg ""){width=16cm}\par\small N 39.56623 E 71.16526\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_029_07.16_16.20_9493ae9d_eshchyo-nemnogo-levogo-berega-r-tilbe.jpg ""){width=16cm}\par\small N 39.56623 E 71.16526\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_030_07.16_16.40_0205b8e9_snezhnyy-most-bolee-krupnym-planom.jpg ""){width=16cm}\par\small N 39.56483 E 71.16457\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_030_07.16_16.40_0205b8e9_snezhnyy-most-bolee-krupnym-planom.jpg ""){width=16cm}\par\small N 39.56483 E 71.16457\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_031_07.16_16.50_a88c4d8d_ploskiy-uchastok-naprotiv-snezhnogo-mosta.jpg ""){width=16cm}\par\small N 39.56276 E 71.16360\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_031_07.16_16.50_a88c4d8d_ploskiy-uchastok-naprotiv-snezhnogo-mosta.jpg ""){width=16cm}\par\small N 39.56276 E 71.16360\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_032_07.16_16.54_fb3fe290_verkh-techenie-r-tilbe.jpg ""){width=16cm}\par\small N 39.56171 E 71.16264\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_032_07.16_16.54_fb3fe290_verkh-techenie-r-tilbe.jpg ""){width=16cm}\par\small N 39.56171 E 71.16264\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_033_07.16_16.55_34b8db15_nachalo-pologogo-uchastka-levogo-berega.jpg ""){width=16cm}\par\small N 39.56138 E 71.16245\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_033_07.16_16.55_34b8db15_nachalo-pologogo-uchastka-levogo-berega.jpg ""){width=16cm}\par\small N 39.56138 E 71.16245\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_034_07.16_16.55_ce5150f6_tropy-na-levom-beregu-r-tilbe.jpg ""){width=16cm}\par\small N 39.56137 E 71.16243\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_034_07.16_16.55_ce5150f6_tropy-na-levom-beregu-r-tilbe.jpg ""){width=16cm}\par\small N 39.56137 E 71.16243\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_035_07.16_16.55_cd48704c_panorama-lev-berega-r-tilbe.jpg ""){width=16cm}\par\small N 39.56133 E 71.16236\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_035_07.16_16.55_cd48704c_panorama-lev-berega-r-tilbe.jpg ""){width=16cm}\par\small N 39.56133 E 71.16236\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_036_07.16_17.08_47505a63_obkhod-konglomeratnogo-sklona.jpg ""){width=16cm}\par\small N 39.56008 E 71.16134\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_036_07.16_17.08_47505a63_obkhod-konglomeratnogo-sklona.jpg ""){width=16cm}\par\small N 39.56008 E 71.16134\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_037_07.16_17.30_7ba700b7_zalivnye-luzhayki-mnogo-melkikh-chistykh-pritokov.jpg ""){width=16cm}\par\small N 39.55803 E 71.16082\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_037_07.16_17.30_7ba700b7_zalivnye-luzhayki-mnogo-melkikh-chistykh-pritokov.jpg ""){width=16cm}\par\small N 39.55803 E 71.16082\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_038_07.16_17.30_4a5cfe6c_podkhod-k-vozmozhnomu-mestu-nochyovki.jpg ""){width=16cm}\par\small N 39.55800 E 71.16078\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_038_07.16_17.30_4a5cfe6c_podkhod-k-vozmozhnomu-mestu-nochyovki.jpg ""){width=16cm}\par\small N 39.55800 E 71.16078\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_039_07.16_17.43_25ac97c7_zaklyuchitelnyy-podyom-k-mestu-lagerya.jpg ""){width=16cm}\par\small N 39.55495 E 71.15794\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_039_07.16_17.43_25ac97c7_zaklyuchitelnyy-podyom-k-mestu-lagerya.jpg ""){width=16cm}\par\small N 39.55495 E 71.15794\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/06_040_07.16_17.47_a4fd5893_razlivy-r-tilbe.jpg ""){width=16cm}\par\small N 39.55445 E 71.15759\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_040_07.16_17.47_a4fd5893_razlivy-r-tilbe.jpg ""){width=16cm}\par\small N 39.55445 E 71.15759\par\End{minipage}
 
-![](images/sampled/06_041_07.16_19.56_8cb6949a_mn-6-na-ploskoy-ploshchadke-posle-podyoma.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/06_041_07.16_19.56_8cb6949a_mn-6-na-ploskoy-ploshchadke-posle-podyoma.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
-### День 7. 17 июля 2026 года
+### День&nbsp;7. 17&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/07_0717_ele.png "День 7: Высотный профиль")
 
@@ -1223,7 +1276,7 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 и&nbsp;камней зелёная лужайка. В&nbsp;9:33 делаем привал на высоте 3460&nbsp;м.
 
 В&nbsp;9:39 выходим. Солнечно, жарко, ветра нет. С&nbsp;морены хорошо видны
-верховья лед.&nbsp;Тильбе и&nbsp;пик 5196. Ещё два привала на камнях&nbsp;&ndash;
+верховья лед.&nbsp;Тильбе и&nbsp;пик 5196. Ещё два&nbsp;привала на камнях&nbsp;&ndash;
 с&nbsp;10:09 до 10:16 (3490&nbsp;м) и&nbsp;с&nbsp;10:58 до 11:08.
 
 В&nbsp;11:44 доходим до лужайки на высоте 3650&nbsp;м. Ставим лагерь
@@ -1245,45 +1298,45 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 В&nbsp;17:25 начинаем спуск. В&nbsp;18:20 возвращаемся в&nbsp;лагерь.
 Место ночёвки `\mbox{`{=latex}MN-7&nbsp;(`N 39.52299 E 71.14029`)`}`{=latex}.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_001_07.17_07.31_92defcb9_etyud-v-sinikh-tonakh-razlivy-r-tilbe.jpg ""){width=16cm}\par\small N 39.54541 E 71.14897\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_001_07.17_07.31_92defcb9_etyud-v-sinikh-tonakh-razlivy-r-tilbe.jpg ""){width=16cm}\par\small N 39.54541 E 71.14897\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_002_07.17_07.32_1d029fe2_put-podyoma-na-konglomeratnoe-plecho.jpg ""){width=16cm}\par\small N 39.54523 E 71.14922\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_002_07.17_07.32_1d029fe2_put-podyoma-na-konglomeratnoe-plecho.jpg ""){width=16cm}\par\small N 39.54523 E 71.14922\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_003_07.17_07.46_9e46c388_srednyaya-osyp-v-verkhney-chasti-podyoma.jpg ""){width=16cm}\par\small N 39.54321 E 71.14880\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_003_07.17_07.46_9e46c388_srednyaya-osyp-v-verkhney-chasti-podyoma.jpg ""){width=16cm}\par\small N 39.54321 E 71.14880\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_004_07.17_08.14_ac639bba_pologaya-chast-moreny-posle-podyoma.jpg ""){width=16cm}\par\small N 39.54205 E 71.14824\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_004_07.17_08.14_ac639bba_pologaya-chast-moreny-posle-podyoma.jpg ""){width=16cm}\par\small N 39.54205 E 71.14824\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_005_07.17_09.12_1b5faafe_dvizhenie-po-morene-po-led-tilbe.jpg ""){width=16cm}\par\small N 39.53505 E 71.14383\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_005_07.17_09.12_1b5faafe_dvizhenie-po-morene-po-led-tilbe.jpg ""){width=16cm}\par\small N 39.53505 E 71.14383\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_006_07.17_09.25_69cff0d6_vid-na-mn-7.jpg ""){width=16cm}\par\small N 39.53349 E 71.14315\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_006_07.17_09.25_69cff0d6_vid-na-mn-7.jpg ""){width=16cm}\par\small N 39.53349 E 71.14315\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_007_07.17_09.25_13c72be0_vid-na-protivopolozhnyy-bort-doliny.jpg ""){width=16cm}\par\small N 39.53349 E 71.14315\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_007_07.17_09.25_13c72be0_vid-na-protivopolozhnyy-bort-doliny.jpg ""){width=16cm}\par\small N 39.53349 E 71.14315\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_008_07.17_09.25_4ba52852_panorama-led-tilbe.jpg ""){width=16cm}\par\small N 39.53349 E 71.14315\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_008_07.17_09.25_4ba52852_panorama-led-tilbe.jpg ""){width=16cm}\par\small N 39.53349 E 71.14315\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_009_07.17_09.54_297abd38_sostoyanie-lednikov.jpg ""){width=16cm}\par\small N 39.53091 E 71.14237\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_009_07.17_09.54_297abd38_sostoyanie-lednikov.jpg ""){width=16cm}\par\small N 39.53091 E 71.14237\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_010_07.17_10.16_2aad9fc5_verkhovya-led-tilbe-vid-na-p-5196.jpg ""){width=16cm}\par\small N 39.52988 E 71.14226\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_010_07.17_10.16_2aad9fc5_verkhovya-led-tilbe-vid-na-p-5196.jpg ""){width=16cm}\par\small N 39.52988 E 71.14226\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_011_07.17_10.53_377c90e6_verkhovya-led-tilbe.jpg ""){width=16cm}\par\small N 39.52567 E 71.14146\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_011_07.17_10.53_377c90e6_verkhovya-led-tilbe.jpg ""){width=16cm}\par\small N 39.52567 E 71.14146\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_012_07.17_11.35_f9d0a49c_mn-7-travyanoy-oazis-sredi-lda-i-kamnya.jpg ""){width=16cm}\par\small N 39.52299 E 71.14038\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_012_07.17_11.35_f9d0a49c_mn-7-travyanoy-oazis-sredi-lda-i-kamnya.jpg ""){width=16cm}\par\small N 39.52299 E 71.14038\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_013_07.17_15.24_889d1ad1_zanos-zabroski-posle-obeda.jpg ""){width=16cm}\par\small N 39.52167 E 71.14142\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_013_07.17_15.24_889d1ad1_zanos-zabroski-posle-obeda.jpg ""){width=16cm}\par\small N 39.52167 E 71.14142\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_014_07.17_16.01_e992fff5_vykhod-na-otkrytyy-lednik.jpg ""){width=16cm}\par\small N 39.51708 E 71.14190\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_014_07.17_16.01_e992fff5_vykhod-na-otkrytyy-lednik.jpg ""){width=16cm}\par\small N 39.51708 E 71.14190\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_015_07.17_16.24_3dae1f2e_perevaly-todo.jpg ""){width=16cm}\par\small N 39.51645 E 71.14329\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_015_07.17_16.24_3dae1f2e_perevaly-todo.jpg ""){width=16cm}\par\small N 39.51645 E 71.14329\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_016_07.17_16.59_10e10a6c_moreny-na-puti-k-per-tilbe-tsentralnyy.jpg ""){width=16cm}\par\small N 39.51559 E 71.15024\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_016_07.17_16.59_10e10a6c_moreny-na-puti-k-per-tilbe-tsentralnyy.jpg ""){width=16cm}\par\small N 39.51559 E 71.15024\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_017_07.17_17.25_3aa0b544_zanyos-zabrosku-poluchi-krasivoe-v-nagradu.jpg ""){width=16cm}\par\small N 39.51543 E 71.14930\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_017_07.17_17.25_3aa0b544_zanyos-zabrosku-poluchi-krasivoe-v-nagradu.jpg ""){width=16cm}\par\small N 39.51543 E 71.14930\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/07_018_07.17_18.24_1c834314_predzakatnye-krasoty.jpg ""){width=16cm}\par\small N 39.52301 E 71.14029\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/07_018_07.17_18.24_1c834314_predzakatnye-krasoty.jpg ""){width=16cm}\par\small N 39.52301 E 71.14029\par\End{minipage}
 
 \newpage
 
-### День 8. 18 июля 2026 года
+### День&nbsp;8. 18&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/08_0718_ele.png "День 8: Высотный профиль")
 
@@ -1313,31 +1366,31 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 Центральный. Ставим лагерь на снегу на высоте 4180&nbsp;м (точка `N 39.51823 E 71.16470`).
 
 В&nbsp;11:40 видим, как на пологой части ледника прорывает ледяное болото, которое
-было изначально не очень хорошо заметно. Волна высотой 10-20 см и шириной несколько метров
+было изначально не очень хорошо заметно. Волна высотой 10-20&nbsp;см и шириной несколько метров
 прокатывается мимо лагеря, но мы решаем, что это знак и что надо переставить палатки
 на камушки. Доедаем обед и переставляем лагерь.
 
-Место ночёвки `\mbox{`{=latex}MN-8&nbsp;(`N 39.51784 E 71.16541`)`}`{=latex}, с&nbsp;видом на перевальный взлёт.
+Место ночёвки `\mbox{`{=latex}MN-8&nbsp;(`N 39.51784 E 71.16541`)`}`{=latex}, высота 4190&nbsp;м. Отсюда виден перевальный взлёт.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/08_001_07.18_06.50_c4763ac2_nachnyom-den-s-krasivogo-utra.jpg ""){width=16cm}\par\small N 39.52296 E 71.14033\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/08_001_07.18_06.50_c4763ac2_nachnyom-den-s-krasivogo-utra.jpg ""){width=16cm}\par\small N 39.52296 E 71.14033\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/08_002_07.18_08.37_e21ff912_morennye-gryady-na-puti-k-per-tilbe-tsentr.jpg ""){width=16cm}\par\small N 39.51524 E 71.15342\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/08_002_07.18_08.37_e21ff912_morennye-gryady-na-puti-k-per-tilbe-tsentr.jpg ""){width=16cm}\par\small N 39.51524 E 71.15342\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/08_003_07.18_09.39_1ce0aadd_vid-nazad-todo.jpg ""){width=16cm}\par\small N 39.51869 E 71.15771\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/08_003_07.18_09.39_1ce0aadd_vid-nazad-todo.jpg ""){width=16cm}\par\small N 39.51869 E 71.15771\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/08_004_07.18_10.07_a5c7d2ca_snezhnaya-obstanovka-v-tsirke-per-tilbe-tsentr.jpg ""){width=16cm}\par\small N 39.51986 E 71.16153\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/08_004_07.18_10.07_a5c7d2ca_snezhnaya-obstanovka-v-tsirke-per-tilbe-tsentr.jpg ""){width=16cm}\par\small N 39.51986 E 71.16153\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/08_005_07.18_10.12_b65997ce_sostoyanie-lednikov-sprava-ot-per-tilbe-tsentr.jpg ""){width=16cm}\par\small N 39.51923 E 71.16338\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/08_005_07.18_10.12_b65997ce_sostoyanie-lednikov-sprava-ot-per-tilbe-tsentr.jpg ""){width=16cm}\par\small N 39.51923 E 71.16338\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/08_006_07.18_10.12_ffce80dc_vidy-s-lednika-vpechatlyayut.jpg ""){width=16cm}\par\small N 39.51920 E 71.16343\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/08_006_07.18_10.12_ffce80dc_vidy-s-lednika-vpechatlyayut.jpg ""){width=16cm}\par\small N 39.51920 E 71.16343\par\End{minipage}
 
-![](images/sampled/08_007_07.18_16.16_8afacf0a_nemnogo-vechernikh-krasot.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/08_007_07.18_16.16_8afacf0a_nemnogo-vechernikh-krasot.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/08_008_07.18_16.16_0901b15e_mn-8-s-vidom-na-perevalnyy-vzlyot.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/08_008_07.18_16.16_0901b15e_mn-8-s-vidom-na-perevalnyy-vzlyot.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
-### День 9. 19 июля 2026 года
+### День&nbsp;9. 19&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/09_0719_ele.png "День 9: Высотный профиль")
 
@@ -1357,7 +1410,7 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 
 Для подъёма выбираем кулуар, который кажется нам менее
 камнеопасным. Снега у&nbsp;нас заметно больше, чем было у&nbsp;группы
-Львова в&nbsp;2023 году. Поднимаемся по плотному снегу.
+Львова в&nbsp;2023&nbsp;году. Поднимаемся по плотному снегу.
 Крутизна склона 30–40°. Бьём ступени, периодически
 меняем лидера, поучаствовали почти все.
 
@@ -1404,81 +1457,81 @@ TODO: детализировать раздел «3.1. Перевал Тильб
 готовим обед&nbsp;`\mbox{`{=latex}(`N 39.53266 E 71.19791`)`}`{=latex} и&nbsp;ровняем площадки под палатки.
 Место ночёвки `\mbox{`{=latex}MN-9&nbsp;(`N 39.53266 E 71.19791`)`}`{=latex}, высота 3730&nbsp;м.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_001_07.19_05.58_3dc5eadc_obshchiy-vid-podyoma-na-per-tilbe-tsentr-2b.jpg ""){width=16cm}\par\small N 39.51781 E 71.16579\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_001_07.19_05.58_3dc5eadc_obshchiy-vid-podyoma-na-per-tilbe-tsentr-2b.jpg ""){width=16cm}\par\small N 39.51781 E 71.16579\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_002_07.19_06.18_1cbb8bed_podyom-po-snezhniku-v-nizhney-chasti.jpg ""){width=16cm}\par\small N 39.51653 E 71.16833\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_002_07.19_06.18_1cbb8bed_podyom-po-snezhniku-v-nizhney-chasti.jpg ""){width=16cm}\par\small N 39.51653 E 71.16833\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_003_07.19_06.42_7a3b4e52_kharakter-podyoma-ot-tochki-privala.jpg ""){width=16cm}\par\small N 39.51653 E 71.16898\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_003_07.19_06.42_7a3b4e52_kharakter-podyoma-ot-tochki-privala.jpg ""){width=16cm}\par\small N 39.51653 E 71.16898\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_004_07.19_06.53_64952948_snezhnaya-obstanovka-v-kuluare.jpg ""){width=16cm}\par\small N 39.51669 E 71.16957\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_004_07.19_06.53_64952948_snezhnaya-obstanovka-v-kuluare.jpg ""){width=16cm}\par\small N 39.51669 E 71.16957\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_005_07.19_06.53_b0b8ac93.jpg ""){width=16cm}\par\small N 39.51669 E 71.16958\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_005_07.19_06.53_b0b8ac93.jpg ""){width=16cm}\par\small N 39.51669 E 71.16958\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_006_07.19_07.03_a3c7b49c_krasivoe.jpg ""){width=16cm}\par\small N 39.51665 E 71.16956\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_006_07.19_07.03_a3c7b49c_krasivoe.jpg ""){width=16cm}\par\small N 39.51665 E 71.16956\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_007_07.19_07.22_a5a13dcf_podyom-v-sredney-chasti-vzlyota-per-tilbe-ts.jpg ""){width=16cm}\par\small N 39.51664 E 71.17037\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_007_07.19_07.22_a5a13dcf_podyom-v-sredney-chasti-vzlyota-per-tilbe-ts.jpg ""){width=16cm}\par\small N 39.51664 E 71.17037\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_008_07.19_07.31_e57a9b44_smena-lidera.jpg ""){width=16cm}\par\small N 39.51632 E 71.17023\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_008_07.19_07.31_e57a9b44_smena-lidera.jpg ""){width=16cm}\par\small N 39.51632 E 71.17023\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_009_07.19_07.47_32be8d67_prokhod-suzheniya-snezhnoy-polosy.jpg ""){width=16cm}\par\small N 39.51609 E 71.17065\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_009_07.19_07.47_32be8d67_prokhod-suzheniya-snezhnoy-polosy.jpg ""){width=16cm}\par\small N 39.51609 E 71.17065\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_010_07.19_08.15_e43e34f8_podyom-v-verkhney-chasti.jpg ""){width=16cm}\par\small N 39.51580 E 71.17118\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_010_07.19_08.15_e43e34f8_podyom-v-verkhney-chasti.jpg ""){width=16cm}\par\small N 39.51580 E 71.17118\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_011_07.19_08.27_5986a3e8_vykhod-na-sedlovinu.jpg ""){width=16cm}\par\small N 39.51567 E 71.17150\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_011_07.19_08.27_5986a3e8_vykhod-na-sedlovinu.jpg ""){width=16cm}\par\small N 39.51567 E 71.17150\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_012_07.19_08.32_0c269592_strakhovka-perilami-na-ledenistom-uchastke.jpg ""){width=16cm}\par\small N 39.51561 E 71.17152\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_012_07.19_08.32_0c269592_strakhovka-perilami-na-ledenistom-uchastke.jpg ""){width=16cm}\par\small N 39.51561 E 71.17152\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_013_07.19_08.32_3d8ddd9f_eto-eshchyo-ne-sovsem-sedlovina-ona-vyshe.jpg ""){width=16cm}\par\small N 39.51562 E 71.17152\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_013_07.19_08.32_3d8ddd9f_eto-eshchyo-ne-sovsem-sedlovina-ona-vyshe.jpg ""){width=16cm}\par\small N 39.51562 E 71.17152\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_014_07.19_08.32_e69ee8fb_gruppa-na-vypolazhivanii-per-tilbe-tsentralnyy.jpg ""){width=16cm}\par\small N 39.51562 E 71.17151\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_014_07.19_08.32_e69ee8fb_gruppa-na-vypolazhivanii-per-tilbe-tsentralnyy.jpg ""){width=16cm}\par\small N 39.51562 E 71.17151\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_015_07.19_09.02_8053a327_tur-na-per-tilbe-tsentralnyy-2b.jpg ""){width=16cm}\par\small N 39.51561 E 71.17156\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_015_07.19_09.02_8053a327_tur-na-per-tilbe-tsentralnyy-2b.jpg ""){width=16cm}\par\small N 39.51561 E 71.17156\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_016_07.19_09.05_faac0d45_gruppa-na-per-tilbe-tsentralnyy-2b.jpg ""){width=16cm}\par\small N 39.51563 E 71.17151\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_016_07.19_09.05_faac0d45_gruppa-na-per-tilbe-tsentralnyy-2b.jpg ""){width=16cm}\par\small N 39.51563 E 71.17151\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_017_07.19_09.38_af604fb7_travers-v-svyazkakh-na-greben.jpg ""){width=16cm}\par\small N 39.51549 E 71.17253\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_017_07.19_09.38_af604fb7_travers-v-svyazkakh-na-greben.jpg ""){width=16cm}\par\small N 39.51549 E 71.17253\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_018_07.19_09.39_07561e72_verkhniy-tsirk-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.51549 E 71.17253\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_018_07.19_09.39_07561e72_verkhniy-tsirk-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.51549 E 71.17253\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_019_07.19_09.53_f902a777_obzor-spuska-po-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.51458 E 71.17313\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_019_07.19_09.53_f902a777_obzor-spuska-po-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.51458 E 71.17313\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_020_07.19_09.58_ccc13d62_spusk-v-svyazkakh-s-grebnya-per-tilbe-tsentr.jpg ""){width=16cm}\par\small N 39.51421 E 71.17376\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_020_07.19_09.58_ccc13d62_spusk-v-svyazkakh-s-grebnya-per-tilbe-tsentr.jpg ""){width=16cm}\par\small N 39.51421 E 71.17376\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_021_07.19_10.05_c6db72c0_zona-treshchin-led-tilbe-vostochnyy-v-verkh-chasti.jpg ""){width=16cm}\par\small N 39.51418 E 71.17467\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_021_07.19_10.05_c6db72c0_zona-treshchin-led-tilbe-vostochnyy-v-verkh-chasti.jpg ""){width=16cm}\par\small N 39.51418 E 71.17467\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_022_07.19_10.25_b4623725_obzor-led-tilbe-vostochnyy-posle-perekhoda-cherez-vtoroy.jpg ""){width=16cm}\par\small N 39.51184 E 71.17586\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_022_07.19_10.25_b4623725_obzor-led-tilbe-vostochnyy-posle-perekhoda-cherez-vtoroy.jpg ""){width=16cm}\par\small N 39.51184 E 71.17586\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_023_07.19_10.30_e1160e59_nebolshaya-zona-treshchin-sleva-po-khodu.jpg ""){width=16cm}\par\small N 39.51154 E 71.17663\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_023_07.19_10.30_e1160e59_nebolshaya-zona-treshchin-sleva-po-khodu.jpg ""){width=16cm}\par\small N 39.51154 E 71.17663\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_024_07.19_10.32_e05c3609_optimalnaya-traektoriya-spuska.jpg ""){width=16cm}\par\small N 39.51133 E 71.17701\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_024_07.19_10.32_e05c3609_optimalnaya-traektoriya-spuska.jpg ""){width=16cm}\par\small N 39.51133 E 71.17701\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_025_07.19_10.32_0807c95e_vid-na-per-iae-im-i-kurchatova-2a.jpg ""){width=16cm}\par\small N 39.51134 E 71.17701\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_025_07.19_10.32_0807c95e_vid-na-per-iae-im-i-kurchatova-2a.jpg ""){width=16cm}\par\small N 39.51134 E 71.17701\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_026_07.19_10.41_2fbee202_spusk-po-skorrektirovannoy-traektorii.jpg ""){width=16cm}\par\small N 39.51200 E 71.17718\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_026_07.19_10.41_2fbee202_spusk-po-skorrektirovannoy-traektorii.jpg ""){width=16cm}\par\small N 39.51200 E 71.17718\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_027_07.19_10.52_06969b32_traektoriya-spuska-v-sredney-chasti-led-tilbe-vost.jpg ""){width=16cm}\par\small N 39.51237 E 71.17800\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_027_07.19_10.52_06969b32_traektoriya-spuska-v-sredney-chasti-led-tilbe-vost.jpg ""){width=16cm}\par\small N 39.51237 E 71.17800\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_028_07.19_11.28_6f0c5cfd_spusk-po-led-tilbe-vost.jpg ""){width=16cm}\par\small N 39.51267 E 71.18097\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_028_07.19_11.28_6f0c5cfd_spusk-po-led-tilbe-vost.jpg ""){width=16cm}\par\small N 39.51267 E 71.18097\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_029_07.19_11.45_0eb63715_kharakter-treshchin-v-ploskoy-chasti-tsirka.jpg ""){width=16cm}\par\small N 39.51212 E 71.18473\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_029_07.19_11.45_0eb63715_kharakter-treshchin-v-ploskoy-chasti-tsirka.jpg ""){width=16cm}\par\small N 39.51212 E 71.18473\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_030_07.19_11.57_ae681595_a-zdes-uzhe-i-rasputyvat-nechego.jpg ""){width=16cm}\par\small N 39.51305 E 71.18612\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_030_07.19_11.57_ae681595_a-zdes-uzhe-i-rasputyvat-nechego.jpg ""){width=16cm}\par\small N 39.51305 E 71.18612\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_031_07.19_12.08_cbdb1903_ledopad-v-srednem-techenii-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.51506 E 71.18668\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_031_07.19_12.08_cbdb1903_ledopad-v-srednem-techenii-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.51506 E 71.18668\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_032_07.19_12.36_18ceea67_obzor-levoy-verkhney-chasti-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.52051 E 71.18716\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_032_07.19_12.36_18ceea67_obzor-levoy-verkhney-chasti-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.52051 E 71.18716\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_033_07.19_12.58_fb80d1ef_levyy-bort-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.52456 E 71.18642\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_033_07.19_12.58_fb80d1ef_levyy-bort-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.52456 E 71.18642\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_034_07.19_13.31_8eff7bcc_fragment-led-tilbe-vost-trebuyushchiy-rasputyvaniya.jpg ""){width=16cm}\par\small N 39.52854 E 71.19326\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_034_07.19_13.31_8eff7bcc_fragment-led-tilbe-vost-trebuyushchiy-rasputyvaniya.jpg ""){width=16cm}\par\small N 39.52854 E 71.19326\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_035_07.19_13.47_46647518_vid-na-pravyy-otrog-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.52727 E 71.19509\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_035_07.19_13.47_46647518_vid-na-pravyy-otrog-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.52727 E 71.19509\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_036_07.19_13.58_ea6f53d6_prokhod-k-mn-9-ne-vyzyvaet-trudnostey.jpg ""){width=16cm}\par\small N 39.52860 E 71.19703\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_036_07.19_13.58_ea6f53d6_prokhod-k-mn-9-ne-vyzyvaet-trudnostey.jpg ""){width=16cm}\par\small N 39.52860 E 71.19703\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/09_037_07.19_14.22_2dfbd0aa_vid-na-led-tilbe-vostochnyy-ot-mn-9.jpg ""){width=16cm}\par\small N 39.53124 E 71.19770\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_037_07.19_14.22_2dfbd0aa_vid-na-led-tilbe-vostochnyy-ot-mn-9.jpg ""){width=16cm}\par\small N 39.53124 E 71.19770\par\End{minipage}
 
-![](images/sampled/09_038_07.19_16.37_e34286ed_mn-9-stroim-ploshchadku-na-morene.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/09_038_07.19_16.37_e34286ed_mn-9-stroim-ploshchadku-na-morene.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
@@ -1498,11 +1551,11 @@ TODO: детализировать раздел «3.2. Перевал Иолис
 | Ориентация склонов | З&nbsp;&ndash; В |
 | Характер склонов | сн-лд-ск-ос |
 | Дата и&nbsp;направление | 21.07.2026 в&nbsp;напр. р.&nbsp;Иолису (В) со стороны р.&nbsp;Тильбе Вост. (З) |
-| Снята записка | TODO |
+| Снята записка | Львов К.В., Горный Турклуб МГУ, 29.07.2023 |
 
 \newpage
 
-### День 10. 20 июля 2026 года
+### День&nbsp;10. 20&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/10_0720_ele.png "День 10: Высотный профиль")
 
@@ -1530,7 +1583,7 @@ TODO: детализировать раздел «3.2. Перевал Иолис
 подниматься на плечо. Подъём по траве и&nbsp;конгломерату крутой
 и&nbsp;неприятный. В&nbsp;9:47 садимся на камни (3490&nbsp;м). Есть мнение,
 что на самом деле лезть на это плечо не надо, и можно начать
-подъём по долине, не срезая угол через плечо, а зайти метров на 50-70
+подъём по долине, не срезая угол через плечо, а зайти метров&nbsp;на&nbsp;50-70
 ниже, аккуратно траверсируя склон. Эта гипотеза отражена на фото
 стрелкой.
 
@@ -1564,69 +1617,69 @@ TODO: детализировать раздел «3.2. Перевал Иолис
 
 В&nbsp;15:50 выходим с&nbsp;обеда. Поднимаемся по каменистому склону
 крутизной 20°. С&nbsp;16:22 до 16:32 отдыхаем на камнях.
-В&nbsp;16:50 делаем ещё один привал (3990&nbsp;м).
+В&nbsp;16:50 делаем ещё один&nbsp;привал (3990&nbsp;м).
 
 В&nbsp;17:00 выходим. Дальше идём по снегу, крутизна склона около 10°.
 В&nbsp;17:22 ставим лагерь на снегу с&nbsp;видом на лед.&nbsp;Балконный.
 Место ночёвки `\mbox{`{=latex}MN-10&nbsp;(`N 39.55105 E 71.23955`)`}`{=latex}, высота 4090&nbsp;м.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_001_07.20_07.20_d0c261e2_prodolzhenie-spuska-po-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.53465 E 71.20014\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_001_07.20_07.20_d0c261e2_prodolzhenie-spuska-po-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.53465 E 71.20014\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_002_07.20_07.26_6c3ea88e_spusk-po-osypnomu-zhyolobu.jpg ""){width=16cm}\par\small N 39.53553 E 71.20016\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_002_07.20_07.26_6c3ea88e_spusk-po-osypnomu-zhyolobu.jpg ""){width=16cm}\par\small N 39.53553 E 71.20016\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_003_07.20_07.38_567aa8ce_srednyaya-chast-kuluara.jpg ""){width=16cm}\par\small N 39.53642 E 71.20072\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_003_07.20_07.38_567aa8ce_srednyaya-chast-kuluara.jpg ""){width=16cm}\par\small N 39.53642 E 71.20072\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_004_07.20_07.44_9f44c080_obzor-protivopolozhnogo-borta-doliny.jpg ""){width=16cm}\par\small N 39.53649 E 71.20117\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_004_07.20_07.44_9f44c080_obzor-protivopolozhnogo-borta-doliny.jpg ""){width=16cm}\par\small N 39.53649 E 71.20117\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_005_07.20_07.46_1908d416_peresechenie-nizh-chasti-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.53674 E 71.20146\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_005_07.20_07.46_1908d416_peresechenie-nizh-chasti-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.53674 E 71.20146\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_006_07.20_07.58_6a97b96d_ledopad-kotoryy-my-obkhodili-po-osypi.jpg ""){width=16cm}\par\small N 39.53679 E 71.20177\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_006_07.20_07.58_6a97b96d_ledopad-kotoryy-my-obkhodili-po-osypi.jpg ""){width=16cm}\par\small N 39.53679 E 71.20177\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_007_07.20_08.11_5dee3ffd_vykhod-s-moreny-na-tsentr-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.53752 E 71.20272\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_007_07.20_08.11_5dee3ffd_vykhod-s-moreny-na-tsentr-led-tilbe-vostochnyy.jpg ""){width=16cm}\par\small N 39.53752 E 71.20272\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_008_07.20_08.25_305e734e.jpg ""){width=16cm}\par\small N 39.53783 E 71.20529\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_008_07.20_08.25_305e734e.jpg ""){width=16cm}\par\small N 39.53783 E 71.20529\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_009_07.20_08.42_9225b1af_zachekhlyonnyy-lednik-tilbe-vost-v-pravoy-chasti.jpg ""){width=16cm}\par\small N 39.54151 E 71.20716\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_009_07.20_08.42_9225b1af_zachekhlyonnyy-lednik-tilbe-vost-v-pravoy-chasti.jpg ""){width=16cm}\par\small N 39.54151 E 71.20716\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_010_07.20_08.49_40481013_prokhod-cherez-morennye-valy-k-pravomu-bortu-doliny.jpg ""){width=16cm}\par\small N 39.54205 E 71.20857\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_010_07.20_08.49_40481013_prokhod-cherez-morennye-valy-k-pravomu-bortu-doliny.jpg ""){width=16cm}\par\small N 39.54205 E 71.20857\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_011_07.20_09.10_dca09775_nachalo-podyoma-na-plecho.jpg ""){width=16cm}\par\small N 39.54338 E 71.20923\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_011_07.20_09.10_dca09775_nachalo-podyoma-na-plecho.jpg ""){width=16cm}\par\small N 39.54338 E 71.20923\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_012_07.20_09.17_17e98695_krutoy-i-nepriyatnyy-podyom-po-trave-konglomeratu.jpg ""){width=16cm}\par\small N 39.54351 E 71.20955\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_012_07.20_09.17_17e98695_krutoy-i-nepriyatnyy-podyom-po-trave-konglomeratu.jpg ""){width=16cm}\par\small N 39.54351 E 71.20955\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_013_07.20_09.34_ab70c54a_nedovolnyy-rukovod-v-estestvennoy-srede-obitaniya.jpg ""){width=16cm}\par\small N 39.54329 E 71.21005\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_013_07.20_09.34_ab70c54a_nedovolnyy-rukovod-v-estestvennoy-srede-obitaniya.jpg ""){width=16cm}\par\small N 39.54329 E 71.21005\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_014_07.20_10.00_07bb0f9e_v-poiskakh-optimalnogo-spuska.jpg ""){width=16cm}\par\small N 39.54364 E 71.21012\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_014_07.20_10.00_07bb0f9e_v-poiskakh-optimalnogo-spuska.jpg ""){width=16cm}\par\small N 39.54364 E 71.21012\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_015_07.20_10.02_e3a68ad4_spusk-obratno-blizhe-k-ruslu-reki.jpg ""){width=16cm}\par\small N 39.54376 E 71.21013\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_015_07.20_10.02_e3a68ad4_spusk-obratno-blizhe-k-ruslu-reki.jpg ""){width=16cm}\par\small N 39.54376 E 71.21013\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_016_07.20_10.17_49461190_obkhod-plecha-bez-nabora-vysoty-veroyatno-luchshe.jpg ""){width=16cm}\par\small N 39.54448 E 71.21083\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_016_07.20_10.17_49461190_obkhod-plecha-bez-nabora-vysoty-veroyatno-luchshe.jpg ""){width=16cm}\par\small N 39.54448 E 71.21083\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_017_07.20_10.51_aee8db03_podyom-po-morennnym-valam.jpg ""){width=16cm}\par\small N 39.54509 E 71.21345\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_017_07.20_10.51_aee8db03_podyom-po-morennnym-valam.jpg ""){width=16cm}\par\small N 39.54509 E 71.21345\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_018_07.20_10.58_7b216f7d_prodolzhenie-podyoma-po-valu.jpg ""){width=16cm}\par\small N 39.54484 E 71.21422\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_018_07.20_10.58_7b216f7d_prodolzhenie-podyoma-po-valu.jpg ""){width=16cm}\par\small N 39.54484 E 71.21422\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_019_07.20_11.20_3c58895a_obzor-doliny-posle-pervoy-stupeni.jpg ""){width=16cm}\par\small N 39.54351 E 71.21651\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_019_07.20_11.20_3c58895a_obzor-doliny-posle-pervoy-stupeni.jpg ""){width=16cm}\par\small N 39.54351 E 71.21651\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_020_07.20_11.21_41d082a8_vid-na-led-balkonnyy.jpg ""){width=16cm}\par\small N 39.54355 E 71.21643\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_020_07.20_11.21_41d082a8_vid-na-led-balkonnyy.jpg ""){width=16cm}\par\small N 39.54355 E 71.21643\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_021_07.20_11.41_36dd1751_skalnaya-stupen-sleva-ot-yazyka-led-balkonnyy.jpg ""){width=16cm}\par\small N 39.54345 E 71.21869\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_021_07.20_11.41_36dd1751_skalnaya-stupen-sleva-ot-yazyka-led-balkonnyy.jpg ""){width=16cm}\par\small N 39.54345 E 71.21869\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_022_07.20_11.46_8c338d22_balkonnyy-krupnym-planom.jpg ""){width=16cm}\par\small N 39.54302 E 71.21950\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_022_07.20_11.46_8c338d22_balkonnyy-krupnym-planom.jpg ""){width=16cm}\par\small N 39.54302 E 71.21950\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_023_07.20_11.54_da64017f_ploskaya-i-priyatnaya-chast-doliny.jpg ""){width=16cm}\par\small N 39.54299 E 71.22086\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_023_07.20_11.54_da64017f_ploskaya-i-priyatnaya-chast-doliny.jpg ""){width=16cm}\par\small N 39.54299 E 71.22086\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_024_07.20_12.42_50403ef3_nevyrazimo-krasivyy-vid-na-led-balkonnyy.jpg ""){width=16cm}\par\small N 39.54537 E 71.22629\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_024_07.20_12.42_50403ef3_nevyrazimo-krasivyy-vid-na-led-balkonnyy.jpg ""){width=16cm}\par\small N 39.54537 E 71.22629\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_025_07.20_16.18_99e6f221_polya-dlya-igry-v-golf.jpg ""){width=16cm}\par\small N 39.54853 E 71.23304\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_025_07.20_16.18_99e6f221_polya-dlya-igry-v-golf.jpg ""){width=16cm}\par\small N 39.54853 E 71.23304\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_026_07.20_16.38_3a90a8db_vid-v-storonu-tsirka-per-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.54894 E 71.23466\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_026_07.20_16.38_3a90a8db_vid-v-storonu-tsirka-per-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.54894 E 71.23466\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/10_027_07.20_17.23_75cb596b_mn-10-s-vidom-na-led-balkonnyy.jpg ""){width=16cm}\par\small N 39.55107 E 71.23953\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/10_027_07.20_17.23_75cb596b_mn-10-s-vidom-na-led-balkonnyy.jpg ""){width=16cm}\par\small N 39.55107 E 71.23953\par\End{minipage}
 
 \newpage
 
-### День 11. 21 июля 2026 года
+### День&nbsp;11. 21&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/11_0721_ele.png "День 11: Высотный профиль")
 
@@ -1647,7 +1700,7 @@ TODO: детализировать раздел «3.2. Перевал Иолис
 
 В&nbsp;сторону спуска свисает небольшой снежный карниз, под ним
 мокрые скалы. Вешаем первую верёвку (R1). Станцию делаем
-на двух ледорубах. Для спуска последнего со сдёргом организуем
+на двух&nbsp;ледорубах. Для спуска последнего со сдёргом организуем
 снежную точку из полипропиленового мешка, набитого снегом.
 Расходная кордалета выведена через толщу снега таким образом,
 чтобы на ней можно было закрепить закольцованные двойные перила.
@@ -1692,7 +1745,7 @@ TODO: детализировать раздел «3.2. Перевал Иолис
 крутизной 10–15°. В&nbsp;14:07 делаем привал на камнях (3800&nbsp;м).
 Солнечно, тепло.
 
-В&nbsp;14:16 выходим. С&nbsp;14:41 до 14:51 ещё один привал на камнях
+В&nbsp;14:16 выходим. С&nbsp;14:41 до 14:51 ещё один&nbsp;привал на камнях
 (3670&nbsp;м). Облачно, небольшой ветер. Спускаемся по конгломерату,
 поначалу крутизна склона около 20°.
 
@@ -1704,7 +1757,7 @@ TODO: детализировать раздел «3.2. Перевал Иолис
 В&nbsp;итоге вешаем ещё 100&nbsp;м перил (R3 и&nbsp;R4). Вот такой вот
 травяной дюльфер, однако!
 
-Итого, на спуск было повешено суммарно аж 4 верёвки,
+Итого, на спуск было повешено суммарно аж 4&nbsp;верёвки,
 из которых одну считаем обязательной, а остальные три&nbsp;&ndash;
 в зависимости от состояния и личной техники группы.
 
@@ -1721,71 +1774,71 @@ TODO: детализировать раздел «3.2. Перевал Иолис
 
 Всю ночь идёт дождь, погода в целом слегка испортилась.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_001_07.21_07.24_bf843b6f_vid-na-per-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55303 E 71.24349\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_001_07.21_07.24_bf843b6f_vid-na-per-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55303 E 71.24349\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_002_07.21_07.34_52b6a12c_nachalo-podyoma-na-per-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55346 E 71.24498\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_002_07.21_07.34_52b6a12c_nachalo-podyoma-na-per-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55346 E 71.24498\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_003_07.21_07.50_9fe0c0c8_p-2.jpg ""){width=16cm}\par\small N 39.55341 E 71.24568\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_003_07.21_07.50_9fe0c0c8_p-2.jpg ""){width=16cm}\par\small N 39.55341 E 71.24568\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_004_07.21_07.59_78972c0a_put-podyoma-na-per-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55348 E 71.24603\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_004_07.21_07.59_78972c0a_put-podyoma-na-per-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55348 E 71.24603\par\End{minipage}
 
-![](images/sampled/11_005_07.21_08.12_329ef74c_podyom-v-verkhney-chasti-per-vzlyota.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_005_07.21_08.12_329ef74c_podyom-v-verkhney-chasti-per-vzlyota.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/11_006_07.21_08.35_258c4db2_sedlovina-per-iolisu-zapadnyy-2a-i-tur.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_006_07.21_08.35_258c4db2_sedlovina-per-iolisu-zapadnyy-2a-i-tur.jpg ""){width=16cm}\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_007_07.21_08.51_bb656b15_krasivoe.jpg ""){width=16cm}\par\small N 39.55420 E 71.24735\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_007_07.21_08.51_bb656b15_krasivoe.jpg ""){width=16cm}\par\small N 39.55420 E 71.24735\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_008_07.21_08.55_791b2266_gruppa-na-per-iolisu-zapadnyy-2a.jpg ""){width=16cm}\par\small N 39.55420 E 71.24734\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_008_07.21_08.55_791b2266_gruppa-na-per-iolisu-zapadnyy-2a.jpg ""){width=16cm}\par\small N 39.55420 E 71.24734\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_009_07.21_09.05_e89c1417_spusk-lidera-r1-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55420 E 71.24735\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_009_07.21_09.05_e89c1417_spusk-lidera-r1-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55420 E 71.24735\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_010_07.21_09.36_2fea2ada_kharakter-sklona-k-kontsu-r1-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55424 E 71.24730\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_010_07.21_09.36_2fea2ada_kharakter-sklona-k-kontsu-r1-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55424 E 71.24730\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_011_07.21_09.37_f8ea7a19_r1-put-v-bezopasnuyu-zonu-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55425 E 71.24730\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_011_07.21_09.37_f8ea7a19_r1-put-v-bezopasnuyu-zonu-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55425 E 71.24730\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_012_07.21_10.21_b3b75ab6_pomoshch-s-ryukzakami.jpg ""){width=16cm}\par\small N 39.55423 E 71.24735\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_012_07.21_10.21_b3b75ab6_pomoshch-s-ryukzakami.jpg ""){width=16cm}\par\small N 39.55423 E 71.24735\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_013_07.21_10.36_95cebd75_sdyorg-r1-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55448 E 71.24760\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_013_07.21_10.36_95cebd75_sdyorg-r1-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55448 E 71.24760\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_014_07.21_10.53_07b0102c_spusk-plotnoy-gruppoy-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55457 E 71.24843\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_014_07.21_10.53_07b0102c_spusk-plotnoy-gruppoy-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55457 E 71.24843\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_015_07.21_11.10_9cdbfbb1_r2-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55483 E 71.24879\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_015_07.21_11.10_9cdbfbb1_r2-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55483 E 71.24879\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_016_07.21_11.51_0a63762b_ukhodim-v-svyazkakh-posle-r2-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55495 E 71.24891\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_016_07.21_11.51_0a63762b_ukhodim-v-svyazkakh-posle-r2-per-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55495 E 71.24891\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_017_07.21_11.55_65ae7cf1_led-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55511 E 71.24921\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_017_07.21_11.55_65ae7cf1_led-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55511 E 71.24921\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_018_07.21_13.21_d4253b31_idyom-v-svyazkakh-po-led-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55711 E 71.25611\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_018_07.21_13.21_d4253b31_idyom-v-svyazkakh-po-led-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55711 E 71.25611\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_019_07.21_13.45_47cd1462_nachalo-zachekhlyonnogo-led-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55850 E 71.26247\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_019_07.21_13.45_47cd1462_nachalo-zachekhlyonnogo-led-iolisu-zapadnyy.jpg ""){width=16cm}\par\small N 39.55850 E 71.26247\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_020_07.21_13.51_cc8e69bb_vykhod-na-pologuyu-chast-moreny-led-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55869 E 71.26359\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_020_07.21_13.51_cc8e69bb_vykhod-na-pologuyu-chast-moreny-led-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55869 E 71.26359\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_021_07.21_14.02_d5768669_pologie-moreny-led-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55916 E 71.26741\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_021_07.21_14.02_d5768669_pologie-moreny-led-iolisu-zap.jpg ""){width=16cm}\par\small N 39.55916 E 71.26741\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_022_07.21_15.03_186b29e0_ura-tsvetochki-starye-moreny-iolisu-zap.jpg ""){width=16cm}\par\small N 39.56084 E 71.28209\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_022_07.21_15.03_186b29e0_ura-tsvetochki-starye-moreny-iolisu-zap.jpg ""){width=16cm}\par\small N 39.56084 E 71.28209\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_023_07.21_15.21_a1472932_krasivoe.jpg ""){width=16cm}\par\small N 39.56143 E 71.28731\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_023_07.21_15.21_a1472932_krasivoe.jpg ""){width=16cm}\par\small N 39.56143 E 71.28731\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_024_07.21_15.29_afab6e55_opora-dlya-r3.jpg ""){width=16cm}\par\small N 39.56153 E 71.28736\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_024_07.21_15.29_afab6e55_opora-dlya-r3.jpg ""){width=16cm}\par\small N 39.56153 E 71.28736\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_025_07.21_15.50_d6928b63_r3-dyulfer-2-go-uchastnika.jpg ""){width=16cm}\par\small N 39.56154 E 71.28735\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_025_07.21_15.50_d6928b63_r3-dyulfer-2-go-uchastnika.jpg ""){width=16cm}\par\small N 39.56154 E 71.28735\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_026_07.21_16.17_b8b30327_konets-r4-nachalo-bezopasnoy-zony.jpg ""){width=16cm}\par\small N 39.56156 E 71.28770\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_026_07.21_16.17_b8b30327_konets-r4-nachalo-bezopasnoy-zony.jpg ""){width=16cm}\par\small N 39.56156 E 71.28770\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_027_07.21_16.47_056d01a0_obkhod-po-zachekhlyonnoy-morene.jpg ""){width=16cm}\par\small N 39.56108 E 71.28845\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_027_07.21_16.47_056d01a0_obkhod-po-zachekhlyonnoy-morene.jpg ""){width=16cm}\par\small N 39.56108 E 71.28845\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_028_07.21_16.59_1bf16814_podyom-na-sredinnuyu-morenu.jpg ""){width=16cm}\par\small N 39.55925 E 71.29044\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_028_07.21_16.59_1bf16814_podyom-na-sredinnuyu-morenu.jpg ""){width=16cm}\par\small N 39.55925 E 71.29044\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_029_07.21_17.00_fe47f782.jpg ""){width=16cm}\par\small N 39.55903 E 71.29022\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_029_07.21_17.00_fe47f782.jpg ""){width=16cm}\par\small N 39.55903 E 71.29022\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_030_07.21_17.02_176b7989_obkhod-po-morennym-valam-vid-sleva.jpg ""){width=16cm}\par\small N 39.55868 E 71.29014\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_030_07.21_17.02_176b7989_obkhod-po-morennym-valam-vid-sleva.jpg ""){width=16cm}\par\small N 39.55868 E 71.29014\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_031_07.21_17.09_80b65a80_obkhod-po-morennym-valam-vid-sprava.jpg ""){width=16cm}\par\small N 39.55776 E 71.29210\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_031_07.21_17.09_80b65a80_obkhod-po-morennym-valam-vid-sprava.jpg ""){width=16cm}\par\small N 39.55776 E 71.29210\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_032_07.21_17.26_56699069_vid-na-alternativnoe-vozmozhnoe-mesto-lagerya.jpg ""){width=16cm}\par\small N 39.55934 E 71.29313\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_032_07.21_17.26_56699069_vid-na-alternativnoe-vozmozhnoe-mesto-lagerya.jpg ""){width=16cm}\par\small N 39.55934 E 71.29313\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/11_033_07.21_17.41_6687d675_mn-11.jpg ""){width=16cm}\par\small N 39.56430 E 71.29415\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/11_033_07.21_17.41_6687d675_mn-11.jpg ""){width=16cm}\par\small N 39.56430 E 71.29415\par\End{minipage}
 
 \newpage
 
@@ -1805,11 +1858,11 @@ TODO: детализировать раздел «3.3. Перевал ЛИАП �
 | Ориентация склонов | З&nbsp;&ndash; В |
 | Характер склонов | сн-ск-ос |
 | Дата и&nbsp;направление | 23.07.2026 в&nbsp;напр. лед.&nbsp;Янгидаван Южный (В) со стороны р.&nbsp;Иолису (З) |
-| Снята записка | TODO |
+| Снята записка | Львов К.В., Горный Турклуб МГУ, 31.07.2023 |
 
 \newpage
 
-### День 12. 22 июля 2026 года
+### День&nbsp;12. 22&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/12_0722_ele.png "День 12: Высотный профиль")
 
@@ -1837,7 +1890,7 @@ TODO: детализировать раздел «3.3. Перевал ЛИАП �
 по мелко-осыпному склону крутизной 20° к&nbsp;середине ледника.
 В&nbsp;10:17 выходим на лёд.
 
-Здесь тратим ещё около 15 минут на надевание и снятие кошек
+Здесь тратим ещё около 15&nbsp;минут на надевание и снятие кошек
 и заодно немного отдыхаем, ибо дальше будет долгий подъём.
 
 В&nbsp;10:54 начинаем подниматься на осыпной гребень. Осыпь
@@ -1855,52 +1908,52 @@ TODO: детализировать раздел «3.3. Перевал ЛИАП �
 и частью еды с обеда.
 
 Около 13:00 траверсом выходим на открытый ледник. С&nbsp;13:10
-до 13:17 ещё одна остановка. Вероятно, именно здесь надеваем
+до 13:17 ещё одна&nbsp;остановка. Вероятно, именно здесь надеваем
 кошки. На фотографии в&nbsp;13:20 мы уже в&nbsp;кошках. Крутизна ледника
 около 10°, трещин мало.
 
 В&nbsp;14:00 ставим лагерь с&nbsp;видом на перевальный взлёт.
 Место ночёвки `\mbox{`{=latex}MN-12&nbsp;(`N 39.56162 E 71.32866`)`}`{=latex}, высота 4220&nbsp;м.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_001_07.22_08.49_01e0f679_nachalo-podyoma-k-per-liap-yuzhnyy.jpg ""){width=16cm}\par\small N 39.56402 E 71.29556\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_001_07.22_08.49_01e0f679_nachalo-podyoma-k-per-liap-yuzhnyy.jpg ""){width=16cm}\par\small N 39.56402 E 71.29556\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_002_07.22_09.08_02ae27d4_zarosshie-morennye-valy-na-podyome.jpg ""){width=16cm}\par\small N 39.56325 E 71.29894\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_002_07.22_09.08_02ae27d4_zarosshie-morennye-valy-na-podyome.jpg ""){width=16cm}\par\small N 39.56325 E 71.29894\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_003_07.22_09.20_4d558444_vid-s-bokovoy-moreny-na-tsentr-zachekhlyonnogo-lednika.jpg ""){width=16cm}\par\small N 39.56313 E 71.30141\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_003_07.22_09.20_4d558444_vid-s-bokovoy-moreny-na-tsentr-zachekhlyonnogo-lednika.jpg ""){width=16cm}\par\small N 39.56313 E 71.30141\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_004_07.22_09.56_94e9a48d_a-teper-vniz.jpg ""){width=16cm}\par\small N 39.56060 E 71.30303\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_004_07.22_09.56_94e9a48d_a-teper-vniz.jpg ""){width=16cm}\par\small N 39.56060 E 71.30303\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_005_07.22_10.03_2337732e_spusk-plotnoy-gruppoy-na-tsentr-lednika.jpg ""){width=16cm}\par\small N 39.56066 E 71.30331\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_005_07.22_10.03_2337732e_spusk-plotnoy-gruppoy-na-tsentr-lednika.jpg ""){width=16cm}\par\small N 39.56066 E 71.30331\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_006_07.22_10.17_5a01166b_vykhod-na-lednik.jpg ""){width=16cm}\par\small N 39.55908 E 71.30616\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_006_07.22_10.17_5a01166b_vykhod-na-lednik.jpg ""){width=16cm}\par\small N 39.55908 E 71.30616\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_007_07.22_10.44_84a793cb.jpg ""){width=16cm}\par\small N 39.55909 E 71.30760\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_007_07.22_10.44_84a793cb.jpg ""){width=16cm}\par\small N 39.55909 E 71.30760\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_008_07.22_10.54_c027b680_nachalo-podyoma-na-osypnoy-greben.jpg ""){width=16cm}\par\small N 39.55851 E 71.30950\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_008_07.22_10.54_c027b680_nachalo-podyoma-na-osypnoy-greben.jpg ""){width=16cm}\par\small N 39.55851 E 71.30950\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_009_07.22_11.13_b726a979_podvizhnaya-osyp-na-podyom.jpg ""){width=16cm}\par\small N 39.55841 E 71.31047\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_009_07.22_11.13_b726a979_podvizhnaya-osyp-na-podyom.jpg ""){width=16cm}\par\small N 39.55841 E 71.31047\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_010_07.22_11.17_4ec8cb0f_podyom-po-osypi-dvumya-plotnymi-gruppami.jpg ""){width=16cm}\par\small N 39.55848 E 71.31079\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_010_07.22_11.17_4ec8cb0f_podyom-po-osypi-dvumya-plotnymi-gruppami.jpg ""){width=16cm}\par\small N 39.55848 E 71.31079\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_011_07.22_12.00_725e451e_morena-na-vypolazhivanii-podyoma-k-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.55937 E 71.31338\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_011_07.22_12.00_725e451e_morena-na-vypolazhivanii-podyoma-k-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.55937 E 71.31338\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_012_07.22_12.01_c1c52983_vid-na-otrog-ledn-ioli-suu.jpg ""){width=16cm}\par\small N 39.55938 E 71.31340\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_012_07.22_12.01_c1c52983_vid-na-otrog-led-ioli-suu.jpg ""){width=16cm}\par\small N 39.55938 E 71.31340\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_013_07.22_12.12_bd4a19e4_vid-na-per-liap-yuzhnyy-2a.jpg ""){width=16cm}\par\small N 39.55958 E 71.31429\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_013_07.22_12.12_bd4a19e4_vid-na-per-liap-yuzhnyy-2a.jpg ""){width=16cm}\par\small N 39.55958 E 71.31429\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_014_07.22_12.34_3a3cb213_morennye-valy-o-p-borta-doliny.jpg ""){width=16cm}\par\small N 39.56087 E 71.31688\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_014_07.22_12.34_3a3cb213_morennye-valy-o-p-borta-doliny.jpg ""){width=16cm}\par\small N 39.56087 E 71.31688\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_015_07.22_13.05_4fffcd58_priyatnyy-lednichok-sprava-pkhd.jpg ""){width=16cm}\par\small N 39.56078 E 71.31878\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_015_07.22_13.05_4fffcd58_priyatnyy-lednichok-sprava-pkhd.jpg ""){width=16cm}\par\small N 39.56078 E 71.31878\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_016_07.22_13.08_cc805b2f_vykhodim-na-lednik-traversom.jpg ""){width=16cm}\par\small N 39.56051 E 71.31978\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_016_07.22_13.08_cc805b2f_vykhodim-na-lednik-traversom.jpg ""){width=16cm}\par\small N 39.56051 E 71.31978\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/12_017_07.22_13.20_39fac3f4_treshchin-malo-lednik-otkrytyy.jpg ""){width=16cm}\par\small N 39.56055 E 71.32093\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_017_07.22_13.20_39fac3f4_treshchin-malo-lednik-otkrytyy.jpg ""){width=16cm}\par\small N 39.56055 E 71.32093\par\End{minipage}
 
-![](images/sampled/12_018_07.22_20.49_10b51596_mn-12-s-vidom-na-per-liap-yuzhnyy.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/12_018_07.22_20.49_10b51596_mn-12-s-vidom-na-per-liap-yuzhnyy.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
-### День 13. 23 июля 2026 года
+### День&nbsp;13. 23&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/13_0723_ele.png "День 13: Высотный профиль")
 
@@ -1960,103 +2013,103 @@ TODO: детализировать раздел «3.3. Перевал ЛИАП �
 идём медленно, ждём отстающих.
 
 По-моему, куда проще было бы пройти по
-центру ледника, метрах в&nbsp;150–200 правее ПХД. Ледник там ровный,
+центру ледника, метрах&nbsp;в&nbsp;150–200 правее ПХД. Ледник там ровный,
 трещин мало и обойти их несложно. Правда, нижнюю часть ледника,
 пока он закрытый, пришлось бы идти в&nbsp;связках, но зато никаких
 траверсов осыпных склонов.
 
 В&nbsp;16:31 ставим лагерь на леднике под пер.&nbsp;Янгидаван Западный.
 Место ночёвки `\mbox{`{=latex}MN-13&nbsp;(`N 39.57298 E 71.36878`)`}`{=latex}, высота 4270&nbsp;м.
-Под одну палатку площадка есть, под вторую пришлось выровнять
+Под одну&nbsp;палатку площадка есть, под вторую пришлось выровнять
 на снежном склоне подходящий квадрат.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_001_07.23_07.32_82409c60_ledniki-sprava-ot-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56166 E 71.33079\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_001_07.23_07.32_82409c60_ledniki-sprava-ot-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56166 E 71.33079\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_002_07.23_07.32_e3f4142c_obshchiy-vid-per-vzleta-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56167 E 71.33086\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_002_07.23_07.32_e3f4142c_obshchiy-vid-per-vzleta-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56167 E 71.33086\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_003_07.23_07.52_83717484.jpg ""){width=16cm}\par\small N 39.56154 E 71.33254\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_003_07.23_07.52_83717484.jpg ""){width=16cm}\par\small N 39.56154 E 71.33254\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_004_07.23_07.54_c605adae.jpg ""){width=16cm}\par\small N 39.56146 E 71.33275\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_004_07.23_07.54_c605adae.jpg ""){width=16cm}\par\small N 39.56146 E 71.33275\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_005_07.23_08.00_e15eef22_seredina-podema-na-per-vzlet-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56138 E 71.33315\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_005_07.23_08.00_e15eef22_seredina-podema-na-per-vzlet-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56138 E 71.33315\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_006_07.23_08.15_bb88df45.jpg ""){width=16cm}\par\small N 39.56140 E 71.33391\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_006_07.23_08.15_bb88df45.jpg ""){width=16cm}\par\small N 39.56140 E 71.33391\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_007_07.23_08.35_774088b9_podyom-v-verkhney-chasti-per-vzlyota-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56159 E 71.33484\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_007_07.23_08.35_774088b9_podyom-v-verkhney-chasti-per-vzlyota-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56159 E 71.33484\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_008_07.23_08.38_f5208ce8_obratnyy-vzglyad-v-tsirk-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56166 E 71.33489\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_008_07.23_08.38_f5208ce8_obratnyy-vzglyad-v-tsirk-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56166 E 71.33489\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_009_07.23_09.17_ab84f198_krasivoe.jpg ""){width=16cm}\par\small N 39.56194 E 71.33639\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_009_07.23_09.17_ab84f198_krasivoe.jpg ""){width=16cm}\par\small N 39.56194 E 71.33639\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_010_07.23_09.40_daaa2e20_sedlovina-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56189 E 71.33678\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_010_07.23_09.40_daaa2e20_sedlovina-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56189 E 71.33678\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_011_07.23_09.40_9317862d_radi-etikh-masshtabov-my-syuda-i-lezli.jpg ""){width=16cm}\par\small N 39.56188 E 71.33677\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_011_07.23_09.40_9317862d_radi-etikh-masshtabov-my-syuda-i-lezli.jpg ""){width=16cm}\par\small N 39.56188 E 71.33677\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_012_07.23_09.43_dc5fdc82_vizitnaya-kartochka-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56188 E 71.33679\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_012_07.23_09.43_dc5fdc82_vizitnaya-kartochka-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56188 E 71.33679\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_013_07.23_09.48_017c0b63_gruppa-na-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56189 E 71.33681\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_013_07.23_09.48_017c0b63_gruppa-na-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56189 E 71.33681\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_014_07.23_09.52_7decd84e_spusk-uchastnika-po-r1-cherez-prorabotannyy-karniz.jpg ""){width=16cm}\par\small N 39.56190 E 71.33682\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_014_07.23_09.52_7decd84e_spusk-uchastnika-po-r1-cherez-prorabotannyy-karniz.jpg ""){width=16cm}\par\small N 39.56190 E 71.33682\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_015_07.23_09.59_396d8a5c_vid-na-nizhnyuyu-chast-r1-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56194 E 71.33683\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_015_07.23_09.59_396d8a5c_vid-na-nizhnyuyu-chast-r1-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56194 E 71.33683\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_016_07.23_10.21_6966c447_spusk-ot-kontsa-r1-k-skalnym-vykhodam-levee-pkhd.jpg ""){width=16cm}\par\small N 39.56192 E 71.33719\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_016_07.23_10.21_6966c447_spusk-ot-kontsa-r1-k-skalnym-vykhodam-levee-pkhd.jpg ""){width=16cm}\par\small N 39.56192 E 71.33719\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_017_07.23_10.24_462538aa_pravyy-bort-kamneopasen-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56189 E 71.33771\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_017_07.23_10.24_462538aa_pravyy-bort-kamneopasen-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56189 E 71.33771\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_018_07.23_10.32_ece750aa_prodolzhenie-spuska-blizhe-k-skalam-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56192 E 71.33852\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_018_07.23_10.32_ece750aa_prodolzhenie-spuska-blizhe-k-skalam-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56192 E 71.33852\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_019_07.23_10.38_a9972237.jpg ""){width=16cm}\par\small N 39.56192 E 71.33846\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_019_07.23_10.38_a9972237.jpg ""){width=16cm}\par\small N 39.56192 E 71.33846\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_020_07.23_10.43_e008a3b9_travers-sk-os-sklona-na-spuske-s-pr-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56207 E 71.33859\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_020_07.23_10.43_e008a3b9_travers-sk-os-sklona-na-spuske-s-pr-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56207 E 71.33859\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_021_07.23_10.47_004ad5a8_prodolzhenie-spuska-za-skalnym-poyasom.jpg ""){width=16cm}\par\small N 39.56241 E 71.33860\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_021_07.23_10.47_004ad5a8_prodolzhenie-spuska-za-skalnym-poyasom.jpg ""){width=16cm}\par\small N 39.56241 E 71.33860\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_022_07.23_10.51_d5f6dd06_pravoe-plecho-tsirka-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56262 E 71.33881\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_022_07.23_10.51_d5f6dd06_pravoe-plecho-tsirka-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56262 E 71.33881\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_023_07.23_10.56_f1354b0e_vypolazhivanie-sklona-v-tsirke-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56284 E 71.33925\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_023_07.23_10.56_f1354b0e_vypolazhivanie-sklona-v-tsirke-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56284 E 71.33925\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_024_07.23_11.15_d7d062c6_obshchiy-vid-spuska-s-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56291 E 71.34110\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_024_07.23_11.15_d7d062c6_obshchiy-vid-spuska-s-per-liap-yuzh.jpg ""){width=16cm}\par\small N 39.56291 E 71.34110\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_025_07.23_11.20_8d8b1cf4_spusk-v-svyazkakh-po-led-yangidavan.jpg ""){width=16cm}\par\small N 39.56307 E 71.34295\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_025_07.23_11.20_8d8b1cf4_spusk-v-svyazkakh-po-led-yangidavan.jpg ""){width=16cm}\par\small N 39.56307 E 71.34295\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_026_07.23_11.40_53488254_vykhod-k-osnovnomu-potoku-led-yangidavan-yuzh.jpg ""){width=16cm}\par\small N 39.56149 E 71.35031\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_026_07.23_11.40_53488254_vykhod-k-osnovnomu-potoku-led-yangidavan-yuzh.jpg ""){width=16cm}\par\small N 39.56149 E 71.35031\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_027_07.23_11.45_30cc3b46_verkhovya-led-yangidavan-yuzhnyy.jpg ""){width=16cm}\par\small N 39.56042 E 71.35137\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_027_07.23_11.45_30cc3b46_verkhovya-led-yangidavan-yuzhnyy.jpg ""){width=16cm}\par\small N 39.56042 E 71.35137\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_028_07.23_11.51_51ebef2e_pravyy-tsirk-led-yangidavan-yuzhnyy.jpg ""){width=16cm}\par\small N 39.55965 E 71.35162\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_028_07.23_11.51_51ebef2e_pravyy-tsirk-led-yangidavan-yuzhnyy.jpg ""){width=16cm}\par\small N 39.55965 E 71.35162\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_029_07.23_12.44_0d5fbb1b_vykhod-na-tsentralnuyu-chast-led-yangidavan-yuzh.jpg ""){width=16cm}\par\small N 39.55908 E 71.35238\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_029_07.23_12.44_0d5fbb1b_vykhod-na-tsentralnuyu-chast-led-yangidavan-yuzh.jpg ""){width=16cm}\par\small N 39.55908 E 71.35238\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_030_07.23_13.01_8b9aa864_dvizhenie-v-svyazkakh-po-led-yangidavan-yuzh.jpg ""){width=16cm}\par\small N 39.55813 E 71.35563\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_030_07.23_13.01_8b9aa864_dvizhenie-v-svyazkakh-po-led-yangidavan-yuzh.jpg ""){width=16cm}\par\small N 39.55813 E 71.35563\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_031_07.23_13.23_ccc63534_krasivoe.jpg ""){width=16cm}\par\small N 39.56056 E 71.36579\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_031_07.23_13.23_ccc63534_krasivoe.jpg ""){width=16cm}\par\small N 39.56056 E 71.36579\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_032_07.23_13.34_0cb5e9e6_vykhod-s-led-yangidavan-yuzh-na-moreny.jpg ""){width=16cm}\par\small N 39.56224 E 71.37053\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_032_07.23_13.34_0cb5e9e6_vykhod-s-led-yangidavan-yuzh-na-moreny.jpg ""){width=16cm}\par\small N 39.56224 E 71.37053\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_033_07.23_14.24_151608ad_nachalo-podyoma-k-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.56600 E 71.37275\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_033_07.23_14.24_151608ad_nachalo-podyoma-k-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.56600 E 71.37275\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_034_07.23_14.34_695c5f68_sostoyanie-lednikov.jpg ""){width=16cm}\par\small N 39.56685 E 71.37300\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_034_07.23_14.34_695c5f68_sostoyanie-lednikov.jpg ""){width=16cm}\par\small N 39.56685 E 71.37300\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_035_07.23_14.58_c8664235_podyom-po-morenam-k-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.56849 E 71.37291\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_035_07.23_14.58_c8664235_podyom-po-morenam-k-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.56849 E 71.37291\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_036_07.23_15.23_ec6db509_vremennyy-vykhod-na-o-p-bort-lednika.jpg ""){width=16cm}\par\small N 39.57116 E 71.37231\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_036_07.23_15.23_ec6db509_vremennyy-vykhod-na-o-p-bort-lednika.jpg ""){width=16cm}\par\small N 39.57116 E 71.37231\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_037_07.23_15.29_4d696414_lednik-na-podyom-vyglyadit-otlichno.jpg ""){width=16cm}\par\small N 39.57141 E 71.37200\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_037_07.23_15.29_4d696414_lednik-na-podyom-vyglyadit-otlichno.jpg ""){width=16cm}\par\small N 39.57141 E 71.37200\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_038_07.23_15.29_e6376c2c_travers-snezhno-osypnogo-sklona-tak-sebe-travers.jpg ""){width=16cm}\par\small N 39.57141 E 71.37200\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_038_07.23_15.29_e6376c2c_travers-snezhno-osypnogo-sklona-tak-sebe-travers.jpg ""){width=16cm}\par\small N 39.57141 E 71.37200\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_039_07.23_15.39_90895ba8_travers-sklona-vid-nazad.jpg ""){width=16cm}\par\small N 39.57179 E 71.37139\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_039_07.23_15.39_90895ba8_travers-sklona-vid-nazad.jpg ""){width=16cm}\par\small N 39.57179 E 71.37139\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_040_07.23_15.56_8624ec20_i-eshchyo-nemnogo-traversa.jpg ""){width=16cm}\par\small N 39.57219 E 71.37095\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_040_07.23_15.56_8624ec20_i-eshchyo-nemnogo-traversa.jpg ""){width=16cm}\par\small N 39.57219 E 71.37095\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_041_07.23_16.01_cdc6ed86_pravyy-bort-doliny-k-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57218 E 71.37099\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_041_07.23_16.01_cdc6ed86_pravyy-bort-doliny-k-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57218 E 71.37099\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/13_042_07.23_16.25_7dc7501f_zaklyuchitelnaya-chast-kosogo-traversa-k-mn.jpg ""){width=16cm}\par\small N 39.57283 E 71.36889\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_042_07.23_16.25_7dc7501f_zaklyuchitelnaya-chast-kosogo-traversa-k-mn.jpg ""){width=16cm}\par\small N 39.57283 E 71.36889\par\End{minipage}
 
-![](images/sampled/13_043_07.23_17.32_1cfb3ddb_mn-13-stroyka-pod-per-yangidavan-zap-zavershena.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_043_07.23_17.32_1cfb3ddb_mn-13-stroyka-pod-per-yangidavan-zap-zavershena.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/13_044_07.23_20.17_af08f61b_krasivoe.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/13_044_07.23_20.17_af08f61b_krasivoe.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
@@ -2076,11 +2129,11 @@ TODO: детализировать раздел «3.4. Перевал Янгид
 | Ориентация склонов | Ю&nbsp;&ndash; С |
 | Характер склонов | сн-лд-ос |
 | Дата и&nbsp;направление | 24.07.2026 в&nbsp;напр. р.&nbsp;Янгидаван Северный (С) со стороны лед.&nbsp;Янгидаван Южный (Ю) |
-| Снята записка | TODO |
+| Снята записка | Львов К.В., Горный Турклуб МГУ, 01.08.2023 |
 
 \newpage
 
-### День 14. 24 июля 2026 года
+### День&nbsp;14. 24&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/14_0724_ele.png "День 14: Высотный профиль")
 
@@ -2109,7 +2162,7 @@ TODO: детализировать раздел «3.4. Перевал Янгид
 открытого льда нет.
 
 В&nbsp;8:24 лидер начинает спуск по первой верёвке (R1, станция на ледорубах,
-последний с НКС). Всего на спуске вешаем 9 верёвок,
+последний с НКС). Всего на спуске вешаем 9&nbsp;верёвок,
 включая траверс полки (R7).
 
 В&nbsp;8:45 мы уже на второй верёвке (R2, станция на ледорубах, последний с НКС).
@@ -2123,12 +2176,12 @@ TODO: детализировать раздел «3.4. Перевал Янгид
 
 С&nbsp;начала R5 уже хорошо обозревается плоская часть ледника, куда нам надо попасть.
 На R6 станцию делаем на ледобурах. Лёд почти везде хороший,
-кроме одной точки, где на всякий случай сделали две проушины
+кроме одной&nbsp;точки, где на всякий случай сделали две&nbsp;проушины
 (проблем с ними ожидаемо не возникло, тест делал обычно предпоследний
 участник, уходя с рюкзаком).
 
 На R7 траверсируем полку, проушина не требуется (полка широкая
-для одной кошки, опытный участник без труда легко пройдёт с нижней страховкой,
+для одной&nbsp;кошки, опытный участник без труда легко пройдёт с нижней страховкой,
 не сорвавшись).
 
 По R8 спускаемся наискось вправо ПХД. На R9 до льда ещё надо докопаться.
@@ -2161,93 +2214,93 @@ TODO: детализировать раздел «3.4. Перевал Янгид
 боковых ручейков (не кристально чистая, но что поделать).
 Место ночёвки `\mbox{`{=latex}MN-14&nbsp;(`N 39.59616 E 71.39857`)`}`{=latex}.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_001_07.24_07.16_c2ed54d2_krasivoe.jpg ""){width=16cm}\par\small N 39.57297 E 71.36870\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_001_07.24_07.16_c2ed54d2_krasivoe.jpg ""){width=16cm}\par\small N 39.57297 E 71.36870\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_002_07.24_07.25_49b782ad_podyom-na-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57397 E 71.36681\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_002_07.24_07.25_49b782ad_podyom-na-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57397 E 71.36681\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_003_07.24_07.43_3d6644a7_per-vzlyot-yangidavan-zap-2b.jpg ""){width=16cm}\par\small N 39.57433 E 71.36496\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_003_07.24_07.43_3d6644a7_per-vzlyot-yangidavan-zap-2b.jpg ""){width=16cm}\par\small N 39.57433 E 71.36496\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_004_07.24_07.56_7c415cdc_vykhod-na-sedlovinu-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57489 E 71.36517\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_004_07.24_07.56_7c415cdc_vykhod-na-sedlovinu-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57489 E 71.36517\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_005_07.24_07.56_12190ab1_raspolozhenie-tura-na-sedlovine-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57489 E 71.36517\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_005_07.24_07.56_12190ab1_raspolozhenie-tura-na-sedlovine-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57489 E 71.36517\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_006_07.24_08.00_a2ed93fb_lednik-v-verkhney-chasti-so-storony-podyoma.jpg ""){width=16cm}\par\small N 39.57534 E 71.36619\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_006_07.24_08.00_a2ed93fb_lednik-v-verkhney-chasti-so-storony-podyoma.jpg ""){width=16cm}\par\small N 39.57534 E 71.36619\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_007_07.24_08.13_0b26d430_gruppa-na-per-yangidavan-zap-2b.jpg ""){width=16cm}\par\small N 39.57528 E 71.36616\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_007_07.24_08.13_0b26d430_gruppa-na-per-yangidavan-zap-2b.jpg ""){width=16cm}\par\small N 39.57528 E 71.36616\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_008_07.24_08.24_d6a26079_r1-spusk-lidera-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57515 E 71.36472\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_008_07.24_08.24_d6a26079_r1-spusk-lidera-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57515 E 71.36472\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_009_07.24_08.45_642be5c8_r2-ledoruby-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57523 E 71.36475\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_009_07.24_08.45_642be5c8_r2-ledoruby-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57523 E 71.36475\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_010_07.24_08.46_25c3aabb_r2-spusk-lidera-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57522 E 71.36473\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_010_07.24_08.46_25c3aabb_r2-spusk-lidera-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57522 E 71.36473\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_011_07.24_09.21_f19fe3e2_r3.jpg ""){width=16cm}\par\small N 39.57548 E 71.36469\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_011_07.24_09.21_f19fe3e2_r3.jpg ""){width=16cm}\par\small N 39.57548 E 71.36469\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_012_07.24_10.04_943dc957_vid-sprava-pkhd-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57576 E 71.36445\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_012_07.24_10.04_943dc957_vid-sprava-pkhd-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57576 E 71.36445\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_013_07.24_10.39_5f605fa5_r4-berg-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57607 E 71.36446\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_013_07.24_10.39_5f605fa5_r4-berg-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57607 E 71.36446\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_014_07.24_10.40_128f60aa_sostoyanie-berga-sleva-pdkh-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57607 E 71.36447\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_014_07.24_10.40_128f60aa_sostoyanie-berga-sleva-pdkh-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57607 E 71.36447\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_015_07.24_10.41_537d6916.jpg ""){width=16cm}\par\small N 39.57607 E 71.36447\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_015_07.24_10.41_537d6916.jpg ""){width=16cm}\par\small N 39.57607 E 71.36447\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_016_07.24_10.56_f3bb0406_r3-spusk-poslednego-s-proushiny-bez-ryukzaka.jpg ""){width=16cm}\par\small N 39.57603 E 71.36450\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_016_07.24_10.56_f3bb0406_r3-spusk-poslednego-s-proushiny-bez-ryukzaka.jpg ""){width=16cm}\par\small N 39.57603 E 71.36450\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_017_07.24_11.04_3f53eda7_r4-prokhod-snezhnogo-mosta-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57603 E 71.36449\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_017_07.24_11.04_3f53eda7_r4-prokhod-snezhnogo-mosta-per-yangidavan-zap.jpg ""){width=16cm}\par\small N 39.57603 E 71.36449\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_018_07.24_11.48_72c93ec8_r5-otsyuda-put-do-vypolazhivaniya-uzhe-viden.jpg ""){width=16cm}\par\small N 39.57603 E 71.36446\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_018_07.24_11.48_72c93ec8_r5-otsyuda-put-do-vypolazhivaniya-uzhe-viden.jpg ""){width=16cm}\par\small N 39.57603 E 71.36446\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_019_07.24_12.23_8573513f_vid-na-l-bort-s-serediny-spuska-na-led-yangi-daban.jpg ""){width=16cm}\par\small N 39.57621 E 71.36443\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_019_07.24_12.23_8573513f_vid-na-l-bort-s-serediny-spuska-na-led-yangi-daban.jpg ""){width=16cm}\par\small N 39.57621 E 71.36443\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_020_07.24_12.58_51c29c60_obzor-p-borta-s-serediny-spuska-na-led-yangi-daban.jpg ""){width=16cm}\par\small N 39.57660 E 71.36427\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_020_07.24_12.58_51c29c60_obzor-p-borta-s-serediny-spuska-na-led-yangi-daban.jpg ""){width=16cm}\par\small N 39.57660 E 71.36427\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_021_07.24_12.58_075c1556_r6.jpg ""){width=16cm}\par\small N 39.57660 E 71.36429\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_021_07.24_12.58_075c1556_r6.jpg ""){width=16cm}\par\small N 39.57660 E 71.36429\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_022_07.24_13.02_063bc214_r6-stantsiya-na-burakh.jpg ""){width=16cm}\par\small N 39.57675 E 71.36427\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_022_07.24_13.02_063bc214_r6-stantsiya-na-burakh.jpg ""){width=16cm}\par\small N 39.57675 E 71.36427\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_023_07.24_13.36_4c883410_r7-travers-polki-verkh-r8.jpg ""){width=16cm}\par\small N 39.57728 E 71.36428\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_023_07.24_13.36_4c883410_r7-travers-polki-verkh-r8.jpg ""){width=16cm}\par\small N 39.57728 E 71.36428\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_024_07.24_13.49_b6529210_r8-kosoy-spusk-pravee-pkhd.jpg ""){width=16cm}\par\small N 39.57730 E 71.36442\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_024_07.24_13.49_b6529210_r8-kosoy-spusk-pravee-pkhd.jpg ""){width=16cm}\par\small N 39.57730 E 71.36442\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_025_07.24_13.51_df488cd7_sostoyanie-lednika-sleva-pkhd-ot-mesta-spuska.jpg ""){width=16cm}\par\small N 39.57733 E 71.36445\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_025_07.24_13.51_df488cd7_sostoyanie-lednika-sleva-pkhd-ot-mesta-spuska.jpg ""){width=16cm}\par\small N 39.57733 E 71.36445\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_026_07.24_14.11_e8e609ff_r9-vykhod-na-pologiy-zakrytyy-lednik.jpg ""){width=16cm}\par\small N 39.57734 E 71.36449\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_026_07.24_14.11_e8e609ff_r9-vykhod-na-pologiy-zakrytyy-lednik.jpg ""){width=16cm}\par\small N 39.57734 E 71.36449\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_027_07.24_14.36_95280248_r9-do-lda-nuzhno-dokopatsya.jpg ""){width=16cm}\par\small N 39.57750 E 71.36470\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_027_07.24_14.36_95280248_r9-do-lda-nuzhno-dokopatsya.jpg ""){width=16cm}\par\small N 39.57750 E 71.36470\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_028_07.24_14.41_65940581_pervaya-svyazka-po-gotovnosti-ukhodit-na-lednik.jpg ""){width=16cm}\par\small N 39.57769 E 71.36461\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_028_07.24_14.41_65940581_pervaya-svyazka-po-gotovnosti-ukhodit-na-lednik.jpg ""){width=16cm}\par\small N 39.57769 E 71.36461\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_029_07.24_15.05_55068e21_verkh-led-yangi-daban-i-o-p-bort-tsirka.jpg ""){width=16cm}\par\small N 39.58052 E 71.36445\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_029_07.24_15.05_55068e21_verkh-led-yangi-daban-i-o-p-bort-tsirka.jpg ""){width=16cm}\par\small N 39.58052 E 71.36445\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_030_07.24_15.18_7e6807c5_skhema-spuska-s-per-yangidavan-zap-2b.jpg ""){width=16cm}\par\small N 39.58180 E 71.36472\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_030_07.24_15.18_7e6807c5_skhema-spuska-s-per-yangidavan-zap-2b.jpg ""){width=16cm}\par\small N 39.58180 E 71.36472\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_031_07.24_15.18_27295fd5_sostoyanie-lednikov.jpg ""){width=16cm}\par\small N 39.58179 E 71.36472\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_031_07.24_15.18_27295fd5_sostoyanie-lednikov.jpg ""){width=16cm}\par\small N 39.58179 E 71.36472\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_032_07.24_15.47_24f30283_sostoyanie-lednikov-yangi-daban.jpg ""){width=16cm}\par\small N 39.58301 E 71.36894\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_032_07.24_15.47_24f30283_sostoyanie-lednikov-yangi-daban.jpg ""){width=16cm}\par\small N 39.58301 E 71.36894\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_033_07.24_15.48_88f6f218_spusk-po-led-yangi-daban.jpg ""){width=16cm}\par\small N 39.58331 E 71.36939\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_033_07.24_15.48_88f6f218_spusk-po-led-yangi-daban.jpg ""){width=16cm}\par\small N 39.58331 E 71.36939\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_034_07.24_16.07_0a38f106_zachekhlyonnaya-chast-led-yangi-daban.jpg ""){width=16cm}\par\small N 39.58760 E 71.38054\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_034_07.24_16.07_0a38f106_zachekhlyonnaya-chast-led-yangi-daban.jpg ""){width=16cm}\par\small N 39.58760 E 71.38054\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_035_07.24_16.29_ede99d3c_rasputyvaem-morennyy-labirint.jpg ""){width=16cm}\par\small N 39.58959 E 71.38360\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_035_07.24_16.29_ede99d3c_rasputyvaem-morennyy-labirint.jpg ""){width=16cm}\par\small N 39.58959 E 71.38360\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_036_07.24_16.31_ef60149e.jpg ""){width=16cm}\par\small N 39.58980 E 71.38369\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_036_07.24_16.31_ef60149e.jpg ""){width=16cm}\par\small N 39.58980 E 71.38369\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_037_07.24_16.40_d651b071_obzor-puti-s-verkhney-chasti-moreny.jpg ""){width=16cm}\par\small N 39.59052 E 71.38530\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_037_07.24_16.40_d651b071_obzor-puti-s-verkhney-chasti-moreny.jpg ""){width=16cm}\par\small N 39.59052 E 71.38530\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_038_07.24_16.41_eda29cfc_spusk-k-pravomu-bortu-moreny.jpg ""){width=16cm}\par\small N 39.59020 E 71.38567\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_038_07.24_16.41_eda29cfc_spusk-k-pravomu-bortu-moreny.jpg ""){width=16cm}\par\small N 39.59020 E 71.38567\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_039_07.24_16.49_a9ab52a5_obkhod-styka-moren-i-perekhod-ruchya.jpg ""){width=16cm}\par\small N 39.59057 E 71.38709\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_039_07.24_16.49_a9ab52a5_obkhod-styka-moren-i-perekhod-ruchya.jpg ""){width=16cm}\par\small N 39.59057 E 71.38709\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_040_07.24_17.28_94d84c3a.jpg ""){width=16cm}\par\small N 39.59176 E 71.39402\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_040_07.24_17.28_94d84c3a.jpg ""){width=16cm}\par\small N 39.59176 E 71.39402\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/14_041_07.24_17.45_66ec9c6d_vykhod-k-mn-14.jpg ""){width=16cm}\par\small N 39.59550 E 71.39745\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_041_07.24_17.45_66ec9c6d_vykhod-k-mn-14.jpg ""){width=16cm}\par\small N 39.59550 E 71.39745\par\End{minipage}
 
-![](images/sampled/14_042_07.24_21.05_528e4a57_mn-14.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/14_042_07.24_21.05_528e4a57_mn-14.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
-### День 15. 25 июля 2026 года
+### День&nbsp;15. 25&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/15_0725_ele.png "День 15: Высотный профиль")
 
@@ -2271,7 +2324,7 @@ TODO: детализировать раздел «3.4. Перевал Янгид
 
 В&nbsp;8:38 продолжаем спуск. Травянисто-каменистый склон крутизной
 около 15° заканчивается у&nbsp;коша. Рядом с&nbsp;кошем мостик через ручей,
-чуть дальше ещё один мост&nbsp;&ndash; через р.&nbsp;Илликсу. От коша до горячих
+чуть дальше ещё один&nbsp;мост&nbsp;&ndash; через р.&nbsp;Илликсу. От коша до горячих
 источников идёт хорошая тропа. В&nbsp;9:18 останавливаемся на камнях
 (3240&nbsp;м).
 
@@ -2291,7 +2344,7 @@ TODO: детализировать раздел «3.4. Перевал Янгид
 хорошо читается. С&nbsp;10:41 до 10:51 отдыхаем на камнях (3100&nbsp;м).
 
 Благодаря тропе конгломератные склоны проходим без проблем.
-С&nbsp;11:18 до 11:26 ещё один привал на камнях (2960&nbsp;м).
+С&nbsp;11:18 до 11:26 ещё один&nbsp;привал на камнях (2960&nbsp;м).
 
 В&nbsp;11:42 доходим до коша, где нас дожидается заброска&nbsp;`\mbox{`{=latex}(`N 39.67534 E 71.37223`)`}`{=latex}.
 Здесь нас ещё и&nbsp;кормят! Гостеприимство местных жителей не перестаёт удивлять.
@@ -2311,41 +2364,41 @@ TODO: детализировать раздел «3.4. Перевал Янгид
 сверкали фонарями, скакали туда-сюда и чутка мешали спать.
 Но в любом случае после помывки в ваннах спится отлично.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_001_07.25_07.20_a261e4c0_bez-problem-perekhodim-ruchey-po-kamnyam.jpg ""){width=16cm}\par\small N 39.59616 E 71.39909\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_001_07.25_07.20_a261e4c0_bez-problem-perekhodim-ruchey-po-kamnyam.jpg ""){width=16cm}\par\small N 39.59616 E 71.39909\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_002_07.25_07.48_079a759c_travers-spusk-po-pravomu-bortu-doliny-r-yangi-daban.jpg ""){width=16cm}\par\small N 39.59808 E 71.40272\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_002_07.25_07.48_079a759c_travers-spusk-po-pravomu-bortu-doliny-r-yangi-daban.jpg ""){width=16cm}\par\small N 39.59808 E 71.40272\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_003_07.25_07.59_2cd5e5af_eshchyo-odin-neslozhnyy-ruchey.jpg ""){width=16cm}\par\small N 39.60037 E 71.40658\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_003_07.25_07.59_2cd5e5af_eshchyo-odin-neslozhnyy-ruchey.jpg ""){width=16cm}\par\small N 39.60037 E 71.40658\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_004_07.25_08.01_b88ca189_prodolzhenie-spuska-po-d-r-yangi-daban-sev.jpg ""){width=16cm}\par\small N 39.60052 E 71.40716\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_004_07.25_08.01_b88ca189_prodolzhenie-spuska-po-d-r-yangi-daban-sev.jpg ""){width=16cm}\par\small N 39.60052 E 71.40716\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_005_07.25_08.24_7897e4a6.jpg ""){width=16cm}\par\small N 39.60768 E 71.41271\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_005_07.25_08.24_7897e4a6.jpg ""){width=16cm}\par\small N 39.60768 E 71.41271\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_006_07.25_08.43_82dffa25_krasivoe.jpg ""){width=16cm}\par\small N 39.61078 E 71.41345\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_006_07.25_08.43_82dffa25_krasivoe.jpg ""){width=16cm}\par\small N 39.61078 E 71.41345\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_007_07.25_08.53_b80a6657_most-ryadom-s-koshem.jpg ""){width=16cm}\par\small N 39.61640 E 71.41523\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_007_07.25_08.53_b80a6657_most-ryadom-s-koshem.jpg ""){width=16cm}\par\small N 39.61640 E 71.41523\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_008_07.25_08.57_f74043df_eshchyo-odin-most-cherez-r-illiksu.jpg ""){width=16cm}\par\small N 39.61750 E 71.41589\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_008_07.25_08.57_f74043df_eshchyo-odin-most-cherez-r-illiksu.jpg ""){width=16cm}\par\small N 39.61750 E 71.41589\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_009_07.25_09.07_920b7b35_panorama-sliyaniya-r-yangidavan-sev-i-r-illiksu.jpg ""){width=16cm}\par\small N 39.62088 E 71.41333\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_009_07.25_09.07_920b7b35_panorama-sliyaniya-r-yangidavan-sev-i-r-illiksu.jpg ""){width=16cm}\par\small N 39.62088 E 71.41333\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_010_07.25_09.36_e23d1140_krasota-nachinaetsya.jpg ""){width=16cm}\par\small N 39.63077 E 71.40802\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_010_07.25_09.36_e23d1140_krasota-nachinaetsya.jpg ""){width=16cm}\par\small N 39.63077 E 71.40802\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_011_07.25_09.43_2496fcbd_tropa-vdol-r-yangi-daban-sev.jpg ""){width=16cm}\par\small N 39.63505 E 71.40596\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_011_07.25_09.43_2496fcbd_tropa-vdol-r-yangi-daban-sev.jpg ""){width=16cm}\par\small N 39.63505 E 71.40596\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_012_07.25_09.58_80791e04_divnoy-krasoty-luzhayka-prival-rekomenduetsya.jpg ""){width=16cm}\par\small N 39.64096 E 71.40314\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_012_07.25_09.58_80791e04_divnoy-krasoty-luzhayka-prival-rekomenduetsya.jpg ""){width=16cm}\par\small N 39.64096 E 71.40314\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_013_07.25_10.23_219fdaad_tropa-vsyo-tak-zhe-khorosha.jpg ""){width=16cm}\par\small N 39.64944 E 71.39693\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_013_07.25_10.23_219fdaad_tropa-vsyo-tak-zhe-khorosha.jpg ""){width=16cm}\par\small N 39.64944 E 71.39693\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_014_07.25_10.34_59e07899_v-zone-lesa-tropa-tozhe-neplokho-chitaetsya.jpg ""){width=16cm}\par\small N 39.65372 E 71.39230\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_014_07.25_10.34_59e07899_v-zone-lesa-tropa-tozhe-neplokho-chitaetsya.jpg ""){width=16cm}\par\small N 39.65372 E 71.39230\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_015_07.25_10.41_dbe726b3_i-ochen-krasivo.jpg ""){width=16cm}\par\small N 39.65644 E 71.39091\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_015_07.25_10.41_dbe726b3_i-ochen-krasivo.jpg ""){width=16cm}\par\small N 39.65644 E 71.39091\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_016_07.25_11.10_ff3887c0_konglomeratnye-sklony-blagodarya-trope-ne-problema.jpg ""){width=16cm}\par\small N 39.66610 E 71.38425\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_016_07.25_11.10_ff3887c0_konglomeratnye-sklony-blagodarya-trope-ne-problema.jpg ""){width=16cm}\par\small N 39.66610 E 71.38425\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/15_017_07.25_11.53_93f6384d_v-koshe-gde-lezhala-zabroska-eshchyo-i-nakormili.jpg ""){width=16cm}\par\small N 39.67537 E 71.37220\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_017_07.25_11.53_93f6384d_v-koshe-gde-lezhala-zabroska-eshchyo-i-nakormili.jpg ""){width=16cm}\par\small N 39.67537 E 71.37220\par\End{minipage}
 
-![](images/sampled/15_018_07.25_17.20_eacaa741_mn-15.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/15_018_07.25_17.20_eacaa741_mn-15.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
@@ -2365,11 +2418,11 @@ TODO: детализировать раздел «3.5. Перевал Снежн
 | Ориентация склонов | С&nbsp;&ndash; Ю |
 | Характер склонов | сн-лд |
 | Дата и&nbsp;направление | 28.07.2026 в&nbsp;напр. лед.&nbsp;Абрамова (Ю) со стороны р.&nbsp;Джилису (С) |
-| Снята записка | TODO |
+| Снята записка | Кулагин Е.А., Костромская Областная Федерация Туризма, 20.07.2026 |
 
 \newpage
 
-### День 16. 26 июля 2026 года
+### День&nbsp;16. 26&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/16_0726_ele.png "День 16: Высотный профиль")
 
@@ -2428,55 +2481,55 @@ TODO: детализировать раздел «3.5. Перевал Снежн
 Место ночёвки `\mbox{`{=latex}MN-16&nbsp;(`N 39.68835 E 71.44632`)`}`{=latex}, высота 3490&nbsp;м.
 У&nbsp;нас опять полуднёвка. Вечером прошёл небольшой дождь.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_001_07.26_07.14_9b5ddd5a_nachalo-tropy-vverkh-po-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.68364 E 71.37762\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_001_07.26_07.14_9b5ddd5a_nachalo-tropy-vverkh-po-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.68364 E 71.37762\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_002_07.26_07.15_54163a46_most-cherez-r-zhyluu-suu-bliz-istochnikov.jpg ""){width=16cm}\par\small N 39.68399 E 71.37760\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_002_07.26_07.15_54163a46_most-cherez-r-zhyluu-suu-bliz-istochnikov.jpg ""){width=16cm}\par\small N 39.68399 E 71.37760\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_003_07.26_07.59_c8bbb595_kosh-1-v-d-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.69237 E 71.39114\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_003_07.26_07.59_c8bbb595_kosh-1-v-d-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.69237 E 71.39114\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_004_07.26_08.07_3579e525_krasivoe.jpg ""){width=16cm}\par\small N 39.69336 E 71.39553\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_004_07.26_08.07_3579e525_krasivoe.jpg ""){width=16cm}\par\small N 39.69336 E 71.39553\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_005_07.26_08.40_3b5389d0_kharakter-tropy-v-zone-lesa.jpg ""){width=16cm}\par\small N 39.69840 E 71.40523\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_005_07.26_08.40_3b5389d0_kharakter-tropy-v-zone-lesa.jpg ""){width=16cm}\par\small N 39.69840 E 71.40523\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_006_07.26_08.43_102ee277_kosh-2-i-most-na-o-l-bereg-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.69939 E 71.40665\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_006_07.26_08.43_102ee277_kosh-2-i-most-na-o-l-bereg-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.69939 E 71.40665\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_007_07.26_08.47_39d53061_most-s-kalitkoy-cherez-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.69872 E 71.40720\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_007_07.26_08.47_39d53061_most-s-kalitkoy-cherez-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.69872 E 71.40720\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_008_07.26_08.48_7f98ca96_tropa-na-o-l-beregu-zametno-khuzhe-chitaema.jpg ""){width=16cm}\par\small N 39.69875 E 71.40777\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_008_07.26_08.48_7f98ca96_tropa-na-o-l-beregu-zametno-khuzhe-chitaema.jpg ""){width=16cm}\par\small N 39.69875 E 71.40777\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_009_07.26_09.20_79618df2_zdes-tropa-podnimaetsya-ot-rusla.jpg ""){width=16cm}\par\small N 39.70015 E 71.41649\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_009_07.26_09.20_79618df2_zdes-tropa-podnimaetsya-ot-rusla.jpg ""){width=16cm}\par\small N 39.70015 E 71.41649\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_010_07.26_09.32_e4f44a7e_perekhod-promoiny.jpg ""){width=16cm}\par\small N 39.69986 E 71.41897\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_010_07.26_09.32_e4f44a7e_perekhod-promoiny.jpg ""){width=16cm}\par\small N 39.69986 E 71.41897\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_011_07.26_09.39_0b0465c2_posle-etoy-promoiny-tropa-ukhodit-vyshe.jpg ""){width=16cm}\par\small N 39.69933 E 71.42075\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_011_07.26_09.39_0b0465c2_posle-etoy-promoiny-tropa-ukhodit-vyshe.jpg ""){width=16cm}\par\small N 39.69933 E 71.42075\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_012_07.26_09.45_6fdab841_vozvrashchenie-na-poteryannuyu-tropu-vyshe-po-sklonu.jpg ""){width=16cm}\par\small N 39.69925 E 71.42273\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_012_07.26_09.45_6fdab841_vozvrashchenie-na-poteryannuyu-tropu-vyshe-po-sklonu.jpg ""){width=16cm}\par\small N 39.69925 E 71.42273\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_013_07.26_10.07_2418929d_pervoe-tenistoe-mesto-za-dolguyu-khodku.jpg ""){width=16cm}\par\small N 39.69936 E 71.42607\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_013_07.26_10.07_2418929d_pervoe-tenistoe-mesto-za-dolguyu-khodku.jpg ""){width=16cm}\par\small N 39.69936 E 71.42607\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_014_07.26_10.54_e338bdc9_krutoy-povorot-tropy-chitaemost-srednyaya.jpg ""){width=16cm}\par\small N 39.69763 E 71.43004\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_014_07.26_10.54_e338bdc9_krutoy-povorot-tropy-chitaemost-srednyaya.jpg ""){width=16cm}\par\small N 39.69763 E 71.43004\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_015_07.26_10.58_6b038786_vid-vniz-po-d-r-zhiluu-suu.jpg ""){width=16cm}\par\small N 39.69809 E 71.43095\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_015_07.26_10.58_6b038786_vid-vniz-po-d-r-zhiluu-suu.jpg ""){width=16cm}\par\small N 39.69809 E 71.43095\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_016_07.26_11.19_947c9b66_razvilka-trop-levoy-na-osm-ne-bylo.jpg ""){width=16cm}\par\small N 39.69690 E 71.43422\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_016_07.26_11.19_947c9b66_razvilka-trop-levoy-na-osm-ne-bylo.jpg ""){width=16cm}\par\small N 39.69690 E 71.43422\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_017_07.26_11.30_f0423ef2_suzhenie-d-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.69428 E 71.43898\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_017_07.26_11.30_f0423ef2_suzhenie-d-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.69428 E 71.43898\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_018_07.26_11.38_af12273f_konglomeratno-skalnyy-kanon-v-suzhenii-doliny.jpg ""){width=16cm}\par\small N 39.69170 E 71.44124\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_018_07.26_11.38_af12273f_konglomeratno-skalnyy-kanon-v-suzhenii-doliny.jpg ""){width=16cm}\par\small N 39.69170 E 71.44124\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_019_07.26_11.38_b9005b6d_novaya-tropa.jpg ""){width=16cm}\par\small N 39.69167 E 71.44123\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_019_07.26_11.38_b9005b6d_novaya-tropa.jpg ""){width=16cm}\par\small N 39.69167 E 71.44123\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_020_07.26_11.38_ed439280_obshchiy-vid-kanona-i-obkhoda-sprava-pkhd.jpg ""){width=16cm}\par\small N 39.69166 E 71.44122\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_020_07.26_11.38_ed439280_obshchiy-vid-kanona-i-obkhoda-sprava-pkhd.jpg ""){width=16cm}\par\small N 39.69166 E 71.44122\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_021_07.26_12.02_f83bafc8_prokhod-cherez-promoinu.jpg ""){width=16cm}\par\small N 39.68976 E 71.44185\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_021_07.26_12.02_f83bafc8_prokhod-cherez-promoinu.jpg ""){width=16cm}\par\small N 39.68976 E 71.44185\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_022_07.26_12.13_280a1a80_pokhdkhodim-k-mn-16.jpg ""){width=16cm}\par\small N 39.68929 E 71.44415\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_022_07.26_12.13_280a1a80_pokhdkhodim-k-mn-16.jpg ""){width=16cm}\par\small N 39.68929 E 71.44415\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/16_023_07.26_12.24_daf1dd21_vid-na-mn-16.jpg ""){width=16cm}\par\small N 39.68833 E 71.44631\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/16_023_07.26_12.24_daf1dd21_vid-na-mn-16.jpg ""){width=16cm}\par\small N 39.68833 E 71.44631\par\End{minipage}
 
 \newpage
 
-### День 17. 27 июля 2026 года
+### День&nbsp;17. 27&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/17_0727_ele.png "День 17: Высотный профиль")
 
@@ -2493,7 +2546,7 @@ TODO: детализировать раздел «3.5. Перевал Снежн
 С&nbsp;утра переправа никаких проблем не вызывает.
 
 Около 7:08 подходим к&nbsp;тому самому месту, где группа Львова
-в&nbsp;2023 году с&nbsp;утра переправлялась вброд. А&nbsp;реку-то выключили!
+в&nbsp;2023&nbsp;году с&nbsp;утра переправлялась вброд. А&nbsp;реку-то выключили!
 Переходим сухое каменистое русло. От моста остались рожки да ножки.
 Судя по всему, река, которая теперь протекает рядом с вчерашним
 местом обеда и стоянки&nbsp;&ndash; это новое русло.
@@ -2522,14 +2575,13 @@ TODO: детализировать раздел «3.5. Перевал Снежн
 3960&nbsp;м встаём на обед&nbsp;`\mbox{`{=latex}(`N 39.67277 E 71.49723`)`}`{=latex}. Сидим на траве.
 
 В&nbsp;12:24 выходим с&nbsp;обеда. Идём по каменистому склону крутизной
-около 20°. Минут через 15 приходится немного сбросить высоту.
+около 20°. Минут&nbsp;через&nbsp;15 приходится немного сбросить высоту.
 С&nbsp;13:06 до 13:16 отдыхаем на камнях (3960&nbsp;м). Малооблачно,
 небольшой ветер.
 
 Идём вдоль моренных гряд. Ледник Джили-Суу уже хорошо виден,
 а&nbsp;вот выход на него нельзя назвать удобным, как минимум,
-придётся сбрасывать высоту. С&nbsp;13:47 до 13:57 ещё один
-привал на камнях (4040&nbsp;м).
+придётся сбрасывать высоту. С&nbsp;13:47 до 13:57 ещё один&nbsp;привал на камнях (4040&nbsp;м).
 
 Дальше идём по морене крутизной около 20°, камни подвижные,
 приходится не спешить. В&nbsp;14:46 садимся на камнях (4030&nbsp;м). Облачно, дождя нет.
@@ -2548,7 +2600,7 @@ TODO: детализировать раздел «3.5. Перевал Снежн
 во всех нужных плоскостях, совсем острой боли нет, наступать на ногу
 может. Похоже на растяжение. Фиксируем бинтом, помещаем ногу
 обратно в расслабленный ботинок. Благо, ледник ровный, идти не сложно,
-помогаем дойти до лагеря метров 200.
+помогаем дойти до лагеря метров&nbsp;200.
 
 Лагерь ставим в ближайшем удобном месте, до планового места ночёвки,
 разумеется, идти не стали.
@@ -2564,53 +2616,53 @@ TODO: детализировать раздел «3.5. Перевал Снежн
 
 Вечером погода портится, идёт дождь с&nbsp;градом.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_001_07.27_06.49_91856a23_brod-pritoka-zhyluu-suu-utrom-ne-vyzyvaet-problem.jpg ""){width=16cm}\par\small N 39.68781 E 71.44783\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_001_07.27_06.49_91856a23_brod-pritoka-zhyluu-suu-utrom-ne-vyzyvaet-problem.jpg ""){width=16cm}\par\small N 39.68781 E 71.44783\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_002_07.27_07.08_a72badf7_v-2023-m-zdes-byl-potok-i-most.jpg ""){width=16cm}\par\small N 39.68560 E 71.45541\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_002_07.27_07.08_a72badf7_v-2023-m-zdes-byl-potok-i-most.jpg ""){width=16cm}\par\small N 39.68560 E 71.45541\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_003_07.27_07.40_64fe4b72_ocherednaya-ploskaya-stupen-d-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.68543 E 71.46289\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_003_07.27_07.40_64fe4b72_ocherednaya-ploskaya-stupen-d-r-zhyluu-suu.jpg ""){width=16cm}\par\small N 39.68543 E 71.46289\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_004_07.27_07.45_76b816b9_nebolshoy-prokhodimyy-prizhim-rusla.jpg ""){width=16cm}\par\small N 39.68476 E 71.46437\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_004_07.27_07.45_76b816b9_nebolshoy-prokhodimyy-prizhim-rusla.jpg ""){width=16cm}\par\small N 39.68476 E 71.46437\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_005_07.27_07.56_881b5f13_neplokhaya-tochka-pod-mesto-nochyovki.jpg ""){width=16cm}\par\small N 39.68383 E 71.46828\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_005_07.27_07.56_881b5f13_neplokhaya-tochka-pod-mesto-nochyovki.jpg ""){width=16cm}\par\small N 39.68383 E 71.46828\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_006_07.27_08.38_39e9972c_sleduyushchaya-stupen-doliny.jpg ""){width=16cm}\par\small N 39.68463 E 71.47680\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_006_07.27_08.38_39e9972c_sleduyushchaya-stupen-doliny.jpg ""){width=16cm}\par\small N 39.68463 E 71.47680\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_007_07.27_09.37_fbf851b6_primerno-tut-konchaetsya-tropa.jpg ""){width=16cm}\par\small N 39.68176 E 71.48624\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_007_07.27_09.37_fbf851b6_primerno-tut-konchaetsya-tropa.jpg ""){width=16cm}\par\small N 39.68176 E 71.48624\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_008_07.27_10.17_9cec0f44_nachalo-morennykh-gryad.jpg ""){width=16cm}\par\small N 39.67862 E 71.49242\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_008_07.27_10.17_9cec0f44_nachalo-morennykh-gryad.jpg ""){width=16cm}\par\small N 39.67862 E 71.49242\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_009_07.27_10.58_1a64c7ac_obzor-rusla-zhiluu-suu-v-verkh-techenii.jpg ""){width=16cm}\par\small N 39.67552 E 71.49625\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_009_07.27_10.58_1a64c7ac_obzor-rusla-zhiluu-suu-v-verkh-techenii.jpg ""){width=16cm}\par\small N 39.67552 E 71.49625\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_010_07.27_11.13_618d00aa_kuski-trop-skota-na-konglomeratnykh-sklonakh.jpg ""){width=16cm}\par\small N 39.67354 E 71.49620\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_010_07.27_11.13_618d00aa_kuski-trop-skota-na-konglomeratnykh-sklonakh.jpg ""){width=16cm}\par\small N 39.67354 E 71.49620\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_011_07.27_12.40_32d8a48b_vynuzhdennyy-nebolshoy-sbros-vysoty.jpg ""){width=16cm}\par\small N 39.66896 E 71.50094\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_011_07.27_12.40_32d8a48b_vynuzhdennyy-nebolshoy-sbros-vysoty.jpg ""){width=16cm}\par\small N 39.66896 E 71.50094\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_012_07.27_13.29_ff9f33f7_sleduem-vdol-morennykh-gryad.jpg ""){width=16cm}\par\small N 39.66203 E 71.50376\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_012_07.27_13.29_ff9f33f7_sleduem-vdol-morennykh-gryad.jpg ""){width=16cm}\par\small N 39.66203 E 71.50376\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_013_07.27_13.39_df5cb9fc_vid-na-led-dzhili-suu-vykhod-k-nemu-ne-shibko-udoben.jpg ""){width=16cm}\par\small N 39.66043 E 71.50351\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_013_07.27_13.39_df5cb9fc_vid-na-led-dzhili-suu-vykhod-k-nemu-ne-shibko-udoben.jpg ""){width=16cm}\par\small N 39.66043 E 71.50351\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_014_07.27_14.17_f4e1e122_skhema-vykhoda-na-led-dzhili-suu.jpg ""){width=16cm}\par\small N 39.65600 E 71.50329\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_014_07.27_14.17_f4e1e122_skhema-vykhoda-na-led-dzhili-suu.jpg ""){width=16cm}\par\small N 39.65600 E 71.50329\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_015_07.27_14.26_cb64b25e.jpg ""){width=16cm}\par\small N 39.65415 E 71.50362\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_015_07.27_14.26_cb64b25e.jpg ""){width=16cm}\par\small N 39.65415 E 71.50362\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_016_07.27_15.08_55cd03fc_preodolenie-sredinnoy-moreny.jpg ""){width=16cm}\par\small N 39.65144 E 71.50659\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_016_07.27_15.08_55cd03fc_preodolenie-sredinnoy-moreny.jpg ""){width=16cm}\par\small N 39.65144 E 71.50659\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_017_07.27_15.26_81a60213_perekhod-ruchya-v-udobnom-meste.jpg ""){width=16cm}\par\small N 39.64969 E 71.50725\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_017_07.27_15.26_81a60213_perekhod-ruchya-v-udobnom-meste.jpg ""){width=16cm}\par\small N 39.64969 E 71.50725\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_018_07.27_15.30_e018794e_vyezd-na-magistral.jpg ""){width=16cm}\par\small N 39.64882 E 71.50780\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_018_07.27_15.30_e018794e_vyezd-na-magistral.jpg ""){width=16cm}\par\small N 39.64882 E 71.50780\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_019_07.27_15.49_3775a58d_udobnaya-tochka-perekhoda-moshchnogo-ruchya.jpg ""){width=16cm}\par\small N 39.64302 E 71.50693\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_019_07.27_15.49_3775a58d_udobnaya-tochka-perekhoda-moshchnogo-ruchya.jpg ""){width=16cm}\par\small N 39.64302 E 71.50693\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_020_07.27_16.14_68291967_dazhe-na-takom-lednike-mozhno-povredit-nogu.jpg ""){width=16cm}\par\small N 39.63883 E 71.50700\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_020_07.27_16.14_68291967_dazhe-na-takom-lednike-mozhno-povredit-nogu.jpg ""){width=16cm}\par\small N 39.63883 E 71.50700\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/17_021_07.27_16.14_c6d0c15a_vid-na-per-leningradtsev-2a.jpg ""){width=16cm}\par\small N 39.63881 E 71.50700\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_021_07.27_16.14_c6d0c15a_vid-na-per-leningradtsev-2a.jpg ""){width=16cm}\par\small N 39.63881 E 71.50700\par\End{minipage}
 
-![](images/sampled/17_022_07.27_20.36_5ba7b22f_krasivoe.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/17_022_07.27_20.36_5ba7b22f_krasivoe.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
-### День 18. 28 июля 2026 года
+### День&nbsp;18. 28&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/18_0728_ele.png "День 18: Высотный профиль")
 
@@ -2634,7 +2686,7 @@ TODO: детализировать раздел «3.5. Перевал Снежн
 по пологому закрытому леднику (около 10°). Идём в&nbsp;связках.
 
 Ещё на подходе обнаруживаем крайне неприятное обстоятельство,
-о котором почему-то не было написано ни в одном из двух отчётов
+о котором почему-то не было написано ни в одном из двух&nbsp;отчётов
 (перевал популярный, его ходит много групп): камнеопасность
 левого ПХД борта.
 Раз в&nbsp;несколько минут со взлёта с&nbsp;характерным жужжанием летит
@@ -2659,23 +2711,22 @@ TODO: детализировать раздел «3.5. Перевал Снежн
 лидера с рюкзаком могут позволить себе не все), так что Федин
 рюкзак вытаскиваем отдельно.
 
-Верхнюю станцию R1 (2×2 ледобура) уводим вправо ПХД, подальше
+Верхнюю станцию R1 (2×2&nbsp;ледобура) уводим вправо ПХД, подальше
 от траекторий полёта камней. В&nbsp;10:54 через берг лезет второй
 участник. В&nbsp;11:50 лидер уже на второй верёвке (R2). Она выводит
 почти до самого верха. Если бы не Надина нога, тут можно было бы
-и&nbsp;в&nbsp;связках пройти, но решили не рисковать. Итого повесили две
-верёвки по 50&nbsp;м, крутизна снежного склона 35–40°. Надя обе
+и&nbsp;в&nbsp;связках пройти, но решили не рисковать. Итого повесили две&nbsp;верёвки по 50&nbsp;м, крутизна снежного склона 35–40°. Надя обе
 верёвки спокойно выжумарила, стараясь поменьше опираться
 на повреждённую ногу.
 
 В&nbsp;13:04 от верхней станции R2 уходит первая связка. По дороге
-к&nbsp;седловине обходим ещё одну трещину. В&nbsp;13:40 вся группа
+к&nbsp;седловине обходим ещё одну&nbsp;трещину. В&nbsp;13:40 вся группа
 на седловине пер.&nbsp;Снежный Горб (2Б, 4520&nbsp;м)&nbsp;`\mbox{`{=latex}(`N 39.62051 E 71.50310`)`}`{=latex}.
 
 Поднимались мы на удивление долго. Снимаем из тура записку
 костромичей, которые шли &laquo;пятёрку&raquo;
 и&nbsp;с&nbsp;завистью читаем, что они вылезли на седловину
-уже в&nbsp;10 утра! Шли они за несколько дней
+уже в&nbsp;10&nbsp;утра! Шли они за несколько дней
 до нас, но мы с&nbsp;ними нигде не встретились. Оставляем свою
 записку, фотографируемся на фоне пика 4912.
 
@@ -2700,65 +2751,65 @@ TODO: детализировать раздел «3.5. Перевал Снежн
 чтобы было посуше. Место ночёвки `\mbox{`{=latex}MN-18&nbsp;(`N 39.61954 E 71.54978`)`}`{=latex},
 высота 4040&nbsp;м.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_001_07.28_08.08_5add9ed8_v-svyazkakh-podkhodim-k-vzlyotu-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.63144 E 71.50590\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_001_07.28_08.08_5add9ed8_v-svyazkakh-podkhodim-k-vzlyotu-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.63144 E 71.50590\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_002_07.28_08.37_31c690cd_per-vzlyot-snezhnyy-gorb-2b.jpg ""){width=16cm}\par\small N 39.62413 E 71.50390\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_002_07.28_08.37_31c690cd_per-vzlyot-snezhnyy-gorb-2b.jpg ""){width=16cm}\par\small N 39.62413 E 71.50390\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_003_07.28_08.48_c51f299a_podyom-do-berga-sprava-ot-zony-prostrelov-kamnyami.jpg ""){width=16cm}\par\small N 39.62325 E 71.50367\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_003_07.28_08.48_c51f299a_podyom-do-berga-sprava-ot-zony-prostrelov-kamnyami.jpg ""){width=16cm}\par\small N 39.62325 E 71.50367\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_004_07.28_08.54_416f4d71_obzor-ledopada-per-snezhnyy-gorb-sprava-pkhd.jpg ""){width=16cm}\par\small N 39.62313 E 71.50378\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_004_07.28_08.54_416f4d71_obzor-ledopada-per-snezhnyy-gorb-sprava-pkhd.jpg ""){width=16cm}\par\small N 39.62313 E 71.50378\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_005_07.28_09.14_93944e31_k-bergu-podkhodim-kak-mozhno-pravee-vne-zon-prilyota.jpg ""){width=16cm}\par\small N 39.62274 E 71.50369\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_005_07.28_09.14_93944e31_k-bergu-podkhodim-kak-mozhno-pravee-vne-zon-prilyota.jpg ""){width=16cm}\par\small N 39.62274 E 71.50369\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_006_07.28_09.28_78ff0a08_obkhod-kraya-treshchiny-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.62261 E 71.50363\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_006_07.28_09.28_78ff0a08_obkhod-kraya-treshchiny-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.62261 E 71.50363\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_007_07.28_09.37_eaaa124c_prodolzhenie-obkhoda-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.62250 E 71.50373\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_007_07.28_09.37_eaaa124c_prodolzhenie-obkhoda-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.62250 E 71.50373\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_008_07.28_09.43_01db1a0d_vykhod-pod-karniz-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.62247 E 71.50357\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_008_07.28_09.43_01db1a0d_vykhod-pod-karniz-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.62247 E 71.50357\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_009_07.28_10.25_85dc19b5_r1-stantsiya-na-ledorubakh-prom-tochka-pod-bergom.jpg ""){width=16cm}\par\small N 39.62197 E 71.50371\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_009_07.28_10.25_85dc19b5_r1-stantsiya-na-ledorubakh-prom-tochka-pod-bergom.jpg ""){width=16cm}\par\small N 39.62197 E 71.50371\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_010_07.28_10.54_bfa58922_r1-prokhod-berga-2-m-uchastnikom-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.62248 E 71.50369\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_010_07.28_10.54_bfa58922_r1-prokhod-berga-2-m-uchastnikom-per-snezhnyy-gorb.jpg ""){width=16cm}\par\small N 39.62248 E 71.50369\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_011_07.28_11.32_5226fb0a_r1-verkhnyaya-stantsiya-2kh2-bura.jpg ""){width=16cm}\par\small N 39.62244 E 71.50366\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_011_07.28_11.32_5226fb0a_r1-verkhnyaya-stantsiya-2kh2-bura.jpg ""){width=16cm}\par\small N 39.62244 E 71.50366\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_012_07.28_11.49_31dc5c59_r2-podyom-lidera.jpg ""){width=16cm}\par\small N 39.62211 E 71.50375\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_012_07.28_11.49_31dc5c59_r2-podyom-lidera.jpg ""){width=16cm}\par\small N 39.62211 E 71.50375\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_013_07.28_11.55_53f55a0c_obzor-o-l-otroga-led-dzhili-suu.jpg ""){width=16cm}\par\small N 39.62221 E 71.50373\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_013_07.28_11.55_53f55a0c_obzor-o-l-otroga-led-dzhili-suu.jpg ""){width=16cm}\par\small N 39.62221 E 71.50373\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_014_07.28_11.57_1eb7947d_r1-vykhod-uchastnika-k-stantsii-r2.jpg ""){width=16cm}\par\small N 39.62224 E 71.50373\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_014_07.28_11.57_1eb7947d_r1-vykhod-uchastnika-k-stantsii-r2.jpg ""){width=16cm}\par\small N 39.62224 E 71.50373\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_015_07.28_13.03_58edf544_vykhod-1y-svyazki-ot-verkhney-stantsii-r2.jpg ""){width=16cm}\par\small N 39.62194 E 71.50347\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_015_07.28_13.03_58edf544_vykhod-1y-svyazki-ot-verkhney-stantsii-r2.jpg ""){width=16cm}\par\small N 39.62194 E 71.50347\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_016_07.28_13.18_076e67c9_obkhod-treshchiny-na-puti-k-sedlovine.jpg ""){width=16cm}\par\small N 39.62149 E 71.50253\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_016_07.28_13.18_076e67c9_obkhod-treshchiny-na-puti-k-sedlovine.jpg ""){width=16cm}\par\small N 39.62149 E 71.50253\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_017_07.28_13.31_2cb77e9c_obzor-sedloviny-per-snezhnyy-gorb-2b.jpg ""){width=16cm}\par\small N 39.62052 E 71.50305\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_017_07.28_13.31_2cb77e9c_obzor-sedloviny-per-snezhnyy-gorb-2b.jpg ""){width=16cm}\par\small N 39.62052 E 71.50305\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_018_07.28_13.34_bbf9f15d_vid-na-p-4912-s-sedloviny-per-snezhnyy-gorb-2b.jpg ""){width=16cm}\par\small N 39.62054 E 71.50307\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_018_07.28_13.34_bbf9f15d_vid-na-p-4912-s-sedloviny-per-snezhnyy-gorb-2b.jpg ""){width=16cm}\par\small N 39.62054 E 71.50307\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_019_07.28_13.44_31446482_raspolozhenie-tura-per-snezhnyy-gorb-2b.jpg ""){width=16cm}\par\small N 39.62055 E 71.50307\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_019_07.28_13.44_31446482_raspolozhenie-tura-per-snezhnyy-gorb-2b.jpg ""){width=16cm}\par\small N 39.62055 E 71.50307\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_020_07.28_14.03_faad70b6_gruppa-na-per-snezhnyy-gorb-2b-na-fone-p-4912.jpg ""){width=16cm}\par\small N 39.62048 E 71.50310\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_020_07.28_14.03_faad70b6_gruppa-na-per-snezhnyy-gorb-2b-na-fone-p-4912.jpg ""){width=16cm}\par\small N 39.62048 E 71.50310\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_021_07.28_14.33_f8f79a6d_nachalo-spuska-na-led-abramova.jpg ""){width=16cm}\par\small N 39.61919 E 71.50338\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_021_07.28_14.33_f8f79a6d_nachalo-spuska-na-led-abramova.jpg ""){width=16cm}\par\small N 39.61919 E 71.50338\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_022_07.28_15.22_c24662ba_na-led-abramova.jpg ""){width=16cm}\par\small N 39.61508 E 71.51894\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_022_07.28_15.22_c24662ba_na-led-abramova.jpg ""){width=16cm}\par\small N 39.61508 E 71.51894\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_023_07.28_16.07_09d023c7_nebolshie-zony-treshchin-v-verkh-chasti-led-abramova.jpg ""){width=16cm}\par\small N 39.61321 E 71.52415\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_023_07.28_16.07_09d023c7_nebolshie-zony-treshchin-v-verkh-chasti-led-abramova.jpg ""){width=16cm}\par\small N 39.61321 E 71.52415\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_024_07.28_16.29_d81bb48a_mnogo-poluotkrytogo-lda-treshchin-malo.jpg ""){width=16cm}\par\small N 39.61354 E 71.53148\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_024_07.28_16.29_d81bb48a_mnogo-poluotkrytogo-lda-treshchin-malo.jpg ""){width=16cm}\par\small N 39.61354 E 71.53148\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_025_07.28_16.29_44cc712f_vid-na-led-leningradtsev.jpg ""){width=16cm}\par\small N 39.61355 E 71.53152\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_025_07.28_16.29_44cc712f_vid-na-led-leningradtsev.jpg ""){width=16cm}\par\small N 39.61355 E 71.53152\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_026_07.28_16.57_80848db1_sostoyanie-lednikov-sprava-pkhd.jpg ""){width=16cm}\par\small N 39.61718 E 71.54115\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_026_07.28_16.57_80848db1_sostoyanie-lednikov-sprava-pkhd.jpg ""){width=16cm}\par\small N 39.61718 E 71.54115\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_027_07.28_16.57_b5c8ce37_panorama-led-abramova.jpg ""){width=16cm}\par\small N 39.61721 E 71.54113\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_027_07.28_16.57_b5c8ce37_panorama-led-abramova.jpg ""){width=16cm}\par\small N 39.61721 E 71.54113\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_028_07.28_17.26_3a3dc26c_eshchyo-nemnogo-rasputyvaniya-treshchin-led-abramova.jpg ""){width=16cm}\par\small N 39.61876 E 71.54270\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_028_07.28_17.26_3a3dc26c_eshchyo-nemnogo-rasputyvaniya-treshchin-led-abramova.jpg ""){width=16cm}\par\small N 39.61876 E 71.54270\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/18_029_07.28_17.37_3298e5f2_podkhodim-k-mn-18.jpg ""){width=16cm}\par\small N 39.61912 E 71.54868\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_029_07.28_17.37_3298e5f2_podkhodim-k-mn-18.jpg ""){width=16cm}\par\small N 39.61912 E 71.54868\par\End{minipage}
 
-![](images/sampled/18_030_07.28_18.09_2fb3c8e5_mn-18-postroeno.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/18_030_07.28_18.09_2fb3c8e5_mn-18-postroeno.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
@@ -2778,11 +2829,11 @@ TODO: детализировать раздел «3.6. Перевал Бокба
 | Ориентация склонов | С&nbsp;&ndash; Ю |
 | Характер склонов | сн-лд |
 | Дата и&nbsp;направление | 29.07.2026 в&nbsp;напр. р.&nbsp;Кутурган (Ю) со стороны лед.&nbsp;Абрамова (С) |
-| Снята записка | TODO |
+| Снята записка | — |
 
 \newpage
 
-### День 19. 29 июля 2026 года
+### День&nbsp;19. 29&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/19_0729_ele.png "День 19: Высотный профиль")
 
@@ -2832,7 +2883,7 @@ TODO: детализировать раздел «3.6. Перевал Бокба
 вдоль ручья и&nbsp;в&nbsp;13:48 встаём на обед&nbsp;`\mbox{`{=latex}(`N 39.56904 E 71.58090`)`}`{=latex}
 на камнях на высоте 3750&nbsp;м.
 
-В&nbsp;16:16 выходим с&nbsp;обеда. Ещё метров 300 по курумнику,
+В&nbsp;16:16 выходим с&nbsp;обеда. Ещё метров&nbsp;300 по курумнику,
 и&nbsp;наконец-то трава! В&nbsp;16:28 выходим на пастбища. В&nbsp;16:41
 в&nbsp;очередной раз переходим ручей.
 
@@ -2851,59 +2902,59 @@ TODO: детализировать раздел «3.6. Перевал Бокба
 В&nbsp;17:49 ставим лагерь на траве на правом берегу р.&nbsp;Кутурган.
 Место ночёвки `\mbox{`{=latex}MN-19&nbsp;(`N 39.56559 E 71.60939`)`}`{=latex}, высота 3220&nbsp;м.
 
-![](images/sampled/19_001_07.29_06.28_cbe04420_krasivoe.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_001_07.29_06.28_cbe04420_krasivoe.jpg ""){width=16cm}\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_002_07.29_07.41_acd3f65f_gruppa-ukhodit-k-per-bokbash-sev-1b.jpg ""){width=16cm}\par\small N 39.61980 E 71.55294\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_002_07.29_07.41_acd3f65f_gruppa-ukhodit-k-per-bokbash-sev-1b.jpg ""){width=16cm}\par\small N 39.61980 E 71.55294\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_003_07.29_08.34_d8e0c9d4_sledy-drevnikh-tsivilizatsiy-na-led-abramova.jpg ""){width=16cm}\par\small N 39.61508 E 71.57052\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_003_07.29_08.34_d8e0c9d4_sledy-drevnikh-tsivilizatsiy-na-led-abramova.jpg ""){width=16cm}\par\small N 39.61508 E 71.57052\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_004_07.29_08.42_1e719a83_podyom-primerno-po-lpv-k-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.61231 E 71.57080\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_004_07.29_08.42_1e719a83_podyom-primerno-po-lpv-k-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.61231 E 71.57080\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_005_07.29_08.42_4854fcab_panorama-led-abramova-vid-na-vostok.jpg ""){width=16cm}\par\small N 39.61226 E 71.57079\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_005_07.29_08.42_4854fcab_panorama-led-abramova-vid-na-vostok.jpg ""){width=16cm}\par\small N 39.61226 E 71.57079\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_006_07.29_09.18_9a8f158a_vid-s-led-abramova-na-vyuv.jpg ""){width=16cm}\par\small N 39.60972 E 71.57316\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_006_07.29_09.18_9a8f158a_vid-s-led-abramova-na-vyuv.jpg ""){width=16cm}\par\small N 39.60972 E 71.57316\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_007_07.29_09.54_04424947_podkhody-k-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.60307 E 71.57336\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_007_07.29_09.54_04424947_podkhody-k-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.60307 E 71.57336\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_008_07.29_10.44_ed680c4f_gruppa-na-sedlovine-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.58960 E 71.56755\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_008_07.29_10.44_ed680c4f_gruppa-na-sedlovine-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.58960 E 71.56755\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_009_07.29_10.56_e91805e9_spusk-s-per-bokbash-sev-1b.jpg ""){width=16cm}\par\small N 39.58758 E 71.56735\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_009_07.29_10.56_e91805e9_spusk-s-per-bokbash-sev-1b.jpg ""){width=16cm}\par\small N 39.58758 E 71.56735\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_010_07.29_11.05_2a52ef48_r1-stantsiya-na-burakh-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.58702 E 71.56712\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_010_07.29_11.05_2a52ef48_r1-stantsiya-na-burakh-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.58702 E 71.56712\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_011_07.29_11.15_91e52947_r2-stantsiya-na-burakh-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.58665 E 71.56718\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_011_07.29_11.15_91e52947_r2-stantsiya-na-burakh-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.58665 E 71.56718\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_012_07.29_11.21_801d05dc_prodolzhenie-spuska-v-svyazkakh-s-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.58634 E 71.56715\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_012_07.29_11.21_801d05dc_prodolzhenie-spuska-v-svyazkakh-s-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.58634 E 71.56715\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_013_07.29_11.39_0104bd03_vid-na-vzlyot-per-bokbash-sev-1b.jpg ""){width=16cm}\par\small N 39.58511 E 71.56689\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_013_07.29_11.39_0104bd03_vid-na-vzlyot-per-bokbash-sev-1b.jpg ""){width=16cm}\par\small N 39.58511 E 71.56689\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_014_07.29_11.59_214e422c_panorama-o-p-borta-na-spuske-s-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.57950 E 71.57194\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_014_07.29_11.59_214e422c_panorama-o-p-borta-na-spuske-s-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.57950 E 71.57194\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_015_07.29_12.44_fa68a825_vykhod-na-moreny-na-spuske-s-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.57771 E 71.57413\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_015_07.29_12.44_fa68a825_vykhod-na-moreny-na-spuske-s-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.57771 E 71.57413\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_016_07.29_13.30_9ff8e053_spusk-vdol-ruchya-s-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.57225 E 71.57792\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_016_07.29_13.30_9ff8e053_spusk-vdol-ruchya-s-per-bokbash-sev.jpg ""){width=16cm}\par\small N 39.57225 E 71.57792\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_017_07.29_16.15_50d3e47c_chut-chut-do-vykhoda-na-polnotsennuyu-travu.jpg ""){width=16cm}\par\small N 39.56891 E 71.58152\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_017_07.29_16.15_50d3e47c_chut-chut-do-vykhoda-na-polnotsennuyu-travu.jpg ""){width=16cm}\par\small N 39.56891 E 71.58152\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_018_07.29_16.28_8c4f436e_vykhod-na-pastbishcha.jpg ""){width=16cm}\par\small N 39.56790 E 71.58549\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_018_07.29_16.28_8c4f436e_vykhod-na-pastbishcha.jpg ""){width=16cm}\par\small N 39.56790 E 71.58549\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_019_07.29_16.41_b5d6d727_ocherednoy-perekhod-ruchya.jpg ""){width=16cm}\par\small N 39.56772 E 71.59075\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_019_07.29_16.41_b5d6d727_ocherednoy-perekhod-ruchya.jpg ""){width=16cm}\par\small N 39.56772 E 71.59075\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_020_07.29_16.48_dad23f24_traversom-po-osm-trope-ukhodit-ne-rekomenduetsya.jpg ""){width=16cm}\par\small N 39.56774 E 71.59515\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_020_07.29_16.48_dad23f24_traversom-po-osm-trope-ukhodit-ne-rekomenduetsya.jpg ""){width=16cm}\par\small N 39.56774 E 71.59515\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_021_07.29_17.13_b37ec0f3_vozvrashchenie-na-put-istinnyy.jpg ""){width=16cm}\par\small N 39.56980 E 71.60175\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_021_07.29_17.13_b37ec0f3_vozvrashchenie-na-put-istinnyy.jpg ""){width=16cm}\par\small N 39.56980 E 71.60175\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_022_07.29_17.30_e718a945_zdes-mnogo-nabitykh-trop-idti-udobno.jpg ""){width=16cm}\par\small N 39.57049 E 71.60198\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_022_07.29_17.30_e718a945_zdes-mnogo-nabitykh-trop-idti-udobno.jpg ""){width=16cm}\par\small N 39.57049 E 71.60198\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_023_07.29_17.34_9d0f8987_krasivoe.jpg ""){width=16cm}\par\small N 39.57052 E 71.60354\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_023_07.29_17.34_9d0f8987_krasivoe.jpg ""){width=16cm}\par\small N 39.57052 E 71.60354\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/19_024_07.29_17.46_dfe3a46b_podyskivaem-mesto-nochyovki-v-d-r-kuturgan.jpg ""){width=16cm}\par\small N 39.56621 E 71.60872\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_024_07.29_17.46_dfe3a46b_podyskivaem-mesto-nochyovki-v-d-r-kuturgan.jpg ""){width=16cm}\par\small N 39.56621 E 71.60872\par\End{minipage}
 
-![](images/sampled/19_025_07.29_18.10_dcc4ae27_mn-19.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/19_025_07.29_18.10_dcc4ae27_mn-19.jpg ""){width=16cm}\par\End{minipage}
 
 \newpage
 
-### День 20. 30 июля 2026 года
+### День&nbsp;20. 30&nbsp;июля&nbsp;2026&nbsp;года
 
 ![](images/cards/20_0730_ele.png "День 20: Высотный профиль")
 
@@ -2951,27 +3002,27 @@ TODO: детализировать раздел «3.6. Перевал Бокба
 изгороди, свободной травы нет. Место ночёвки `\mbox{`{=latex}MN-20&nbsp;(`N 39.49378 E 71.77428`)`}`{=latex},
 высота 2340&nbsp;м.
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_001_07.30_07.23_94c8f4c3_vniz-po-d-r-kuturgan.jpg ""){width=16cm}\par\small N 39.56042 E 71.60989\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_001_07.30_07.23_94c8f4c3_vniz-po-d-r-kuturgan.jpg ""){width=16cm}\par\small N 39.56042 E 71.60989\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_002_07.30_07.45_4d01bb0a_spusk-k-mostu-cherez-r-kuturgan.jpg ""){width=16cm}\par\small N 39.54964 E 71.61410\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_002_07.30_07.45_4d01bb0a_spusk-k-mostu-cherez-r-kuturgan.jpg ""){width=16cm}\par\small N 39.54964 E 71.61410\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_003_07.30_08.29_0e319c00_khoroshiy-istochnik-chistoy-vody-za-koshem.jpg ""){width=16cm}\par\small N 39.54479 E 71.61596\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_003_07.30_08.29_0e319c00_khoroshiy-istochnik-chistoy-vody-za-koshem.jpg ""){width=16cm}\par\small N 39.54479 E 71.61596\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_004_07.30_08.46_3bc40ffd_krasivoe.jpg ""){width=16cm}\par\small N 39.53504 E 71.61826\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_004_07.30_08.46_3bc40ffd_krasivoe.jpg ""){width=16cm}\par\small N 39.53504 E 71.61826\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_005_07.30_09.06_7f3ab194_vykhod-v-d-r-ok-suu.jpg ""){width=16cm}\par\small N 39.52381 E 71.62458\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_005_07.30_09.06_7f3ab194_vykhod-v-d-r-ok-suu.jpg ""){width=16cm}\par\small N 39.52381 E 71.62458\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_006_07.30_09.54_29fdd4b2_eshchyo-odin-khoroshiy-istochnik-chistoy-vody.jpg ""){width=16cm}\par\small N 39.52029 E 71.64836\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_006_07.30_09.54_29fdd4b2_eshchyo-odin-khoroshiy-istochnik-chistoy-vody.jpg ""){width=16cm}\par\small N 39.52029 E 71.64836\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_007_07.30_10.49_f536c2ec_shikarnoe-mesto-dlya-kupaniya-i-otdykha.jpg ""){width=16cm}\par\small N 39.51764 E 71.67266\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_007_07.30_10.49_f536c2ec_shikarnoe-mesto-dlya-kupaniya-i-otdykha.jpg ""){width=16cm}\par\small N 39.51764 E 71.67266\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_008_07.30_11.27_6af29aef_tretiy-chistyy-rucheyok.jpg ""){width=16cm}\par\small N 39.51642 E 71.67934\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_008_07.30_11.27_6af29aef_tretiy-chistyy-rucheyok.jpg ""){width=16cm}\par\small N 39.51642 E 71.67934\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_009_07.30_12.50_fc859360_dazhe-avtomobilnaya-doroga-mozhet-byt-krasivoy.jpg ""){width=16cm}\par\small N 39.50548 E 71.70685\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_009_07.30_12.50_fc859360_dazhe-avtomobilnaya-doroga-mozhet-byt-krasivoy.jpg ""){width=16cm}\par\small N 39.50548 E 71.70685\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_010_07.30_13.12_5e8a72fc_neplokhaya-luzhayka-dlya-obeda-u-reki.jpg ""){width=16cm}\par\small N 39.49918 E 71.71900\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_010_07.30_13.12_5e8a72fc_neplokhaya-luzhayka-dlya-obeda-u-reki.jpg ""){width=16cm}\par\small N 39.49918 E 71.71900\par\End{minipage}
 
-\Begin{minipage}{16cm}\centering ![](images/sampled/20_011_07.30_20.36_93b13e43_mn-20.jpg ""){width=16cm}\par\small N 39.49378 E 71.77426\par\End{minipage}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/20_011_07.30_20.36_93b13e43_mn-20.jpg ""){width=16cm}\par\small N 39.49378 E 71.77426\par\End{minipage}
 
 \newpage
 
@@ -2979,19 +3030,21 @@ TODO: детализировать раздел «3.6. Перевал Бокба
 
 TODO: детализировать раздел «Выводы по пер. Бокбаш Северный (1Б)».
 
-### 31 июля 2026 года. Финиш
+### 31&nbsp;июля&nbsp;2026&nbsp;года. Финиш
 
 В&nbsp;9:26 фотографируемся на финише. На этот раз в&nbsp;кадр попала
 вся группа, включая фотографа.
 
-Дорога из Карамыка в&nbsp;Ош заняла около 5 часов. До Сары-Таша
+Дорога из Карамыка в&nbsp;Ош заняла около 5&nbsp;часов. До Сары-Таша
 так и&nbsp;вовсе шикарный асфальт без участков ремонта.
 
-![](images/sampled/21_001_07.31_09.25_4a679c0d_finish.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/21_001_07.31_09.25_4a679c0d_finish.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/21_002_07.31_09.26_a1ab9ec3_vsya-gruppa-na-odnom-foto.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/21_002_07.31_09.26_a1ab9ec3_vsya-gruppa-na-odnom-foto.jpg ""){width=16cm}\par\End{minipage}
 
-![](images/sampled/21_003_07.31_09.43_28ea3efd_krasivoe.jpg ""){width=16cm}
+\noindent\Begin{minipage}{\linewidth}\centering ![](images/sampled/21_003_07.31_09.43_28ea3efd_krasivoe.jpg ""){width=16cm}\par\End{minipage}
+
+\newpage
 
 # 4. Материальное обеспечение группы
 
@@ -3017,27 +3070,35 @@ TODO: детализировать раздел «4.4. Продуктовая р
 
 TODO: детализировать раздел «4.5. Расчет веса рюкзака».
 
-Плановые параметры маршрутки: продукты&nbsp;&ndash; 550 г/чел. в&nbsp;день, всего 106 кг; групповое снаряжение&nbsp;&ndash; 36 кг. Максимальный вес рюкзака: мужчины&nbsp;&ndash; 30 кг, женщины&nbsp;&ndash; 22 кг.
+Плановые параметры маршрутки: продукты&nbsp;&ndash; 550&nbsp;г/чел. в&nbsp;день, всего 106&nbsp;кг; групповое снаряжение&nbsp;&ndash; 36&nbsp;кг. Максимальный вес рюкзака: мужчины&nbsp;&ndash; 30&nbsp;кг, женщины&nbsp;&ndash; 22&nbsp;кг.
+
+\newpage
 
 # 5. Финансовые затраты
 
 TODO: детализировать раздел «5. Финансовые затраты».
 
+\newpage
+
 # 6. Итоги, выводы и&nbsp;рекомендации
 
 TODO: детализировать раздел «6. Итоги, выводы и&nbsp;рекомендации».
+
+\newpage
 
 # 7. Использованные отчеты и&nbsp;материалы
 
 TODO: детализировать раздел «7. Использованные отчеты и&nbsp;материалы».
 
-Миникарты в&nbsp;разделе 3 составлены по данным ©&nbsp;участников [OpenStreetMap](https://www.openstreetmap.org/copyright)
+Обзорные карты в&nbsp;разделе&nbsp;1.5 и&nbsp;миникарты в&nbsp;разделе&nbsp;3 составлены по данным ©&nbsp;участников [OpenStreetMap](https://www.openstreetmap.org/copyright)
 (openstreetmap.org/copyright) и&nbsp;SRTM. Картографическая основа ©&nbsp;[OpenTopoMap](https://opentopomap.org/).
 Мы нанесли треки группы, путевые точки и&nbsp;линейный масштаб.
-Миникарты распространяются по лицензии [CC&nbsp;BY-SA&nbsp;3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+Карты распространяются по лицензии [CC&nbsp;BY-SA&nbsp;3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 (creativecommons.org/licenses/by-sa/3.0/).
 
-# Приложение 1. Инструментарий
+\newpage
 
-TODO: детализировать раздел «Приложение 1. Инструментарий». Основной инструмент обработки треков и&nbsp;разметки фотографий&nbsp;&ndash; rpl; ссылки на фотографии&nbsp;&ndash; hex-идентификаторы lrpl.
+# Приложение&nbsp;1. Инструментарий
+
+TODO: детализировать раздел «Приложение&nbsp;1. Инструментарий». Основной инструмент обработки треков и&nbsp;разметки фотографий&nbsp;&ndash; rpl; ссылки на фотографии&nbsp;&ndash; hex-идентификаторы lrpl.
 

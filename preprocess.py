@@ -73,6 +73,7 @@ _DATA = {
     'CATEGORY_WORD': 'IV',
     'PEOPLE_COUNT': '9',
     'LEADER': 'Вельтищев Михаил Николаевич',
+    'LEADER_SHORT': 'Вельтищев М.Н.',
     'LEADER_EMAIL': 'dichlofos-mv@yandex.ru',
     'CLUB': 'Горный Турклуб МГУ, Москва',
     'REGION': 'Памиро-Алай (Высокий Алай)',
@@ -89,10 +90,10 @@ _DATA = {
     'DATE_ACTIVE_END': '30.07.2026',
     'DURATION_ACTIVE': '20',
     'ACTIVE_DAYS': '20',
-    'DISTANCE_ALL': 'TODO: рассчитать по треку',
-    'DISTANCE_RATED': 'TODO: определить зачётный километраж',
-    'MAX_HEIGHT': 'TODO: уточнить по треку',
-    'MAX_SLEEP': 'TODO: уточнить по треку',
+    'DISTANCE_ALL': '177,5',
+    'DISTANCE_RATED': '172',
+    'MAX_HEIGHT': '4620',
+    'MAX_SLEEP': '4270',
     'VERSION': '0.1',
     'LAST_UPDATE': '29.11.2026',
     'REPO_NAME': 'vysoky-alay-2026',
@@ -184,13 +185,13 @@ def _insert_photos(text, days, *, pdf):
         images = []
         for key, path, coords in days[day]:
             if pdf:
-                image = f'![]({path} ""){{width=16cm}}'
+                image = (
+                    r'\noindent\Begin{minipage}{\linewidth}\centering '
+                    + f'![]({path} ""){{width=16cm}}'
+                )
                 if coords:
-                    image = (
-                        r'\Begin{minipage}{16cm}\centering '
-                        + image
-                        + rf'\par\small {coords}\par\End{{minipage}}'
-                    )
+                    image += rf'\par\small {coords}'
+                image += r'\par\End{minipage}'
             else:
                 image = f'<a id="photo-{key}"></a>\n\n![]({path})'
                 if coords:
@@ -260,7 +261,7 @@ def main():
     ch_report_text = '\n'.join(kosher_source_lines)
 
     md_report_text = source_report_text.replace('<!--@@BEGIN(MD)-->', '').replace('<!--@@END(MD)-->', '')
-    md_report_text = re.sub(r'<!--@@BEGIN.TEX.-->.*<!--@@END.TEX.-->', '', md_report_text, flags=re.DOTALL)
+    md_report_text = re.sub(r'<!--@@BEGIN.TEX.-->.*?<!--@@END.TEX.-->', '', md_report_text, flags=re.DOTALL)
     assert "@@BEGIN" not in md_report_text
     assert "@@END" not in md_report_text
 
@@ -279,6 +280,8 @@ def main():
         (_OUTPUT_REPORT_NAME_CH, ch_report_text, True),
     ):
         if pdf:
+            # Start each chapter before Pandoc places its PDF bookmark.
+            text = re.sub(r"(?m)^(?:\\newpage\n\n+)?# ", r"\\newpage\n\n# ", text)
             # Keep each stop label and its coordinates on one line.
             text = re.sub(
                 r"(?:MN-\d+&nbsp;)?\(`N \d+\.\d{5} E \d+\.\d{5}`\)",

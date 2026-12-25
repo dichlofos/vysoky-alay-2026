@@ -1,6 +1,15 @@
 """Параметры дневных миникарт для команды RPL export_minimaps."""
 
 ZOOM = [13, 13, 13, 13, 13, 13, 13, 14, 14, 14, 14, 14, 14, 14, 12, 13, 13, 14, 13, 12]
+PASS_NAMES = {
+    9: "Тильбе Центральный",
+    11: "Иолису Западный",
+    13: "ЛИАП Южный",
+    14: "Янгидаван Западный",
+    18: "Снежный Горб",
+    19: "Бокбаш Северный",
+}
+
 # Подписи располагаем относительно точек с учётом направления трека.
 # Отрицательное смещение по x означает выравнивание по правому краю.
 SPECIAL = {
@@ -74,3 +83,56 @@ def map_spec(day, segments, waypoints):
     if day == 9:
         spec["bounds"] = [2926124, 1594880, 710, 444]
     return spec
+
+
+def overview_specs(tracks, waypoints):
+    """Два листа одного масштаба. День 12 виден на обоих."""
+
+    def marker(key, label, dx, dy):
+        if key == "start":
+            point = tracks[0]["segments"][0][0][:2]
+        elif key == "finish":
+            point = tracks[-1]["segments"][-1][-1][:2]
+        else:
+            point = waypoints[key][::-1]
+        return {
+            "point": point,
+            "label": label,
+            "offset": [dx, dy],
+            "color": "a53218" if key.startswith(("TUR-", "SEDLO-")) else "14375a",
+        }
+
+    def sheet(days, left, markers):
+        return {
+            "segments": [s for day in days for s in day["segments"]],
+            "zoom": 11,
+            "bounds": [left, 199006, 880, 490],
+            "markers": markers,
+        }
+
+    return {
+        "overview_1.jpg": sheet(
+            tracks[:12],
+            365312,
+            [
+                marker("start", "Старт", 11, 5),
+                marker("TUR-TILBE-CENTRAL", PASS_NAMES[9], -9, 29),
+                marker("TUR-IOLISU-ZAP", PASS_NAMES[11], 9, 25),
+                marker("MN-11", "MN-11", -3, -13),
+                marker("MN-12", "MN-12", 11, 6),
+            ],
+        ),
+        "overview_2.jpg": sheet(
+            tracks[11:],
+            365870,
+            [
+                marker("MN-11", "MN-11", -10, -10),
+                marker("MN-12", "MN-12", -10, 30),
+                marker("SEDLO-LIAP-YUZH", PASS_NAMES[13], 8, 29),
+                marker("TUR-YANGIDAVAN-ZAP", PASS_NAMES[14], 12, 22),
+                marker("SEDLO-SNEZHNY-GORB", PASS_NAMES[18], 11, -14),
+                marker("SEDLO-BOKBASH-SEV", PASS_NAMES[19], 14, -8),
+                marker("finish", "Финиш", -5, -15),
+            ],
+        ),
+    }

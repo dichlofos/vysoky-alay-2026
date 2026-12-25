@@ -7,15 +7,18 @@
 - Руководитель: {LEADER}
 - Участников по маршрутке: {PEOPLE_COUNT}
 - Фактические сроки: {DATE_START}\т {DATE_END}
-- Активная часть: {DATE_ACTIVE_START}\т {DATE_ACTIVE_END} ({DURATION_ACTIVE} дней)
+- Активная часть: {DATE_ACTIVE_START}\т {DATE_ACTIVE_END} ({DURATION_ACTIVE}~дней)
 - Плановые сроки: {DATE_START_PLAN}\т {DATE_END_PLAN}
-- Заявленная протяжённость: {DISTANCE_PLAN} км
+- Заявленная протяжённость: {DISTANCE_PLAN}~км
+- Пройдено {DISTANCE_ALL}~км (в~зачёт {DISTANCE_RATED}~км)
 - Маршрутная книжка: {MARSH_CIPHER}
 - Версия: {VERSION}, обновление {LAST_UPDATE}
 
 TODO: детализировать раздел «Сводная информация», добавить проверенные фактические параметры.
 <!--@@END(MD)-->
 <!--@@BEGIN(TEX)-->
+\newcommand{\reporttitle}{Высокий Алай, {YEAR}, {CATEGORY_WORD}\nobreakspace{}к.с., {LEADER_SHORT}}
+
 \begin{center}
 Федерация спортивного туризма России
 
@@ -35,15 +38,15 @@ TODO: детализировать раздел «Сводная информа�
 \begin{center}
 \large
 о прохождении горного спортивного туристского маршрута \\
-{CATEGORY_WORD} категории сложности \\
+{CATEGORY_WORD}\nobreakspace{}категории сложности \\
 по Высокому Алаю (Памиро-Алай) \\
-в период с {DATE_START} по {DATE_END} года
+в период с {DATE_START} по {DATE_END}\nobreakspace{}года
 \end{center}
 
 \vskip24pt
 
 \begin{center}
-Маршрутная книжка № \textbf{{MARSH_CIPHER}} \\
+Маршрутная книжка №\nobreakspace{}\textbf{{MARSH_CIPHER}} \\
 Руководитель группы \textbf{Вельтищев\,М.\,Н.} \\
 E-mail: \texttt{dichlofos-mv@yandex.ru}
 \end{center}
@@ -53,7 +56,7 @@ E-mail: \texttt{dichlofos-mv@yandex.ru}
 \hbox to \textwidth{\hfil\begin{minipage}{0.47\linewidth}
 Маршрутно-квалификационная комиссия Горного турклуба МГУ им.\,М.\,В.\,Ломоносова
 рассмотрела отчёт и считает, что маршрут может быть зачтён
-руководителю и всем участникам {CATEGORY_WORD} категорией сложности,
+руководителю и всем участникам {CATEGORY_WORD}\nobreakspace{}категорией сложности,
 кроме Хачатурова Владимира.\par
 
 \vskip12pt
@@ -77,7 +80,7 @@ E-mail: \texttt{dichlofos-mv@yandex.ru}
 \vfill
 
 \begin{center}
-Москва, {YEAR} г.
+Москва, {YEAR}\nobreakspace{}г.
 \end{center}
 \thispagestyle{empty}
 \newpage

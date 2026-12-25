@@ -36,11 +36,21 @@ import { buildElevationProfile } from './static/js/track-elevation.mjs';
 import fs from 'node:fs';
 const tracks = JSON.parse(fs.readFileSync(0, 'utf8'));
 console.log(JSON.stringify(tracks.map(({segments, ...track}) => {
-  const {distance, runs} = buildElevationProfile(segments);
-  return {...track, distance_2d_m: distance,
+  const {distance, runs, maxElevation} = buildElevationProfile(segments);
+  return {...track, distance_2d_m: distance, max_elevation_m: maxElevation,
     runs: runs.map(run => run.map(p => [p.distance / 1000, p.elevation]))};
 })));
 """
+
+
+def save_profile(fig, ax, path):
+    ax.grid(axis="y", color="#89ac84", lw=0.8)
+    ax.tick_params(length=0, pad=6, labelsize=12)
+    ax.spines[:].set_visible(False)
+    ax.set_title("Высота, м", loc="left", fontsize=11, pad=9)
+    ax.set_title("Расстояние, км", loc="right", fontsize=11, pad=9)
+    fig.savefig(path, dpi=200)
+    plt.close(fig)
 
 
 def plot(runs, length_km, path):
@@ -57,13 +67,55 @@ def plot(runs, length_km, path):
     )
     ax.yaxis.set_major_locator(MaxNLocator(nbins=5, steps=[1, 2, 2.5, 5, 10]))
     ax.margins(y=0.1)
-    ax.grid(axis="y", color="#89ac84", lw=0.8)
-    ax.tick_params(length=0, pad=6, labelsize=12)
-    ax.spines[:].set_visible(False)
-    ax.set_title("Высота, м", loc="left", fontsize=11, pad=9)
-    ax.set_title("Расстояние, км", loc="right", fontsize=11, pad=9)
-    fig.savefig(path, dpi=200)
-    plt.close(fig)
+    save_profile(fig, ax, path)
+
+
+def plot_route(days, path):
+    """Суммируем расстояния дневных профилей без соединения разрывов GPS."""
+    fig, ax = plt.subplots(figsize=(9.23, 4.65))
+    fig.subplots_adjust(left=0.085, right=0.965, bottom=0.10, top=0.90)
+    # Положение подписей в км. Сами пики берём из данных RPL.
+    labels = {9: 45, 11: 71, 13: 92, 14: 114, 18: 137, 19: 161}
+    offset = 0
+    for day, row in enumerate(days, 1):
+        for run in row["runs"]:
+            ax.plot(
+                [offset + x for x, _ in run],
+                [y for _, y in run],
+                color="#942c32",
+                lw=1.1,
+            )
+        if day in minimaps.PASS_NAMES:
+            x, y = max((p for run in row["runs"] for p in run), key=lambda p: p[1])
+            peak = (offset + x, y)
+            ax.scatter(*peak, s=32, color="#942c32", edgecolor="white", zorder=4)
+            ax.annotate(
+                minimaps.PASS_NAMES[day].replace(" ", "\n"),
+                peak,
+                xytext=(labels[day], 5000),
+                ha="center",
+                va="bottom",
+                fontsize=10.5,
+                color="#162734",
+                fontweight="medium",
+                arrowprops={
+                    "arrowstyle": "-",
+                    "color": "#647381",
+                    "lw": 0.9,
+                    "shrinkB": 4,
+                },
+            )
+        offset += row["distance_2d_m"] / 1000
+    ax.set_xlim(0, offset)
+    ax.set_ylim(1400, 5550)
+    ax.set_yticks(range(1500, 5000, 500))
+    ax.set_xticks([*range(0, int(offset) - 10, 20), offset])
+    ax.xaxis.set_major_formatter(
+        FuncFormatter(
+            lambda x, _: f"{x:.1f}".replace(".", ",") if x == offset else str(int(x))
+        )
+    )
+    save_profile(fig, ax, path)
 
 
 def main():
@@ -87,7 +139,8 @@ def main():
     tracks = json.loads(raw)
     waypoints = json.loads(Path("tracks/waypoints.json").read_text())
     CARDS.mkdir(exist_ok=True)
-    maps = {}
+    plot_route(days, CARDS / "elevation.png")
+    maps = minimaps.overview_specs(tracks, waypoints)
     for day, row in enumerate(days, 1):
         path = CARDS / f"{day:02}_07{day + 10}_ele.png"
         runs = row.pop("runs")

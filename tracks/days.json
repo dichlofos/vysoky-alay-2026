@@ -6,6 +6,7 @@
     "gain_m": 791.1600000000001,
     "loss_m": 742.1300000000001,
     "distance_2d_m": 8183.9462321858555,
+    "max_elevation_m": 1865.09,
     "profile": "images/cards/01_0711_ele.png",
     "map": "images/cards/01_0711_map.jpg"
   },
@@ -16,6 +17,7 @@
     "gain_m": 245.6099999999999,
     "loss_m": 222.05999999999995,
     "distance_2d_m": 8056.257792784254,
+    "max_elevation_m": 1780.5,
     "profile": "images/cards/02_0712_ele.png",
     "map": "images/cards/02_0712_map.jpg"
   },
@@ -26,6 +28,7 @@
     "gain_m": 660.3999999999996,
     "loss_m": 488.8099999999997,
     "distance_2d_m": 12142.398946754947,
+    "max_elevation_m": 1926.14,
     "profile": "images/cards/03_0713_ele.png",
     "map": "images/cards/03_0713_map.jpg"
   },
@@ -36,6 +39,7 @@
     "gain_m": 893.5400000000006,
     "loss_m": 479.69000000000074,
     "distance_2d_m": 12945.03156448598,
+    "max_elevation_m": 2351.52,
     "profile": "images/cards/04_0714_ele.png",
     "map": "images/cards/04_0714_map.jpg"
   },
@@ -46,6 +50,7 @@
     "gain_m": 870.4599999999991,
     "loss_m": 524.8599999999992,
     "distance_2d_m": 10140.836794933226,
+    "max_elevation_m": 2759.6,
     "profile": "images/cards/05_0715_ele.png",
     "map": "images/cards/05_0715_map.jpg"
   },
@@ -56,6 +61,7 @@
     "gain_m": 475.8599999999992,
     "loss_m": 145.15999999999894,
     "distance_2d_m": 4472.8110085523,
+    "max_elevation_m": 3076.84,
     "profile": "images/cards/06_0716_ele.png",
     "map": "images/cards/06_0716_map.jpg"
   },
@@ -66,6 +72,7 @@
     "gain_m": 972.8500000000008,
     "loss_m": 366.74000000000024,
     "distance_2d_m": 7530.345394917149,
+    "max_elevation_m": 3965.1,
     "profile": "images/cards/07_0717_ele.png",
     "map": "images/cards/07_0717_map.jpg"
   },
@@ -76,6 +83,7 @@
     "gain_m": 555.6500000000005,
     "loss_m": 27.40000000000009,
     "distance_2d_m": 3410.548562589792,
+    "max_elevation_m": 4202.54,
     "profile": "images/cards/08_0718_ele.png",
     "map": "images/cards/08_0718_map.jpg"
   },
@@ -86,6 +94,7 @@
     "gain_m": 456.14999999999964,
     "loss_m": 932.4799999999996,
     "distance_2d_m": 6926.8964016155605,
+    "max_elevation_m": 4572.65,
     "profile": "images/cards/09_0719_ele.png",
     "map": "images/cards/09_0719_map.jpg"
   },
@@ -96,6 +105,7 @@
     "gain_m": 896.9099999999994,
     "loss_m": 485.4599999999991,
     "distance_2d_m": 6399.098641183736,
+    "max_elevation_m": 4078.53,
     "profile": "images/cards/10_0720_ele.png",
     "map": "images/cards/10_0720_map.jpg"
   },
@@ -106,6 +116,7 @@
     "gain_m": 350.3900000000003,
     "loss_m": 1129.5400000000004,
     "distance_2d_m": 7023.86936219158,
+    "max_elevation_m": 4360.68,
     "profile": "images/cards/11_0721_ele.png",
     "map": "images/cards/11_0721_map.jpg"
   },
@@ -116,6 +127,7 @@
     "gain_m": 983.9000000000005,
     "loss_m": 127.37000000000035,
     "distance_2d_m": 4365.322252286152,
+    "max_elevation_m": 4239.55,
     "profile": "images/cards/12_0722_ele.png",
     "map": "images/cards/12_0722_map.jpg"
   },
@@ -126,6 +138,7 @@
     "gain_m": 763.2800000000007,
     "loss_m": 755.5900000000001,
     "distance_2d_m": 7029.444243543349,
+    "max_elevation_m": 4620.23,
     "profile": "images/cards/13_0723_ele.png",
     "map": "images/cards/13_0723_map.jpg"
   },
@@ -136,6 +149,7 @@
     "gain_m": 313.37999999999965,
     "loss_m": 1015.6199999999999,
     "distance_2d_m": 6214.933196300858,
+    "max_elevation_m": 4416.91,
     "profile": "images/cards/14_0724_ele.png",
     "map": "images/cards/14_0724_map.jpg"
   },
@@ -146,6 +160,7 @@
     "gain_m": 149.9700000000007,
     "loss_m": 797.8900000000008,
     "distance_2d_m": 12399.183226205407,
+    "max_elevation_m": 3548.84,
     "profile": "images/cards/15_0725_ele.png",
     "map": "images/cards/15_0725_map.jpg"
   },
@@ -156,6 +171,7 @@
     "gain_m": 816.1699999999992,
     "loss_m": 226.39999999999918,
     "distance_2d_m": 9083.064246427693,
+    "max_elevation_m": 3526.25,
     "profile": "images/cards/16_0726_ele.png",
     "map": "images/cards/16_0726_map.jpg"
   },
@@ -166,6 +182,7 @@
     "gain_m": 938.7400000000002,
     "loss_m": 266.78000000000065,
     "distance_2d_m": 11001.644109834177,
+    "max_elevation_m": 4160.72,
     "profile": "images/cards/17_0727_ele.png",
     "map": "images/cards/17_0727_map.jpg"
   },
@@ -176,6 +193,7 @@
     "gain_m": 413.3699999999999,
     "loss_m": 549.3999999999996,
     "distance_2d_m": 6998.440715142972,
+    "max_elevation_m": 4521.7,
     "profile": "images/cards/18_0728_ele.png",
     "map": "images/cards/18_0728_map.jpg"
   },
@@ -186,6 +204,7 @@
     "gain_m": 371.0699999999997,
     "loss_m": 1167.5299999999997,
     "distance_2d_m": 11824.24080835041,
+    "max_elevation_m": 4340.01,
     "profile": "images/cards/19_0729_ele.png",
     "map": "images/cards/19_0729_map.jpg"
   },
@@ -196,6 +215,7 @@
     "gain_m": 120.1899999999996,
     "loss_m": 1012.7699999999995,
     "distance_2d_m": 21358.03082685024,
+    "max_elevation_m": 3221.52,
     "profile": "images/cards/20_0730_ele.png",
     "map": "images/cards/20_0730_map.jpg"
   }

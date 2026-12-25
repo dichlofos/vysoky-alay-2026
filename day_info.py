@@ -13,9 +13,9 @@ def minutes(value):
     return t.hour * 60 + t.minute
 
 
-def duration(value):
+def duration(value, estimated=False):
     hours, mins = divmod(value, 60)
-    return f"{hours}:{mins:02d}"
+    return ("около~" if estimated else "") + f"{hours}:{mins:02d}"
 
 
 def read_times():
@@ -52,13 +52,55 @@ def read_times():
                 gross_estimated |= estimated
         if day in result or not 0 < net <= gross:
             raise ValueError(line)
-        result[day] = (
-            start,
-            end,
-            ("около~" if net_estimated else "") + duration(net),
-            ("около~" if gross_estimated else "") + duration(gross),
-        )
+        result[day] = (start, end, net, gross, net_estimated, gross_estimated)
     return result
+
+
+def distances(track):
+    return [
+        f"{track[key] / 1000:.1f}".replace(".", ",")
+        for key in ("distance_2d_m", "distance_3d_m")
+    ]
+
+
+def schedule(tracks, times, first):
+    stages = Path("source/actual.md").read_text().splitlines()[2:]
+    rows = [
+        "|Дата|День|Участок маршрута|2D|3D|H+|H−|H-макс|Н-сон|ЧХВ|ГХВ|",
+        "|------|----:|--------------------------------------------|----:|----:|-----:|-----:|--------:|------:|--------:|--------:|",
+    ]
+    walking_days = []
+    for line in stages:
+        number, route, sleep = (
+            v.strip() for v in line.removeprefix("|").removesuffix("|").split("|")
+        )
+        day = int(number)
+        stamp = (first + timedelta(days=day - 1)).strftime("%d.%m")
+        if route.endswith("(авто)"):
+            rows.append(f"|{stamp}|{day}|{route}|||||||||")
+            continue
+        walking_days.append(day)
+        track = tracks[day - 1]
+        km, spatial = distances(track)
+        maximum = round(track["max_elevation_m"] / 10) * 10
+        net, gross = map(duration, times[day][2:4])
+        rows.append(
+            f"|{stamp}|{day}|{route}|{km}|{spatial}|{track['gain_m']:.0f}|"
+            f"{track['loss_m']:.0f}|{maximum}|{sleep}|{net}|{gross}|"
+        )
+    if walking_days != list(range(1, len(tracks) + 1)):
+        raise ValueError("Проверьте порядок ходовых дней в source/actual.md")
+    totals = {
+        key: sum(t[key] for t in tracks)
+        for key in ("distance_2d_m", "distance_3d_m", "gain_m", "loss_m")
+    }
+    km, spatial = distances(totals)
+    net, gross = (duration(sum(t[i] for t in times.values())) for i in (2, 3))
+    rows.append(
+        f"|||**Итого пешком**|{km}|{spatial}|{totals['gain_m']:.0f}|"
+        f"{totals['loss_m']:.0f}|||{net}|{gross}|"
+    )
+    return "\n".join(rows)
 
 
 def insert_days(text, start_date, count):
@@ -88,11 +130,10 @@ def insert_days(text, start_date, count):
             raise ValueError(
                 f"День {day}, проверьте дату трека и файлы профиля и миникарты"
             )
-        start, end, net, gross = times[day]
-        km = [
-            f"{track[key] / 1000:.1f}".replace(".", ",")
-            for key in ("distance_2d_m", "distance_3d_m")
-        ]
+        start, end, net_min, gross_min, net_est, gross_est = times[day]
+        net = duration(net_min, net_est)
+        gross = duration(gross_min, gross_est)
+        km = distances(track)
         return (
             f'![]({profile} "День {day}: Высотный профиль")\n\n'
             f'![]({minimap} "День {day}: Миникарта")\n\n'
@@ -102,4 +143,5 @@ def insert_days(text, start_date, count):
             f"{track['gain_m']:.0f} | {track['loss_m']:.0f} |"
         )
 
-    return re.sub(pattern, block, text)
+    text = re.sub(pattern, block, text)
+    return text.replace("$schedule", schedule(tracks, times, first))

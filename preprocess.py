@@ -9,6 +9,7 @@ from day_info import insert_days
 
 
 _PHOTOS_DESC_NAME = Path("images/photos.json")
+_PHOTO_MAP = "https://nakarte.me/#m=14/{point}&l=Co/C/Wp&r={point}/{number}"
 
 _YEAR = "2026"
 _TRIP_NAME = f"vysoky_alay_{_YEAR}"
@@ -167,7 +168,9 @@ def _load_photos():
         lat, lon = photo["latitude"], photo["longitude"]
         coords = None
         if lat is not None and lon is not None:
-            coords = f"N {lat:.5f} E {lon:.5f}"
+            number = "_".join(path.stem.split("_")[:2])
+            url = _PHOTO_MAP.format(point=f"{lat:.5f}/{lon:.5f}", number=number)
+            coords = f"N {lat:.5f} E {lon:.5f} &nbsp; [nakarte.me]({url})"
         days.setdefault(day, []).append((key, path.as_posix(), coords))
     return days
 

@@ -2940,14 +2940,14 @@
     "frozen": 0
   },
   {
-    "filename": "sampled/07_015_07.17_16.24_3dae1f2e_perevaly-todo.jpg",
+    "filename": "sampled/07_015_07.17_16.24_3dae1f2e_vid-na-o-l-bort-vost-kamery-led-tilbe-zap.jpg",
     "photo_key": "3dae1f2e",
     "original": "IMG_20260717_162400.jpg",
     "report_id": "62ae9021-224c-417f-9513-8561c3d638b6",
     "logical_day": 7,
     "local_time": "2026-07-17T16:24:00.812000+06:00",
     "utc_time": "2026-07-17T10:24:00.812000+00:00",
-    "caption": "Перевалы: TODO",
+    "caption": "Вид на о.л. борт вост. камеры лед. Тильбе Зап.",
     "latitude": 39.51645265953613,
     "longitude": 71.14328595831955,
     "elevation": 3866.899968,
@@ -3066,14 +3066,14 @@
     "frozen": 0
   },
   {
-    "filename": "sampled/08_003_07.18_09.39_1ce0aadd_vid-nazad-todo.jpg",
+    "filename": "sampled/08_003_07.18_09.39_1ce0aadd_vid-nazad.jpg",
     "photo_key": "1ce0aadd",
     "original": "IMG_20260718_093900.jpg",
     "report_id": "62ae9021-224c-417f-9513-8561c3d638b6",
     "logical_day": 8,
     "local_time": "2026-07-18T09:39:00.878000+06:00",
     "utc_time": "2026-07-18T03:39:00.878000+00:00",
-    "caption": "Вид назад (TODO)",
+    "caption": "Вид назад",
     "latitude": 39.51869173293766,
     "longitude": 71.15770990867588,
     "elevation": 4088.3621232432433,

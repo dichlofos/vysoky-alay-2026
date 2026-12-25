@@ -14,7 +14,6 @@
 - Маршрутная книжка: {MARSH_CIPHER}
 - Версия: {VERSION}, обновление {LAST_UPDATE}
 
-TODO: детализировать раздел «Сводная информация», добавить проверенные фактические параметры.
 <!--@@END(MD)-->
 <!--@@BEGIN(TEX)-->
 \newcommand{\reporttitle}{Высокий Алай, {YEAR}, {CATEGORY_WORD}\nobreakspace{}к.с., {LEADER_SHORT}}

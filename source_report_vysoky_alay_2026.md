@@ -95,9 +95,12 @@ $include source/chapters/04_equipment.md
 
 $include source/chapters/05_finance.md
 
+<!-- same-page -->
 $include source/chapters/06_conclusions.md
 
+<!-- same-page -->
 $include source/chapters/07_sources.md
 
+<!-- same-page -->
 $include source/chapters/08_tools.md
 

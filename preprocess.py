@@ -70,6 +70,7 @@ def _read_file(file_name, stack=()):
 # Фактические показатели заполняются отдельно после проверки.
 _DATA = {
     'YEAR': '2026',
+    'COVER_KEY': '4854fcab',
     'TRIP_NAME': 'vysoky_alay_2026',
     'CATEGORY_WORD': 'IV',
     'PEOPLE_COUNT': '9',
@@ -209,16 +210,34 @@ def _insert_photos(text, days, *, pdf):
     return result
 
 
+def _pass_links(report):
+    links = []
+    for heading, name in re.findall(r"^## (3\.\d+\. Перевал (.+))$", report, re.MULTILINE):
+        # GitHub drops punctuation and replaces spaces with hyphens.
+        anchor = re.sub(r"[^\w -]", "", heading.lower()).replace(" ", "-")
+        links.append(f"{len(links) + 1}. [{name}]({_OUTPUT_REPORT_NAME_MD}#{anchor})")
+    if not links:
+        sys.exit("Не найдены заголовки перевалов для README")
+    return "\n".join(links)
+
+
 def main():
     metadata = {**_DATA, **_load_waypoints()}
     source_report_text = _replace_metadata(_REPORT_NAME, metadata)
     assert source_report_text
     source_report_text = insert_days(source_report_text, metadata["DATE_ACTIVE_START"], int(metadata["DURATION_ACTIVE"]))
 
-    source_readme_text = _replace_metadata("source_readme.md", metadata)
-    _write_file("README.md", source_readme_text)
-
     photos_by_day = _load_photos()
+    photo_paths = {key: path for photos in photos_by_day.values() for key, path, _ in photos}
+    cover_key = metadata["COVER_KEY"]
+    if cover_key not in photo_paths:
+        sys.exit(f"Не найдена фотография обложки {cover_key}")
+    readme = _replace_metadata("source_readme.md", {
+        **metadata,
+        "COVER_PATH": photo_paths[cover_key],
+        "PASS_LINKS": _pass_links(source_report_text),
+    })
+    _write_file("README.md", _tex_preprocess(readme))
 
     # fix times in tables
     source_lines = source_report_text.split('\n')
@@ -284,7 +303,11 @@ def main():
     ):
         if pdf:
             # Start each chapter before Pandoc places its PDF bookmark.
-            text = re.sub(r"(?m)^(?:\\newpage\n\n+)?# ", r"\\newpage\n\n# ", text)
+            text = re.sub(
+                r"(?m)^(?:(<!-- same-page -->)\n+|\\newpage\n\n+)?# ",
+                lambda match: "# " if match[1] else "\\newpage\n\n# ",
+                text,
+            )
             # Keep each stop label and its coordinates on one line.
             text = re.sub(
                 r"(?:MN-\d+&nbsp;)?\(`N \d+\.\d{5} E \d+\.\d{5}`\)",

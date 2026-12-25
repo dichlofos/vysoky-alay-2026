@@ -5,6 +5,8 @@ import re
 import sys
 from pathlib import Path
 
+from day_info import insert_days
+
 
 _PHOTOS_DESC_NAME = Path("images/photos.json")
 
@@ -78,6 +80,8 @@ _DATA = {
     'DATE_END_PLAN': '02.08.2026',
     'DURATION_PLAN': '23',
     'DISTANCE_PLAN': '175',
+    'DISTANCE_PLAN_ALL': '161,5',
+    'DISTANCE_PLAN_RATED': '157,5',
     'MARSH_CIPHER': '11/3-403',
     'DATE_START': '11.07.2026',
     'DATE_END': '31.07.2026',
@@ -205,6 +209,7 @@ def main():
     metadata = {**_DATA, **_load_waypoints()}
     source_report_text = _replace_metadata(_REPORT_NAME, metadata)
     assert source_report_text
+    source_report_text = insert_days(source_report_text, metadata["DATE_ACTIVE_START"], int(metadata["DURATION_ACTIVE"]))
 
     source_readme_text = _replace_metadata("source_readme.md", metadata)
     _write_file("README.md", source_readme_text)

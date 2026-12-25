@@ -95,7 +95,7 @@ def main():
             raise ValueError(row["date"])
         plot(runs, row["distance_2d_m"] / 1000, path)
         row["profile"] = str(path)
-        map_path = CARDS / f"{day:02}_07{day + 10}_map.png"
+        map_path = CARDS / f"{day:02}_07{day + 10}_map.jpg"
         maps[map_path.name] = minimaps.map_spec(
             day, tracks[day - 1]["segments"], waypoints
         )

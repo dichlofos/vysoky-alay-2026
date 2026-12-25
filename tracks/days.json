@@ -7,7 +7,7 @@
     "loss_m": 742.1300000000001,
     "distance_2d_m": 8183.9462321858555,
     "profile": "images/cards/01_0711_ele.png",
-    "map": "images/cards/01_0711_map.png"
+    "map": "images/cards/01_0711_map.jpg"
   },
   {
     "date": "2026-07-12",
@@ -17,7 +17,7 @@
     "loss_m": 222.05999999999995,
     "distance_2d_m": 8056.257792784254,
     "profile": "images/cards/02_0712_ele.png",
-    "map": "images/cards/02_0712_map.png"
+    "map": "images/cards/02_0712_map.jpg"
   },
   {
     "date": "2026-07-13",
@@ -27,7 +27,7 @@
     "loss_m": 488.8099999999997,
     "distance_2d_m": 12142.398946754947,
     "profile": "images/cards/03_0713_ele.png",
-    "map": "images/cards/03_0713_map.png"
+    "map": "images/cards/03_0713_map.jpg"
   },
   {
     "date": "2026-07-14",
@@ -37,7 +37,7 @@
     "loss_m": 479.69000000000074,
     "distance_2d_m": 12945.03156448598,
     "profile": "images/cards/04_0714_ele.png",
-    "map": "images/cards/04_0714_map.png"
+    "map": "images/cards/04_0714_map.jpg"
   },
   {
     "date": "2026-07-15",
@@ -47,7 +47,7 @@
     "loss_m": 524.8599999999992,
     "distance_2d_m": 10140.836794933226,
     "profile": "images/cards/05_0715_ele.png",
-    "map": "images/cards/05_0715_map.png"
+    "map": "images/cards/05_0715_map.jpg"
   },
   {
     "date": "2026-07-16",
@@ -57,7 +57,7 @@
     "loss_m": 145.15999999999894,
     "distance_2d_m": 4472.8110085523,
     "profile": "images/cards/06_0716_ele.png",
-    "map": "images/cards/06_0716_map.png"
+    "map": "images/cards/06_0716_map.jpg"
   },
   {
     "date": "2026-07-17",
@@ -67,7 +67,7 @@
     "loss_m": 366.74000000000024,
     "distance_2d_m": 7530.345394917149,
     "profile": "images/cards/07_0717_ele.png",
-    "map": "images/cards/07_0717_map.png"
+    "map": "images/cards/07_0717_map.jpg"
   },
   {
     "date": "2026-07-18",
@@ -77,7 +77,7 @@
     "loss_m": 27.40000000000009,
     "distance_2d_m": 3410.548562589792,
     "profile": "images/cards/08_0718_ele.png",
-    "map": "images/cards/08_0718_map.png"
+    "map": "images/cards/08_0718_map.jpg"
   },
   {
     "date": "2026-07-19",
@@ -87,7 +87,7 @@
     "loss_m": 932.4799999999996,
     "distance_2d_m": 6926.8964016155605,
     "profile": "images/cards/09_0719_ele.png",
-    "map": "images/cards/09_0719_map.png"
+    "map": "images/cards/09_0719_map.jpg"
   },
   {
     "date": "2026-07-20",
@@ -97,7 +97,7 @@
     "loss_m": 485.4599999999991,
     "distance_2d_m": 6399.098641183736,
     "profile": "images/cards/10_0720_ele.png",
-    "map": "images/cards/10_0720_map.png"
+    "map": "images/cards/10_0720_map.jpg"
   },
   {
     "date": "2026-07-21",
@@ -107,7 +107,7 @@
     "loss_m": 1129.5400000000004,
     "distance_2d_m": 7023.86936219158,
     "profile": "images/cards/11_0721_ele.png",
-    "map": "images/cards/11_0721_map.png"
+    "map": "images/cards/11_0721_map.jpg"
   },
   {
     "date": "2026-07-22",
@@ -117,7 +117,7 @@
     "loss_m": 127.37000000000035,
     "distance_2d_m": 4365.322252286152,
     "profile": "images/cards/12_0722_ele.png",
-    "map": "images/cards/12_0722_map.png"
+    "map": "images/cards/12_0722_map.jpg"
   },
   {
     "date": "2026-07-23",
@@ -127,7 +127,7 @@
     "loss_m": 755.5900000000001,
     "distance_2d_m": 7029.444243543349,
     "profile": "images/cards/13_0723_ele.png",
-    "map": "images/cards/13_0723_map.png"
+    "map": "images/cards/13_0723_map.jpg"
   },
   {
     "date": "2026-07-24",
@@ -137,7 +137,7 @@
     "loss_m": 1015.6199999999999,
     "distance_2d_m": 6214.933196300858,
     "profile": "images/cards/14_0724_ele.png",
-    "map": "images/cards/14_0724_map.png"
+    "map": "images/cards/14_0724_map.jpg"
   },
   {
     "date": "2026-07-25",
@@ -147,7 +147,7 @@
     "loss_m": 797.8900000000008,
     "distance_2d_m": 12399.183226205407,
     "profile": "images/cards/15_0725_ele.png",
-    "map": "images/cards/15_0725_map.png"
+    "map": "images/cards/15_0725_map.jpg"
   },
   {
     "date": "2026-07-26",
@@ -157,7 +157,7 @@
     "loss_m": 226.39999999999918,
     "distance_2d_m": 9083.064246427693,
     "profile": "images/cards/16_0726_ele.png",
-    "map": "images/cards/16_0726_map.png"
+    "map": "images/cards/16_0726_map.jpg"
   },
   {
     "date": "2026-07-27",
@@ -167,7 +167,7 @@
     "loss_m": 266.78000000000065,
     "distance_2d_m": 11001.644109834177,
     "profile": "images/cards/17_0727_ele.png",
-    "map": "images/cards/17_0727_map.png"
+    "map": "images/cards/17_0727_map.jpg"
   },
   {
     "date": "2026-07-28",
@@ -177,7 +177,7 @@
     "loss_m": 549.3999999999996,
     "distance_2d_m": 6998.440715142972,
     "profile": "images/cards/18_0728_ele.png",
-    "map": "images/cards/18_0728_map.png"
+    "map": "images/cards/18_0728_map.jpg"
   },
   {
     "date": "2026-07-29",
@@ -187,7 +187,7 @@
     "loss_m": 1167.5299999999997,
     "distance_2d_m": 11824.24080835041,
     "profile": "images/cards/19_0729_ele.png",
-    "map": "images/cards/19_0729_map.png"
+    "map": "images/cards/19_0729_map.jpg"
   },
   {
     "date": "2026-07-30",
@@ -197,6 +197,6 @@
     "loss_m": 1012.7699999999995,
     "distance_2d_m": 21358.03082685024,
     "profile": "images/cards/20_0730_ele.png",
-    "map": "images/cards/20_0730_map.png"
+    "map": "images/cards/20_0730_map.jpg"
   }
 ]
